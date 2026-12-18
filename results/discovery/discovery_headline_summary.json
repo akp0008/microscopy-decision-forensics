@@ -1,0 +1,353 @@
+{
+  "runtime_seconds": 439.66,
+  "gpt_inter_trace_heterogeneity": {
+    "gpt0_vs_gpt1_identical_set_agreements": 1,
+    "cauchy_schwarz_min_expected_agreements": 5.0,
+    "exact_binom_p_vs_uniform_floor": 0.037081209327355036,
+    "pooled_herfindahl_expected_agreements": 9.738215309704167,
+    "mc_p_vs_pooled_policy": 0.0005,
+    "lrt_3gpt_statistic": 494.6671728055967,
+    "lrt_3gpt_permutation_pvalue": 0.006622516556291391,
+    "gpt_beta_cosine_matrix": [
+      [
+        1.0,
+        -0.4346229420746622,
+        -0.1411867684133651
+      ],
+      [
+        -0.4346229420746622,
+        1.0,
+        -0.17020267434167424
+      ],
+      [
+        -0.1411867684133651,
+        -0.17020267434167424,
+        0.9999999999999998
+      ]
+    ],
+    "gpt_cross_trace_top1_matrix": [
+      [
+        0.35,
+        0.03,
+        0.02
+      ],
+      [
+        0.03,
+        0.31,
+        0.02
+      ],
+      [
+        0.0,
+        0.04,
+        0.51
+      ]
+    ]
+  },
+  "ten_trace_taxonomy": {
+    "gpt_0": {
+      "strictly_linear_rationalizable": false,
+      "farkas_pairwise_conflict_index": 0.3023,
+      "fisher_participation_dim": 6.66,
+      "guaranteed_positive_features": [
+        "valley_minus_peak_curvature",
+        "fft_low_freq_fraction",
+        "fft_spectral_centroid"
+      ],
+      "guaranteed_negative_features": [
+        "rms_contrast",
+        "hessian_valley_skeleton_frac",
+        "structure_tensor_coherence",
+        "fft_high_freq_fraction"
+      ],
+      "content_cv_top1": 0.33,
+      "full_dsm_cv_top1": 0.3,
+      "content_cv_logloss": 2.1557,
+      "buffered_spatial_quadrant_submenu_top1": 0.57,
+      "buffered_spatial_quadrant_random_top1": 0.2,
+      "shapley_nats": {
+        "display_index": -0.06668689239808936,
+        "visual_saliency": 0.14905393357979896,
+        "afm_physical_morphology": 0.6740303214699725,
+        "sum_check_vs_full": -1.1102230246251565e-16
+      },
+      "best_decision_law": "law_d_history_augmented",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "ferroelectric_domain_wall_selector_low_topo_crosstalk",
+      "phase2_dispersion_z": 0.969,
+      "amp2_min_floor_z": -0.405,
+      "height_roughness_z": -0.043
+    },
+    "gpt_1": {
+      "strictly_linear_rationalizable": false,
+      "farkas_pairwise_conflict_index": 0.4314,
+      "fisher_participation_dim": 4.76,
+      "guaranteed_positive_features": [],
+      "guaranteed_negative_features": [
+        "intensity_skewness",
+        "shannon_entropy",
+        "domain_wall_trench_depth",
+        "hessian_valley_skeleton_frac",
+        "otsu_bimodality_ratio",
+        "center_to_border_std_ratio"
+      ],
+      "content_cv_top1": 0.27,
+      "full_dsm_cv_top1": 0.27,
+      "content_cv_logloss": 2.4605,
+      "buffered_spatial_quadrant_submenu_top1": 0.44,
+      "buffered_spatial_quadrant_random_top1": 0.1992,
+      "shapley_nats": {
+        "display_index": 0.004359389367724139,
+        "visual_saliency": 0.2998508710588888,
+        "afm_physical_morphology": 0.25198669403970847,
+        "sum_check_vs_full": 0.0
+      },
+      "best_decision_law": "law_b_temporal_drift",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "smooth_domain_plateau_selector",
+      "phase2_dispersion_z": -0.455,
+      "amp2_min_floor_z": 0.179,
+      "height_roughness_z": 0.131
+    },
+    "gpt_2": {
+      "strictly_linear_rationalizable": false,
+      "farkas_pairwise_conflict_index": 0.2202,
+      "fisher_participation_dim": 4.39,
+      "guaranteed_positive_features": [
+        "structure_tensor_coherence",
+        "otsu_bimodality_ratio"
+      ],
+      "guaranteed_negative_features": [
+        "fft_low_freq_fraction"
+      ],
+      "content_cv_top1": 0.46,
+      "full_dsm_cv_top1": 0.47,
+      "content_cv_logloss": 1.7128,
+      "buffered_spatial_quadrant_submenu_top1": 0.63,
+      "buffered_spatial_quadrant_random_top1": 0.194,
+      "shapley_nats": {
+        "display_index": -0.00187280703665238,
+        "visual_saliency": 0.38296522423565593,
+        "afm_physical_morphology": 0.9037413445083559,
+        "sum_check_vs_full": -2.220446049250313e-16
+      },
+      "best_decision_law": "law_d_history_augmented",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "homogeneous_single_polarization_domain_interior_selector",
+      "phase2_dispersion_z": -0.797,
+      "amp2_min_floor_z": 1.219,
+      "height_roughness_z": -0.404
+    },
+    "sim_0": {
+      "strictly_linear_rationalizable": true,
+      "farkas_pairwise_conflict_index": 0.0,
+      "fisher_participation_dim": 3.44,
+      "guaranteed_positive_features": [
+        "mean_intensity"
+      ],
+      "guaranteed_negative_features": [],
+      "content_cv_top1": 0.89,
+      "full_dsm_cv_top1": 0.8,
+      "content_cv_logloss": 0.2833,
+      "buffered_spatial_quadrant_submenu_top1": 0.798,
+      "buffered_spatial_quadrant_random_top1": 0.2099,
+      "shapley_nats": {
+        "display_index": -0.10405096388321766,
+        "visual_saliency": 2.461563755353858,
+        "afm_physical_morphology": 0.2064235319495149,
+        "sum_check_vs_full": 0.0
+      },
+      "best_decision_law": "law_e_two_stage_elimination",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "homogeneous_single_polarization_domain_interior_selector",
+      "phase2_dispersion_z": -0.922,
+      "amp2_min_floor_z": 2.251,
+      "height_roughness_z": -0.66
+    },
+    "sim_1": {
+      "strictly_linear_rationalizable": true,
+      "farkas_pairwise_conflict_index": 0.0,
+      "fisher_participation_dim": 3.1,
+      "guaranteed_positive_features": [
+        "michelson_contrast"
+      ],
+      "guaranteed_negative_features": [
+        "mean_intensity",
+        "shannon_entropy"
+      ],
+      "content_cv_top1": 0.89,
+      "full_dsm_cv_top1": 0.87,
+      "content_cv_logloss": 0.2091,
+      "buffered_spatial_quadrant_submenu_top1": 0.8586,
+      "buffered_spatial_quadrant_random_top1": 0.2041,
+      "shapley_nats": {
+        "display_index": -0.03104541384914535,
+        "visual_saliency": 2.0027838403754665,
+        "afm_physical_morphology": 0.7564390702000906,
+        "sum_check_vs_full": -4.440892098500626e-16
+      },
+      "best_decision_law": "law_a_stationary_linear",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "low_piezoresponse_suppressed_amplitude_selector",
+      "phase2_dispersion_z": 0.274,
+      "amp2_min_floor_z": -0.592,
+      "height_roughness_z": 0.041
+    },
+    "sim_2": {
+      "strictly_linear_rationalizable": true,
+      "farkas_pairwise_conflict_index": 0.0,
+      "fisher_participation_dim": 4.21,
+      "guaranteed_positive_features": [
+        "fft_low_freq_fraction"
+      ],
+      "guaranteed_negative_features": [
+        "rms_contrast",
+        "shannon_entropy"
+      ],
+      "content_cv_top1": 0.86,
+      "full_dsm_cv_top1": 0.88,
+      "content_cv_logloss": 0.2823,
+      "buffered_spatial_quadrant_submenu_top1": 0.9,
+      "buffered_spatial_quadrant_random_top1": 0.2022,
+      "shapley_nats": {
+        "display_index": -0.01929107969419193,
+        "visual_saliency": 1.6421950761612922,
+        "afm_physical_morphology": 1.078109445509945,
+        "sum_check_vs_full": 0.0
+      },
+      "best_decision_law": "law_c_contextual_only",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "homogeneous_single_polarization_domain_interior_selector",
+      "phase2_dispersion_z": -0.533,
+      "amp2_min_floor_z": 0.612,
+      "height_roughness_z": 0.016
+    },
+    "sim_3": {
+      "strictly_linear_rationalizable": false,
+      "farkas_pairwise_conflict_index": 0.1427,
+      "fisher_participation_dim": 5.28,
+      "guaranteed_positive_features": [
+        "michelson_contrast",
+        "valley_minus_peak_curvature",
+        "fft_spectral_centroid",
+        "autocorr_decay_length_px",
+        "center_to_border_std_ratio"
+      ],
+      "guaranteed_negative_features": [
+        "hessian_valley_skeleton_frac",
+        "structure_tensor_coherence",
+        "fft_high_freq_fraction"
+      ],
+      "content_cv_top1": 0.45,
+      "full_dsm_cv_top1": 0.43,
+      "content_cv_logloss": 1.5936,
+      "buffered_spatial_quadrant_submenu_top1": 0.7,
+      "buffered_spatial_quadrant_random_top1": 0.1924,
+      "shapley_nats": {
+        "display_index": -0.027928343912924904,
+        "visual_saliency": 0.2534145469805524,
+        "afm_physical_morphology": 1.1426238612407733,
+        "sum_check_vs_full": -2.220446049250313e-16
+      },
+      "best_decision_law": "law_d_history_augmented",
+      "genuine_causal_history": true,
+      "pfm_physical_regime": "ferroelectric_domain_wall_selector_low_topo_crosstalk",
+      "phase2_dispersion_z": 0.997,
+      "amp2_min_floor_z": -0.423,
+      "height_roughness_z": 0.104
+    },
+    "sim_4": {
+      "strictly_linear_rationalizable": false,
+      "farkas_pairwise_conflict_index": 0.0823,
+      "fisher_participation_dim": 4.89,
+      "guaranteed_positive_features": [
+        "mean_intensity",
+        "structure_tensor_coherence",
+        "otsu_bimodality_ratio"
+      ],
+      "guaranteed_negative_features": [
+        "domain_wall_trench_depth",
+        "autocorr_decay_length_px"
+      ],
+      "content_cv_top1": 0.58,
+      "full_dsm_cv_top1": 0.63,
+      "content_cv_logloss": 1.0817,
+      "buffered_spatial_quadrant_submenu_top1": 0.7879,
+      "buffered_spatial_quadrant_random_top1": 0.2093,
+      "shapley_nats": {
+        "display_index": -0.022674786915931312,
+        "visual_saliency": 0.6214582438587255,
+        "afm_physical_morphology": 1.3013503026517528,
+        "sum_check_vs_full": 0.0
+      },
+      "best_decision_law": "law_a_stationary_linear",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "homogeneous_single_polarization_domain_interior_selector",
+      "phase2_dispersion_z": -0.946,
+      "amp2_min_floor_z": 1.577,
+      "height_roughness_z": -0.636
+    },
+    "sim_5": {
+      "strictly_linear_rationalizable": false,
+      "farkas_pairwise_conflict_index": 0.0838,
+      "fisher_participation_dim": 5.52,
+      "guaranteed_positive_features": [
+        "domain_wall_trench_depth",
+        "structure_tensor_coherence",
+        "autocorr_decay_length_px"
+      ],
+      "guaranteed_negative_features": [
+        "mean_intensity",
+        "hessian_valley_skeleton_frac"
+      ],
+      "content_cv_top1": 0.53,
+      "full_dsm_cv_top1": 0.5,
+      "content_cv_logloss": 1.2571,
+      "buffered_spatial_quadrant_submenu_top1": 0.81,
+      "buffered_spatial_quadrant_random_top1": 0.1915,
+      "shapley_nats": {
+        "display_index": -0.01283978694680173,
+        "visual_saliency": 0.11618059974596476,
+        "afm_physical_morphology": 1.5833419118088248,
+        "sum_check_vs_full": 0.0
+      },
+      "best_decision_law": "law_d_history_augmented",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "topography_resonance_coupled_selector",
+      "phase2_dispersion_z": -0.158,
+      "amp2_min_floor_z": -0.04,
+      "height_roughness_z": 0.355
+    },
+    "sim_6": {
+      "strictly_linear_rationalizable": false,
+      "farkas_pairwise_conflict_index": 0.1423,
+      "fisher_participation_dim": 4.19,
+      "guaranteed_positive_features": [
+        "hessian_valley_skeleton_frac",
+        "structure_tensor_coherence",
+        "fft_high_freq_fraction",
+        "center_to_border_std_ratio"
+      ],
+      "guaranteed_negative_features": [
+        "valley_minus_peak_curvature",
+        "fft_low_freq_fraction"
+      ],
+      "content_cv_top1": 0.59,
+      "full_dsm_cv_top1": 0.56,
+      "content_cv_logloss": 1.416,
+      "buffered_spatial_quadrant_submenu_top1": 0.7576,
+      "buffered_spatial_quadrant_random_top1": 0.1894,
+      "shapley_nats": {
+        "display_index": -0.02143995440387984,
+        "visual_saliency": 0.4151645333400698,
+        "afm_physical_morphology": 1.1900871843173881,
+        "sum_check_vs_full": -2.220446049250313e-16
+      },
+      "best_decision_law": "law_e_two_stage_elimination",
+      "genuine_causal_history": false,
+      "pfm_physical_regime": "homogeneous_single_polarization_domain_interior_selector",
+      "phase2_dispersion_z": -0.757,
+      "amp2_min_floor_z": 1.403,
+      "height_roughness_z": -0.49
+    }
+  }
+}

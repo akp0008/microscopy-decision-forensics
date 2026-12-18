@@ -1,0 +1,95 @@
+{
+  "gpt_0": {
+    "n_permutations": 200,
+    "content_only_orig": {
+      "top1": 0.3,
+      "log_loss": 2.1202498392136877
+    },
+    "content_only_equivariance_max_ll_diff": 4.440892098500626e-16,
+    "index_only_orig": {
+      "top1": 0.04,
+      "log_loss": 3.0031769323716504
+    },
+    "index_only_permuted": {
+      "top1_mean": 0.05170000000000001,
+      "top1_std": 0.023411749187106888,
+      "log_loss_mean": 3.000733242448469,
+      "log_loss_std": 0.00969216178373616,
+      "p_val_orig_ll_better": 0.6
+    },
+    "content_plus_index_orig": {
+      "top1": 0.31,
+      "log_loss": 2.221692362447951
+    },
+    "content_plus_index_permuted": {
+      "top1_mean": 0.28635,
+      "top1_std": 0.0271878189636462,
+      "log_loss_mean": 2.253044622664421,
+      "log_loss_std": 0.04488850420084526,
+      "delta_ll_when_index_broken": 0.03135226021646975,
+      "p_val_orig_ll_better": 0.245
+    }
+  },
+  "gpt_1": {
+    "n_permutations": 200,
+    "content_only_orig": {
+      "top1": 0.35,
+      "log_loss": 2.3741979878049944
+    },
+    "content_only_equivariance_max_ll_diff": 4.440892098500626e-16,
+    "index_only_orig": {
+      "top1": 0.02,
+      "log_loss": 2.97841934851174
+    },
+    "index_only_permuted": {
+      "top1_mean": 0.0509,
+      "top1_std": 0.019829019138626097,
+      "log_loss_mean": 3.0578919578440735,
+      "log_loss_std": 0.03623200029271418,
+      "p_val_orig_ll_better": 0.015
+    },
+    "content_plus_index_orig": {
+      "top1": 0.33,
+      "log_loss": 2.2887385971552905
+    },
+    "content_plus_index_permuted": {
+      "top1_mean": 0.30670000000000003,
+      "top1_std": 0.0263079835791343,
+      "log_loss_mean": 2.4208618388295666,
+      "log_loss_std": 0.04612512168552098,
+      "delta_ll_when_index_broken": 0.13212324167427614,
+      "p_val_orig_ll_better": 0.005
+    }
+  },
+  "gpt_2": {
+    "n_permutations": 200,
+    "content_only_orig": {
+      "top1": 0.49,
+      "log_loss": 1.6088388504644657
+    },
+    "content_only_equivariance_max_ll_diff": 0.0,
+    "index_only_orig": {
+      "top1": 0.06,
+      "log_loss": 2.995732573156701
+    },
+    "index_only_permuted": {
+      "top1_mean": 0.046950000000000006,
+      "top1_std": 0.021821949958699842,
+      "log_loss_mean": 2.995741973971272,
+      "log_loss_std": 7.432007231118847e-05,
+      "p_val_orig_ll_better": 0.46
+    },
+    "content_plus_index_orig": {
+      "top1": 0.5,
+      "log_loss": 1.6028884610780885
+    },
+    "content_plus_index_permuted": {
+      "top1_mean": 0.50425,
+      "top1_std": 0.016865274975522943,
+      "log_loss_mean": 1.6175133867118816,
+      "log_loss_std": 0.013818626145370315,
+      "delta_ll_when_index_broken": 0.01462492563379314,
+      "p_val_orig_ll_better": 0.135
+    }
+  }
+}

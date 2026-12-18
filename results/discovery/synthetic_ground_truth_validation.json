@@ -1,0 +1,29 @@
+{
+  "control_1_deterministic_cone_recovery": {
+    "is_strictly_rationalizable": true,
+    "farkas_conflict_index": 0.0,
+    "primal_dual_gap": 0.0,
+    "chebyshev_l2_cosine_with_ground_truth": 0.9999699841456372
+  },
+  "control_2_collinear_identifiability_bounds": {
+    "stiffest_eigenvalue": 162.53144538526163,
+    "sloppiest_eigenvalue": 0.005496050844721739,
+    "condition_number": 29572.40571042979,
+    "trench_A_status": "sign_ambiguous",
+    "trench_B_status": "sign_ambiguous",
+    "coherence_status": "guaranteed_positive",
+    "lf_frac_status": "guaranteed_negative",
+    "collinear_pair_correctly_flagged_ambiguous": true,
+    "orthogonal_signals_correctly_guaranteed": true
+  },
+  "control_3_contextual_oddball_recovery": {
+    "best_law": "law_c_contextual_only",
+    "stationary_logloss": 1.9171924961934923,
+    "contextual_logloss": 1.0610633396710671
+  },
+  "control_4_causal_history_recovery": {
+    "best_law": "law_d_history_augmented",
+    "genuine_causal_history_detected": true,
+    "chronological_vs_shuffled_pvalue": 0.024390243902439025
+  }
+}

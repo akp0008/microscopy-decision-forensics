@@ -1,0 +1,112 @@
+{
+  "data_source": "real_raw",
+  "n_steps": 240,
+  "controls": {
+    "a_sparse_linear_morphology": {
+      "passed": true,
+      "cosine_similarity_to_truth": 0.9967589303183211,
+      "held_out_metrics": {
+        "log_loss": 0.4807043267048701,
+        "top1_accuracy": 0.8333333333333334,
+        "top3_accuracy": 0.9861111111111112,
+        "mrr": 0.9078703703703704,
+        "null_log_loss": 2.995732273553991,
+        "log_loss_gain_over_null": 2.515027946849121
+      },
+      "false_positive_display_gain": 0.005201459775192152,
+      "deterministic_chebyshev_margin": 0.10988590539362163,
+      "deterministic_strictly_rationalizable": true,
+      "external_solver_metrics": null
+    },
+    "b_pure_display_index_bias": {
+      "passed": true,
+      "slot_bias_correlation": 0.9505508843542074,
+      "index_only_metrics": {
+        "log_loss": 2.020047734890965,
+        "top1_accuracy": 0.4027777777777778,
+        "top3_accuracy": 0.7222222222222222,
+        "mrr": 0.588503086419753,
+        "null_log_loss": 2.995732273553991,
+        "log_loss_gain_over_null": 0.975684538663026
+      },
+      "content_only_false_positive_gain": -0.028165255391592314,
+      "content_only_top1": 0.041666666666666664
+    },
+    "c_contextual_outlier_rank": {
+      "passed": true,
+      "context_free_linear_metrics": {
+        "log_loss": 2.222632010111929,
+        "top1_accuracy": 0.4444444444444444,
+        "top3_accuracy": 0.5555555555555556,
+        "mrr": 0.5345659727174175,
+        "null_log_loss": 2.995732273553991,
+        "log_loss_gain_over_null": 0.7731002634420618
+      },
+      "contextual_outlier_metrics": {
+        "log_loss": 0.9807436921716545,
+        "top1_accuracy": 0.7222222222222222,
+        "top3_accuracy": 0.8611111111111112,
+        "mrr": 0.799230693961086,
+        "null_log_loss": 2.995732273553991,
+        "log_loss_gain_over_null": 2.0149885813823363
+      },
+      "contextual_log_loss_advantage": 1.2418883179402744
+    },
+    "d_history_novelty_seeking": {
+      "passed": true,
+      "static_memoryless_metrics": {
+        "log_loss": 2.8343276052381245,
+        "top1_accuracy": 0.19444444444444445,
+        "top3_accuracy": 0.4583333333333333,
+        "mrr": 0.36767906371234543,
+        "null_log_loss": 2.995732273553991,
+        "log_loss_gain_over_null": 0.1614046683158663
+      },
+      "causal_history_metrics": {
+        "log_loss": 1.178284723724759,
+        "top1_accuracy": 0.6388888888888888,
+        "top3_accuracy": 0.8611111111111112,
+        "mrr": 0.75869708994709,
+        "null_log_loss": 2.995732273553991,
+        "log_loss_gain_over_null": 1.817447549829232
+      },
+      "estimated_novelty_coef": 5.335554565428878,
+      "history_log_loss_advantage": 1.6560428815133656
+    },
+    "e_collinear_identifiability": {
+      "passed": true,
+      "pairwise_correlation_12": 0.9999675391225759,
+      "fisher_eigenvalues": [
+        151.69574789622777,
+        144.43135951654628,
+        89.56044407328514,
+        43.415902229292655,
+        0.00443228817272757
+      ],
+      "condition_number": 34225.15458936784,
+      "sloppy_eigenvector_alignment": 0.9999998289319482,
+      "coord_bound_collinear_a": [
+        -8.45595294823528,
+        20.04863023524016
+      ],
+      "coord_bound_collinear_b": [
+        -17.84838343471608,
+        10.631445704622044
+      ],
+      "coord_bound_orth_anisotropy": [
+        1.332007222403003,
+        1.8350592823349972
+      ],
+      "functional_bound_sum": [
+        1.9034759381827135,
+        2.4737116081869868
+      ],
+      "functional_bound_diff": [
+        -18.879513454688663,
+        37.68902904023525
+      ],
+      "max_predictive_tv_from_mle": 0.046726799246372165
+    }
+  },
+  "all_passed": true
+}

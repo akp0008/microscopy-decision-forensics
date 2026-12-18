@@ -1,0 +1,1077 @@
+{
+  "note": "Distilled 5-term equations are fit with standardized features phi_tilde = (phi - mu)/sigma. OOF performance is evaluated strictly by running greedy 5-term selection + L2 fitting inside each of the 5 chronological-block training folds (zero test-fold leakage). Displayed equation weights and 500-draw decision-level bootstrap 95% CIs are fit on all 100 steps.",
+  "gpt_traces": {
+    "gpt_0": {
+      "distilled_5term_equation": "R(x) = +1.415 * z(raw:grad_p90) -0.573 * z(raw:hess_ridge_index) -0.595 * z(ppn:morph_otsu_sep) -1.239 * z(raw:grad_edge_density_abs) +0.651 * z(raw:hess_valley_energy)",
+      "distilled_5term_alpha_l2": 0.003,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.19,
+        "top1_ci95": [
+          0.12,
+          0.27
+        ],
+        "top3": 0.55,
+        "mrr": 0.399910657754698,
+        "log_loss": 2.521838325736987,
+        "log_loss_reduction_pct": 15.818968604120265
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:grad_p90",
+          "weight": 1.414984541113233,
+          "ci95": [
+            1.0775371549662456,
+            1.828106696594851
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.1064477199548369,
+          "feature_std": 0.03858965258650619,
+          "physics_description": "90th-percentile interior gradient magnitude (sharp wall strength)"
+        },
+        {
+          "feature": "raw:hess_ridge_index",
+          "weight": -0.5730189384941737,
+          "ci95": [
+            -0.8518658804346185,
+            -0.3083523241462751
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.6149549756283673,
+          "feature_std": 0.07896017985042587,
+          "physics_description": "Smoothed Hessian ridge/wall index (|l1|-|l2|)/(|l1|+|l2|)"
+        },
+        {
+          "feature": "ppn:morph_otsu_sep",
+          "weight": -0.595045752721042,
+          "ci95": [
+            -0.8055233756848565,
+            -0.3905125775897018
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.7147761874162445,
+          "feature_std": 0.07816064108103923,
+          "physics_description": "[Per-patch autoscaled imshow] Otsu bimodality separability (between-class / total variance)"
+        },
+        {
+          "feature": "raw:grad_edge_density_abs",
+          "weight": -1.2390245805176738,
+          "ci95": [
+            -1.587366143222166,
+            -0.912355402564163
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.521445987654321,
+          "feature_std": 0.2331431071814299,
+          "physics_description": "Edge-pixel fraction with |grad I| > 0.04"
+        },
+        {
+          "feature": "raw:hess_valley_energy",
+          "weight": 0.6508421287459566,
+          "ci95": [
+            0.2632741175346258,
+            1.0489025017624176
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.012950405163884425,
+          "feature_std": 0.0057918635101372054,
+          "physics_description": "Mean positive Hessian eigenvalue max(l1, 0) (dark-trench strength)"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.3,
+        "log_loss": 2.1202498392136877
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "raw:curv_laplacian_energy",
+          "weight": 0.9969983967983576
+        },
+        {
+          "feature": "ppn:curv_laplacian_energy",
+          "weight": 0.9189111513191308
+        },
+        {
+          "feature": "ppn:morph_fg_frac",
+          "weight": 0.6635535513481395
+        },
+        {
+          "feature": "raw:morph_fg_frac",
+          "weight": 0.6635535513481395
+        },
+        {
+          "feature": "raw:morph_mean_cc_frac",
+          "weight": -0.6125575609876822
+        },
+        {
+          "feature": "ppn:morph_mean_cc_frac",
+          "weight": -0.6125575609876822
+        }
+      ]
+    },
+    "gpt_1": {
+      "distilled_5term_equation": "R(x) = -0.400 * z(ppn:hess_valley_energy) +0.328 * z(ppn:int_p05) -0.617 * z(raw:hess_gauss_curv_abs) -0.397 * z(raw:int_skew) -0.395 * z(ppn:grad_edge_density_abs)",
+      "distilled_5term_alpha_l2": 0.1,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.31,
+        "top1_ci95": [
+          0.22,
+          0.4
+        ],
+        "top3": 0.58,
+        "mrr": 0.4812821426939074,
+        "log_loss": 2.3798874579921705,
+        "log_loss_reduction_pct": 20.557404979024106
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "ppn:hess_valley_energy",
+          "weight": -0.3999293974932413,
+          "ci95": [
+            -0.6600249769431885,
+            -0.13690961358520118
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.024237953883717488,
+          "feature_std": 0.008505632169587664,
+          "physics_description": "[Per-patch autoscaled imshow] Mean positive Hessian eigenvalue max(l1, 0) (dark-trench strength)"
+        },
+        {
+          "feature": "ppn:int_p05",
+          "weight": 0.32825253978936253,
+          "ci95": [
+            0.13652808368965527,
+            0.5225212118810261
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.11329135491200946,
+          "feature_std": 0.09701897029042562,
+          "physics_description": "[Per-patch autoscaled imshow] 5th-percentile global Amplitude2 (dark domain-wall trench depth)"
+        },
+        {
+          "feature": "raw:hess_gauss_curv_abs",
+          "weight": -0.6173036957525689,
+          "ci95": [
+            -0.8574252936319856,
+            -0.39219234225284555
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.00996096448467851,
+          "feature_std": 0.004084225129014912,
+          "physics_description": "Mean Gaussian curvature magnitude sqrt(|l1*l2|)"
+        },
+        {
+          "feature": "raw:int_skew",
+          "weight": -0.3968085852252127,
+          "ci95": [
+            -0.638010915681377,
+            -0.1616610987142263
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.09293461417629366,
+          "feature_std": 0.8459414956176019,
+          "physics_description": "Intensity skewness (<0: dark trench in bright domain; >0: bright peak)"
+        },
+        {
+          "feature": "ppn:grad_edge_density_abs",
+          "weight": -0.3945797485881002,
+          "ci95": [
+            -0.6269541943034603,
+            -0.13701484915669696
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.7732253086419753,
+          "feature_std": 0.13909440812781793,
+          "physics_description": "[Per-patch autoscaled imshow] Edge-pixel fraction with |grad I| > 0.04"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.35,
+        "log_loss": 2.3741979878049944
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "ppn:morph_otsu_thresh",
+          "weight": 0.45575852038536824
+        },
+        {
+          "feature": "ppn:grad_edge_density_abs",
+          "weight": -0.4358339539662314
+        },
+        {
+          "feature": "ppn:grad_max",
+          "weight": -0.31779882336328297
+        },
+        {
+          "feature": "ppn:hess_gauss_curv_abs",
+          "weight": -0.3130168662861645
+        },
+        {
+          "feature": "raw:grad_edge_density_abs",
+          "weight": -0.2937220825485508
+        },
+        {
+          "feature": "ppn:int_p95",
+          "weight": -0.2871543296197129
+        }
+      ]
+    },
+    "gpt_2": {
+      "distilled_5term_equation": "R(x) = -0.704 * z(raw:psd_low_frac) +0.928 * z(ppn:glcm_dissimilarity) +0.543 * z(raw:aniso_orient_cos2) -0.447 * z(raw:hess_gauss_curv_abs) +0.243 * z(raw:int_kurt)",
+      "distilled_5term_alpha_l2": 0.1,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.5,
+        "top1_ci95": [
+          0.4,
+          0.6
+        ],
+        "top3": 0.77,
+        "mrr": 0.6609160561660562,
+        "log_loss": 1.6233147270012476,
+        "log_loss_reduction_pct": 45.812423181747604
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:psd_low_frac",
+          "weight": -0.7044121714029453,
+          "ci95": [
+            -0.9849900364193541,
+            -0.4377550198100354
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.5958826571721018,
+          "feature_std": 0.24435077181651707,
+          "physics_description": "2D PSD low-frequency power fraction (k <= 0.12 cyc/px, lambda > 163 nm)"
+        },
+        {
+          "feature": "ppn:glcm_dissimilarity",
+          "weight": 0.9282266722085876,
+          "ci95": [
+            0.716412018569972,
+            1.1463471987338032
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 1.5726860803324116,
+          "feature_std": 0.4605117667769367,
+          "physics_description": "[Per-patch autoscaled imshow] GLCM dissimilarity (mean |i-j| across adjacent pixels)"
+        },
+        {
+          "feature": "raw:aniso_orient_cos2",
+          "weight": 0.5426089686967839,
+          "ci95": [
+            0.3575102500343406,
+            0.7504417496249084
+          ],
+          "sign_stable_95": true,
+          "feature_mean": -0.09043563075987134,
+          "feature_std": 0.8556408322738807,
+          "physics_description": "Dominant orientation cos(2*theta) (+1: horiz/vert, -1: diag)"
+        },
+        {
+          "feature": "raw:hess_gauss_curv_abs",
+          "weight": -0.44709945247749944,
+          "ci95": [
+            -0.7006035835970963,
+            -0.22159479184825245
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.010090355254438013,
+          "feature_std": 0.004121437780311394,
+          "physics_description": "Mean Gaussian curvature magnitude sqrt(|l1*l2|)"
+        },
+        {
+          "feature": "raw:int_kurt",
+          "weight": 0.24331950104037886,
+          "ci95": [
+            -0.05261221037100298,
+            0.4038481175854192
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.19853749948215704,
+          "feature_std": 2.1635315233114922,
+          "physics_description": "Excess kurtosis (heavy-tailed isolated defect vs smooth plateau)"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.49,
+        "log_loss": 1.6088388504644657
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "ppn:aniso_orient_cos2",
+          "weight": 0.12236986663883902
+        },
+        {
+          "feature": "raw:aniso_orient_cos2",
+          "weight": 0.122369866638839
+        },
+        {
+          "feature": "ppn:curv_laplacian_energy",
+          "weight": 0.11403205397018004
+        },
+        {
+          "feature": "raw:int_frac_bright",
+          "weight": 0.1018456465160733
+        },
+        {
+          "feature": "ppn:glcm_contrast",
+          "weight": 0.09457370710086478
+        },
+        {
+          "feature": "ppn:tex_local_var_mean",
+          "weight": 0.08651275598513676
+        }
+      ]
+    }
+  },
+  "simulated_traces": {
+    "sim_0": {
+      "distilled_5term_equation": "R(x) = +10.126 * z(raw:int_mean) +1.991 * z(raw:int_p05) +1.036 * z(raw:rough_rq) +0.736 * z(raw:spat_dev_com_offset) +0.329 * z(raw:grad_edge_density_abs)",
+      "distilled_5term_alpha_l2": 0.001,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.93,
+        "top1_ci95": [
+          0.88,
+          0.98
+        ],
+        "top3": 1.0,
+        "mrr": 0.9616666666666666,
+        "log_loss": 0.18480347000974606,
+        "log_loss_reduction_pct": 93.83110861937925
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:int_mean",
+          "weight": 10.12630679507948,
+          "ci95": [
+            8.367652955298885,
+            11.389062326224416
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.3280248682647631,
+          "feature_std": 0.1518369534077169,
+          "physics_description": "Mean global PFM Amplitude2 [0,1] (mean local piezoresponse)"
+        },
+        {
+          "feature": "raw:int_p05",
+          "weight": 1.990582873059398,
+          "ci95": [
+            0.7195440922865869,
+            3.995438143076361
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.1349445912828087,
+          "feature_std": 0.14160153305241469,
+          "physics_description": "5th-percentile global Amplitude2 (dark domain-wall trench depth)"
+        },
+        {
+          "feature": "raw:rough_rq",
+          "weight": 1.0362946930462245,
+          "ci95": [
+            -0.17005528734747852,
+            2.259011217850584
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.1245637976274663,
+          "feature_std": 0.04933384697936608,
+          "physics_description": "RMS amplitude roughness R_q (std of global Amplitude2)"
+        },
+        {
+          "feature": "raw:spat_dev_com_offset",
+          "weight": 0.7355699321635564,
+          "ci95": [
+            0.10132153221914808,
+            1.5414013619318514
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.10248221205357429,
+          "feature_std": 0.06272760456351636,
+          "physics_description": "Normalized |I-mean| deviation center-of-mass offset"
+        },
+        {
+          "feature": "raw:grad_edge_density_abs",
+          "weight": 0.3290537413213015,
+          "ci95": [
+            -0.2481312411970399,
+            1.2930188004757646
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.521445987654321,
+          "feature_std": 0.2331431071814299,
+          "physics_description": "Edge-pixel fraction with |grad I| > 0.04"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.85,
+        "log_loss": 0.393739199114828
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "raw:int_mean",
+          "weight": 1.2513856567247805
+        },
+        {
+          "feature": "raw:int_frac_bright",
+          "weight": 1.1422545674385585
+        },
+        {
+          "feature": "raw:int_median",
+          "weight": 1.0819833206736362
+        },
+        {
+          "feature": "raw:morph_otsu_thresh",
+          "weight": 1.0706122318379157
+        },
+        {
+          "feature": "raw:int_p95",
+          "weight": 1.038320877150441
+        },
+        {
+          "feature": "raw:int_p05",
+          "weight": 0.9900549307620985
+        }
+      ]
+    },
+    "sim_1": {
+      "distilled_5term_equation": "R(x) = -6.784 * z(raw:int_mean) -4.795 * z(raw:tex_shannon_entropy_global) -2.512 * z(ppn:int_p05) -1.048 * z(raw:morph_max_cc_frac) +1.621 * z(raw:contrast_michelson)",
+      "distilled_5term_alpha_l2": 0.001,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.94,
+        "top1_ci95": [
+          0.89,
+          0.98
+        ],
+        "top3": 1.0,
+        "mrr": 0.97,
+        "log_loss": 0.15316532494069765,
+        "log_loss_reduction_pct": 94.88721584726295
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:int_mean",
+          "weight": -6.784044825810604,
+          "ci95": [
+            -8.171464476805648,
+            -4.632200642297077
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.3280248682647631,
+          "feature_std": 0.1518369534077169,
+          "physics_description": "Mean global PFM Amplitude2 [0,1] (mean local piezoresponse)"
+        },
+        {
+          "feature": "raw:tex_shannon_entropy_global",
+          "weight": -4.794955586865767,
+          "ci95": [
+            -6.353971521183023,
+            -3.907907840226042
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 2.659680307385461,
+          "feature_std": 0.574159478908209,
+          "physics_description": "Global 16-bin Shannon histogram entropy [bits]"
+        },
+        {
+          "feature": "ppn:int_p05",
+          "weight": -2.512141204997613,
+          "ci95": [
+            -3.828883595698766,
+            -1.5355721728549738
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.11329135491200946,
+          "feature_std": 0.09701897029042562,
+          "physics_description": "[Per-patch autoscaled imshow] 5th-percentile global Amplitude2 (dark domain-wall trench depth)"
+        },
+        {
+          "feature": "raw:morph_max_cc_frac",
+          "weight": -1.0479252510713513,
+          "ci95": [
+            -2.0223708884255545,
+            -0.4162234785420299
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.3576825,
+          "feature_std": 0.20548845270172725,
+          "physics_description": "Largest foreground connected-component area fraction"
+        },
+        {
+          "feature": "raw:contrast_michelson",
+          "weight": 1.6205593756578518,
+          "ci95": [
+            0.4416868155200109,
+            3.4941506876308615
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.82812121510377,
+          "feature_std": 0.22247326855114924,
+          "physics_description": "Michelson contrast (max-min)/(max+min)"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.88,
+        "log_loss": 0.290552545683051
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "raw:int_frac_dark",
+          "weight": 1.3958733689449936
+        },
+        {
+          "feature": "raw:contrast_rms_norm",
+          "weight": 1.005305483743733
+        },
+        {
+          "feature": "raw:glcm_energy",
+          "weight": 0.9510891453243401
+        },
+        {
+          "feature": "raw:tex_shannon_entropy_global",
+          "weight": -0.7638733030563202
+        },
+        {
+          "feature": "raw:glcm_homogeneity",
+          "weight": 0.7598640296609301
+        },
+        {
+          "feature": "ppn:contrast_rms_norm",
+          "weight": 0.7585995267741203
+        }
+      ]
+    },
+    "sim_2": {
+      "distilled_5term_equation": "R(x) = -3.029 * z(raw:tex_shannon_entropy_global) -8.039 * z(raw:rough_rq) -3.289 * z(raw:hess_valley_energy) +0.525 * z(ppn:curv_laplacian_energy) -1.418 * z(raw:grad_edge_density_abs)",
+      "distilled_5term_alpha_l2": 0.001,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.92,
+        "top1_ci95": [
+          0.86,
+          0.97
+        ],
+        "top3": 1.0,
+        "mrr": 0.9583333333333335,
+        "log_loss": 0.2576327386871349,
+        "log_loss_reduction_pct": 91.40000790586363
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:tex_shannon_entropy_global",
+          "weight": -3.029106300455869,
+          "ci95": [
+            -4.807247576710174,
+            -1.8692031398942477
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 2.659680307385461,
+          "feature_std": 0.574159478908209,
+          "physics_description": "Global 16-bin Shannon histogram entropy [bits]"
+        },
+        {
+          "feature": "raw:rough_rq",
+          "weight": -8.03858073003168,
+          "ci95": [
+            -9.44578538049611,
+            -5.932947208303445
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.1245637976274663,
+          "feature_std": 0.04933384697936608,
+          "physics_description": "RMS amplitude roughness R_q (std of global Amplitude2)"
+        },
+        {
+          "feature": "raw:hess_valley_energy",
+          "weight": -3.2888171026010826,
+          "ci95": [
+            -4.912336531665073,
+            -2.070819113529668
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.012950405163884425,
+          "feature_std": 0.0057918635101372054,
+          "physics_description": "Mean positive Hessian eigenvalue max(l1, 0) (dark-trench strength)"
+        },
+        {
+          "feature": "ppn:curv_laplacian_energy",
+          "weight": 0.5246563664635204,
+          "ci95": [
+            0.21224030107963957,
+            1.2737692125262692
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.19528536883133388,
+          "feature_std": 0.061412723618251605,
+          "physics_description": "[Per-patch autoscaled imshow] RMS discrete Laplacian energy sqrt(mean((nabla^2 I)^2))"
+        },
+        {
+          "feature": "raw:grad_edge_density_abs",
+          "weight": -1.418172410138381,
+          "ci95": [
+            -3.0385776432967893,
+            0.0047629836201039544
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.521445987654321,
+          "feature_std": 0.2331431071814299,
+          "physics_description": "Edge-pixel fraction with |grad I| > 0.04"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.85,
+        "log_loss": 0.3271132091414345
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "raw:glcm_energy",
+          "weight": 0.7199868333327687
+        },
+        {
+          "feature": "raw:tex_shannon_entropy_global",
+          "weight": -0.7197446871087366
+        },
+        {
+          "feature": "raw:rough_rz",
+          "weight": -0.5693735104688376
+        },
+        {
+          "feature": "raw:psd_log_ac_power",
+          "weight": -0.5031064913365089
+        },
+        {
+          "feature": "raw:grad_edge_density_abs",
+          "weight": -0.4727325781313803
+        },
+        {
+          "feature": "raw:grad_std",
+          "weight": -0.4480410190113227
+        }
+      ]
+    },
+    "sim_3": {
+      "distilled_5term_equation": "R(x) = +5.416 * z(raw:spat_center_to_border_grad) -0.923 * z(ppn:glcm_dissimilarity) +0.415 * z(raw:curv_laplacian_energy) +0.219 * z(raw:spat_radial_peak_conc) -0.269 * z(raw:aniso_orient_cos2)",
+      "distilled_5term_alpha_l2": 0.003,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.68,
+        "top1_ci95": [
+          0.58,
+          0.77
+        ],
+        "top3": 0.93,
+        "mrr": 0.8153333333333334,
+        "log_loss": 0.8619513769209456,
+        "log_loss_reduction_pct": 71.22735617831535
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:spat_center_to_border_grad",
+          "weight": 5.4164325639261595,
+          "ci95": [
+            4.827740351272521,
+            6.485871047069028
+          ],
+          "sign_stable_95": true,
+          "feature_mean": -0.009744830352120464,
+          "feature_std": 0.33130879048320583,
+          "physics_description": "Log ratio of center vs border gradient magnitude"
+        },
+        {
+          "feature": "ppn:glcm_dissimilarity",
+          "weight": -0.9232037360621355,
+          "ci95": [
+            -1.551574108007294,
+            -0.4397044687205017
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 1.5839406336565112,
+          "feature_std": 0.46068170417070475,
+          "physics_description": "[Per-patch autoscaled imshow] GLCM dissimilarity (mean |i-j| across adjacent pixels)"
+        },
+        {
+          "feature": "raw:curv_laplacian_energy",
+          "weight": 0.4148710411041328,
+          "ci95": [
+            0.02763906647681941,
+            0.8022436563326437
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.10048672474479764,
+          "feature_std": 0.03353812004194974,
+          "physics_description": "RMS discrete Laplacian energy sqrt(mean((nabla^2 I)^2))"
+        },
+        {
+          "feature": "raw:spat_radial_peak_conc",
+          "weight": 0.21858002572656396,
+          "ci95": [
+            -0.10025284431493045,
+            0.539913400165271
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.38657514901208756,
+          "feature_std": 0.20634863286351152,
+          "physics_description": "Centrality of peak gradient location (1=center, 0=corner)"
+        },
+        {
+          "feature": "raw:aniso_orient_cos2",
+          "weight": -0.26892755351153647,
+          "ci95": [
+            -0.6437159658484031,
+            0.11696087571582124
+          ],
+          "sign_stable_95": false,
+          "feature_mean": -0.04432335351338907,
+          "feature_std": 0.8630963145692978,
+          "physics_description": "Dominant orientation cos(2*theta) (+1: horiz/vert, -1: diag)"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.62,
+        "log_loss": 0.9716399210233166
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "raw:spat_center_to_border_grad",
+          "weight": 1.0384526637850506
+        },
+        {
+          "feature": "ppn:spat_center_to_border_grad",
+          "weight": 1.037743335698602
+        },
+        {
+          "feature": "raw:spat_center_to_border_std",
+          "weight": 0.485645332596748
+        },
+        {
+          "feature": "ppn:spat_center_to_border_std",
+          "weight": 0.48544288616662806
+        },
+        {
+          "feature": "ppn:psd_log_ac_power",
+          "weight": 0.4476676185962365
+        },
+        {
+          "feature": "raw:psd_log_ac_power",
+          "weight": 0.3356775148872712
+        }
+      ]
+    },
+    "sim_4": {
+      "distilled_5term_equation": "R(x) = +8.625 * z(raw:aniso_coherence) +6.778 * z(raw:aniso_orient_cos2) +0.313 * z(ppn:grad_p90) +0.022 * z(raw:hess_ridge_index) -0.291 * z(raw:contrast_michelson)",
+      "distilled_5term_alpha_l2": 0.001,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.82,
+        "top1_ci95": [
+          0.74,
+          0.89
+        ],
+        "top3": 1.0,
+        "mrr": 0.9033333333333334,
+        "log_loss": 0.4485574004605917,
+        "log_loss_reduction_pct": 85.02678612436735
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:aniso_coherence",
+          "weight": 8.625350254185546,
+          "ci95": [
+            6.816808565643496,
+            10.457926178585938
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.5513313188344701,
+          "feature_std": 0.2605323268422358,
+          "physics_description": "Structure tensor orientational coherence (lmax-lmin)/(lmax+lmin)"
+        },
+        {
+          "feature": "raw:aniso_orient_cos2",
+          "weight": 6.778109796248336,
+          "ci95": [
+            5.139770509232133,
+            7.862093736605532
+          ],
+          "sign_stable_95": true,
+          "feature_mean": -0.04432335351338907,
+          "feature_std": 0.8630963145692978,
+          "physics_description": "Dominant orientation cos(2*theta) (+1: horiz/vert, -1: diag)"
+        },
+        {
+          "feature": "ppn:grad_p90",
+          "weight": 0.31329699054172666,
+          "ci95": [
+            -0.20361267390333582,
+            0.8935406677132985
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.19818420809787898,
+          "feature_std": 0.04457797038472485,
+          "physics_description": "[Per-patch autoscaled imshow] 90th-percentile interior gradient magnitude (sharp wall strength)"
+        },
+        {
+          "feature": "raw:hess_ridge_index",
+          "weight": 0.02200882566597763,
+          "ci95": [
+            -0.5449071384320898,
+            0.7399592407398541
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.6149549756283673,
+          "feature_std": 0.07896017985042587,
+          "physics_description": "Smoothed Hessian ridge/wall index (|l1|-|l2|)/(|l1|+|l2|)"
+        },
+        {
+          "feature": "raw:contrast_michelson",
+          "weight": -0.2910837074770299,
+          "ci95": [
+            -0.6499943296798573,
+            0.024321673869992167
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.82812121510377,
+          "feature_std": 0.22247326855114924,
+          "physics_description": "Michelson contrast (max-min)/(max+min)"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.7,
+        "log_loss": 0.7782106042379563
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "raw:aniso_orient_cos2",
+          "weight": 1.4247594360830507
+        },
+        {
+          "feature": "ppn:aniso_orient_cos2",
+          "weight": 1.4247594360830507
+        },
+        {
+          "feature": "raw:aniso_coherence",
+          "weight": 1.062685934755091
+        },
+        {
+          "feature": "ppn:aniso_coherence",
+          "weight": 1.062685934371825
+        },
+        {
+          "feature": "ppn:hess_gauss_curv_abs",
+          "weight": -0.5564598245460446
+        },
+        {
+          "feature": "ppn:grad_max",
+          "weight": 0.4859176009744278
+        }
+      ]
+    },
+    "sim_5": {
+      "distilled_5term_equation": "R(x) = +6.317 * z(raw:aniso_coherence) -5.470 * z(raw:aniso_orient_cos2) +0.822 * z(raw:hess_ridge_index) -0.384 * z(ppn:hess_gauss_curv_abs) +0.617 * z(raw:morph_max_cc_frac)",
+      "distilled_5term_alpha_l2": 0.001,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.9,
+        "top1_ci95": [
+          0.84,
+          0.95
+        ],
+        "top3": 0.97,
+        "mrr": 0.9366666666666665,
+        "log_loss": 0.4147629401164562,
+        "log_loss_reduction_pct": 86.15487292446191
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:aniso_coherence",
+          "weight": 6.3172794072500205,
+          "ci95": [
+            4.294649417604212,
+            8.74449727790145
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.5513313188344701,
+          "feature_std": 0.2605323268422358,
+          "physics_description": "Structure tensor orientational coherence (lmax-lmin)/(lmax+lmin)"
+        },
+        {
+          "feature": "raw:aniso_orient_cos2",
+          "weight": -5.469890974450941,
+          "ci95": [
+            -7.3327728689612925,
+            -3.826222679046534
+          ],
+          "sign_stable_95": true,
+          "feature_mean": -0.04432335351338907,
+          "feature_std": 0.8630963145692978,
+          "physics_description": "Dominant orientation cos(2*theta) (+1: horiz/vert, -1: diag)"
+        },
+        {
+          "feature": "raw:hess_ridge_index",
+          "weight": 0.8222277633617425,
+          "ci95": [
+            0.20824825594395094,
+            1.6563158823320534
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.6149549756283673,
+          "feature_std": 0.07896017985042587,
+          "physics_description": "Smoothed Hessian ridge/wall index (|l1|-|l2|)/(|l1|+|l2|)"
+        },
+        {
+          "feature": "ppn:hess_gauss_curv_abs",
+          "weight": -0.38432156953708096,
+          "ci95": [
+            -0.9737401782424,
+            0.17428084153330953
+          ],
+          "sign_stable_95": false,
+          "feature_mean": 0.01874849081996011,
+          "feature_std": 0.005380715065287288,
+          "physics_description": "[Per-patch autoscaled imshow] Mean Gaussian curvature magnitude sqrt(|l1*l2|)"
+        },
+        {
+          "feature": "raw:morph_max_cc_frac",
+          "weight": 0.6174152735545352,
+          "ci95": [
+            0.06754188240864778,
+            1.2848506113272178
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.3576825,
+          "feature_std": 0.20548845270172725,
+          "physics_description": "Largest foreground connected-component area fraction"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.75,
+        "log_loss": 0.5530063382203616
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "ppn:aniso_orient_cos2",
+          "weight": -1.3104053009716763
+        },
+        {
+          "feature": "raw:aniso_orient_cos2",
+          "weight": -1.310405300971676
+        },
+        {
+          "feature": "raw:aniso_coherence",
+          "weight": 1.1622350196532352
+        },
+        {
+          "feature": "ppn:aniso_coherence",
+          "weight": 1.1622350192697404
+        },
+        {
+          "feature": "ppn:hess_gauss_curv_abs",
+          "weight": -0.864670244865824
+        },
+        {
+          "feature": "raw:int_frac_bright",
+          "weight": -0.8578393054738656
+        }
+      ]
+    },
+    "sim_6": {
+      "distilled_5term_equation": "R(x) = +1.205 * z(raw:grad_to_std_ratio) +0.674 * z(raw:psd_spectral_centroid) +0.685 * z(raw:aniso_coherence) +0.613 * z(raw:int_mean) -0.517 * z(raw:aniso_orient_sin2)",
+      "distilled_5term_alpha_l2": 0.03,
+      "distilled_5term_oof_5fold": {
+        "top1": 0.56,
+        "top1_ci95": [
+          0.46,
+          0.66
+        ],
+        "top3": 0.87,
+        "mrr": 0.7183639781271361,
+        "log_loss": 1.3930864948992474,
+        "log_loss_reduction_pct": 53.497630372471264
+      },
+      "distilled_5term_terms": [
+        {
+          "feature": "raw:grad_to_std_ratio",
+          "weight": 1.2047965416171664,
+          "ci95": [
+            0.8006678168351556,
+            1.6189065430380314
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.4642645148008587,
+          "feature_std": 0.13853622589763268,
+          "physics_description": "High-frequency gradient-to-roughness ratio mean(|grad I|)/R_q"
+        },
+        {
+          "feature": "raw:psd_spectral_centroid",
+          "weight": 0.6743116232256203,
+          "ci95": [
+            0.41405831640777147,
+            0.9877099446416054
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.13112291081897712,
+          "feature_std": 0.03841894342351736,
+          "physics_description": "Power-weighted radial spatial frequency centroid [cyc/px]"
+        },
+        {
+          "feature": "raw:aniso_coherence",
+          "weight": 0.6852316941010934,
+          "ci95": [
+            0.3803758401978156,
+            1.099298447905933
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.5513313188344701,
+          "feature_std": 0.2605323268422358,
+          "physics_description": "Structure tensor orientational coherence (lmax-lmin)/(lmax+lmin)"
+        },
+        {
+          "feature": "raw:int_mean",
+          "weight": 0.6125828163212789,
+          "ci95": [
+            0.3752628384439107,
+            0.8889129500046913
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.3280248682647631,
+          "feature_std": 0.1518369534077169,
+          "physics_description": "Mean global PFM Amplitude2 [0,1] (mean local piezoresponse)"
+        },
+        {
+          "feature": "raw:aniso_orient_sin2",
+          "weight": -0.5173885208056763,
+          "ci95": [
+            -0.8249879794215855,
+            -0.24466128928524186
+          ],
+          "sign_stable_95": true,
+          "feature_mean": 0.06525865125368818,
+          "feature_std": 0.49884015530706055,
+          "physics_description": "Dominant orientation sin(2*theta)"
+        }
+      ],
+      "full_l2_raw_plus_ppn_oof_5fold": {
+        "top1": 0.57,
+        "log_loss": 1.3740279993326174
+      },
+      "full_l2_top6_weights": [
+        {
+          "feature": "raw:morph_perimeter_density",
+          "weight": 0.17905011477806582
+        },
+        {
+          "feature": "ppn:morph_perimeter_density",
+          "weight": 0.17905011477806582
+        },
+        {
+          "feature": "raw:int_frac_bright",
+          "weight": 0.17899364534638348
+        },
+        {
+          "feature": "ppn:spat_center_minus_border_int",
+          "weight": -0.16839598458180147
+        },
+        {
+          "feature": "ppn:aniso_orient_sin2",
+          "weight": -0.15145259879712145
+        },
+        {
+          "feature": "raw:aniso_orient_sin2",
+          "weight": -0.15145259879712142
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Python / Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw dataset (download via scripts/download_data.py — do not redistribute raw files)
+data/raw/
+*.ibw
+*.pkl
+
+# OS / IDE artifacts
+.DS_Store
+*.swp
+*.tmp

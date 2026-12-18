@@ -1,0 +1,4762 @@
+{
+  "raw_feature_names": [
+    "int_mean",
+    "int_median",
+    "int_p05",
+    "int_p95",
+    "int_min",
+    "int_max",
+    "int_iqr",
+    "int_p95_p05",
+    "int_skew",
+    "int_kurt",
+    "int_frac_dark",
+    "int_frac_bright",
+    "rough_rq",
+    "rough_ra",
+    "rough_rz",
+    "contrast_michelson",
+    "contrast_rms_norm",
+    "grad_mean",
+    "grad_p90",
+    "grad_max",
+    "grad_std",
+    "grad_edge_density_abs",
+    "grad_edge_density_rel",
+    "grad_to_std_ratio",
+    "curv_laplacian_energy",
+    "curv_laplacian_mean",
+    "hess_ridge_index",
+    "hess_valley_energy",
+    "hess_ridge_energy",
+    "hess_blob_index",
+    "hess_mean_curv_abs",
+    "hess_gauss_curv_abs",
+    "hess_saddle_frac",
+    "tex_shannon_entropy_global",
+    "tex_shannon_entropy_norm",
+    "glcm_contrast",
+    "glcm_homogeneity",
+    "glcm_dissimilarity",
+    "glcm_energy",
+    "tex_local_var_mean",
+    "tex_local_var_entropy",
+    "psd_low_frac",
+    "psd_mid_frac",
+    "psd_high_frac",
+    "psd_spectral_centroid",
+    "psd_powerlaw_slope",
+    "psd_dominant_wavelength",
+    "psd_log_ac_power",
+    "morph_otsu_thresh",
+    "morph_otsu_sep",
+    "morph_fg_frac",
+    "morph_domain_count",
+    "morph_euler",
+    "morph_max_cc_frac",
+    "morph_mean_cc_frac",
+    "morph_perimeter_density",
+    "morph_autocorr_len",
+    "aniso_coherence",
+    "aniso_orient_cos2",
+    "aniso_orient_sin2",
+    "spat_center_minus_border_int",
+    "spat_center_to_border_grad",
+    "spat_center_to_border_std",
+    "spat_radial_peak_conc",
+    "spat_com_offset",
+    "spat_dev_com_offset"
+  ],
+  "ppn_feature_names": [
+    "int_mean",
+    "int_median",
+    "int_p05",
+    "int_p95",
+    "int_iqr",
+    "int_p95_p05",
+    "int_skew",
+    "int_kurt",
+    "int_frac_dark",
+    "int_frac_bright",
+    "rough_rq",
+    "rough_ra",
+    "contrast_rms_norm",
+    "grad_mean",
+    "grad_p90",
+    "grad_max",
+    "grad_std",
+    "grad_edge_density_abs",
+    "grad_edge_density_rel",
+    "grad_to_std_ratio",
+    "curv_laplacian_energy",
+    "curv_laplacian_mean",
+    "hess_ridge_index",
+    "hess_valley_energy",
+    "hess_ridge_energy",
+    "hess_blob_index",
+    "hess_mean_curv_abs",
+    "hess_gauss_curv_abs",
+    "hess_saddle_frac",
+    "tex_shannon_entropy_global",
+    "tex_shannon_entropy_norm",
+    "glcm_contrast",
+    "glcm_homogeneity",
+    "glcm_dissimilarity",
+    "glcm_energy",
+    "tex_local_var_mean",
+    "tex_local_var_entropy",
+    "psd_low_frac",
+    "psd_mid_frac",
+    "psd_high_frac",
+    "psd_spectral_centroid",
+    "psd_powerlaw_slope",
+    "psd_dominant_wavelength",
+    "psd_log_ac_power",
+    "morph_otsu_thresh",
+    "morph_otsu_sep",
+    "morph_fg_frac",
+    "morph_domain_count",
+    "morph_euler",
+    "morph_max_cc_frac",
+    "morph_mean_cc_frac",
+    "morph_perimeter_density",
+    "morph_autocorr_len",
+    "aniso_coherence",
+    "aniso_orient_cos2",
+    "aniso_orient_sin2",
+    "spat_center_minus_border_int",
+    "spat_center_to_border_grad",
+    "spat_center_to_border_std",
+    "spat_radial_peak_conc",
+    "spat_com_offset",
+    "spat_dev_com_offset"
+  ],
+  "by_trace": {
+    "gpt_0": {
+      "raw_full": {
+        "best_alpha": 0.01,
+        "l2_norm": 4.989634647026911,
+        "weights": {
+          "int_mean": 0.22233913448130094,
+          "int_median": -0.3164043101957373,
+          "int_p05": -0.9386443731268989,
+          "int_p95": -0.41817715695327057,
+          "int_min": -0.021744138142311062,
+          "int_max": 0.6019530017039495,
+          "int_iqr": -0.01682307272602682,
+          "int_p95_p05": 0.4332174911259591,
+          "int_skew": 0.028972835569597895,
+          "int_kurt": -0.6270967502213719,
+          "int_frac_dark": -0.2847352042463201,
+          "int_frac_bright": -0.19011576837915714,
+          "rough_rq": -0.1937857199412679,
+          "rough_ra": -0.3103014134119276,
+          "rough_rz": 0.6155193328309386,
+          "contrast_michelson": -0.09168328038303604,
+          "contrast_rms_norm": -0.025649138117221113,
+          "grad_mean": -0.5288445915507232,
+          "grad_p90": 1.1755433929120633,
+          "grad_max": -0.4544896992701772,
+          "grad_std": -0.9153577231936496,
+          "grad_edge_density_abs": -0.9736582228052918,
+          "grad_edge_density_rel": 0.08226781548421912,
+          "grad_to_std_ratio": -0.6784024231389356,
+          "curv_laplacian_energy": 2.24267957221239,
+          "curv_laplacian_mean": 0.26049465628315277,
+          "hess_ridge_index": -0.23182382644830735,
+          "hess_valley_energy": 0.7554047764821544,
+          "hess_ridge_energy": 0.8268887871115578,
+          "hess_blob_index": -0.09683637058041095,
+          "hess_mean_curv_abs": 0.3552136219066399,
+          "hess_gauss_curv_abs": 0.28132903173426294,
+          "hess_saddle_frac": -0.261951391819234,
+          "tex_shannon_entropy_global": 0.3078313121587994,
+          "tex_shannon_entropy_norm": 0.5163234739578392,
+          "glcm_contrast": -1.0250285617843256,
+          "glcm_homogeneity": 0.8841139600875728,
+          "glcm_dissimilarity": -0.7875343368343477,
+          "glcm_energy": 0.29409280100655666,
+          "tex_local_var_mean": -0.402036158647274,
+          "tex_local_var_entropy": -0.40363857723588165,
+          "psd_low_frac": 0.4052014542495738,
+          "psd_mid_frac": -0.5007993264680988,
+          "psd_high_frac": -0.0622801258108001,
+          "psd_spectral_centroid": 0.4850574867118203,
+          "psd_powerlaw_slope": -0.10905483855251079,
+          "psd_dominant_wavelength": -0.3490247463406646,
+          "psd_log_ac_power": 0.015919817431819385,
+          "morph_otsu_thresh": 0.1552510494996997,
+          "morph_otsu_sep": -0.054251766028480405,
+          "morph_fg_frac": 1.5532598977174412,
+          "morph_domain_count": -0.3872168599838416,
+          "morph_euler": 0.06746070979896072,
+          "morph_max_cc_frac": -0.7006191584996226,
+          "morph_mean_cc_frac": -1.3726136264601891,
+          "morph_perimeter_density": -0.9632288014953103,
+          "morph_autocorr_len": -0.859209963568699,
+          "aniso_coherence": -0.1974204317554545,
+          "aniso_orient_cos2": 0.47000508472663455,
+          "aniso_orient_sin2": 0.029103873712463896,
+          "spat_center_minus_border_int": -0.15852353895164867,
+          "spat_center_to_border_grad": -0.21539842936337902,
+          "spat_center_to_border_std": 0.03645245195705396,
+          "spat_radial_peak_conc": 0.04889987569169132,
+          "spat_com_offset": -0.4075802741252882,
+          "spat_dev_com_offset": 0.38326702068782076
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": 2.24267957221239
+          },
+          {
+            "feature": "morph_fg_frac",
+            "weight": 1.5532598977174412
+          },
+          {
+            "feature": "morph_mean_cc_frac",
+            "weight": -1.3726136264601891
+          },
+          {
+            "feature": "grad_p90",
+            "weight": 1.1755433929120633
+          },
+          {
+            "feature": "glcm_contrast",
+            "weight": -1.0250285617843256
+          },
+          {
+            "feature": "grad_edge_density_abs",
+            "weight": -0.9736582228052918
+          },
+          {
+            "feature": "morph_perimeter_density",
+            "weight": -0.9632288014953103
+          },
+          {
+            "feature": "int_p05",
+            "weight": -0.9386443731268989
+          },
+          {
+            "feature": "grad_std",
+            "weight": -0.9153577231936496
+          },
+          {
+            "feature": "glcm_homogeneity",
+            "weight": 0.8841139600875728
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.01,
+        "l2_norm": 4.8648408186580125,
+        "weights": {
+          "int_mean": -0.20522786922972047,
+          "int_median": -0.741311821805591,
+          "int_p05": -0.5582245802330825,
+          "int_p95": -0.1995143232780638,
+          "int_iqr": -0.019944709394741713,
+          "int_p95_p05": 0.28029454489863775,
+          "int_skew": -0.1006653014776369,
+          "int_kurt": -0.8466563845572469,
+          "int_frac_dark": 0.039481096466756994,
+          "int_frac_bright": 0.7411670239009142,
+          "rough_rq": -0.08763226959431882,
+          "rough_ra": -0.32241708777369504,
+          "contrast_rms_norm": -0.38254882742572466,
+          "grad_mean": -0.7224653980957548,
+          "grad_p90": 1.0999507571128972,
+          "grad_max": 0.3046444759468657,
+          "grad_std": -0.5973838224894267,
+          "grad_edge_density_abs": -0.12700567757262413,
+          "grad_edge_density_rel": -0.05836240819529312,
+          "grad_to_std_ratio": -0.4825738077369113,
+          "curv_laplacian_energy": 2.0625239359224103,
+          "curv_laplacian_mean": 0.20261167365756183,
+          "hess_ridge_index": -0.10067321662957794,
+          "hess_valley_energy": 0.5350220238659782,
+          "hess_ridge_energy": 0.3531075243119673,
+          "hess_blob_index": -0.29792980132424246,
+          "hess_mean_curv_abs": 0.27870519305999486,
+          "hess_gauss_curv_abs": 0.520268813431574,
+          "hess_saddle_frac": -0.3259021574429897,
+          "tex_shannon_entropy_global": 0.3494750180824752,
+          "tex_shannon_entropy_norm": 0.3494750180824752,
+          "glcm_contrast": -0.815643304727567,
+          "glcm_homogeneity": 1.0253453454594885,
+          "glcm_dissimilarity": -1.2920264780333353,
+          "glcm_energy": 0.1518068600297662,
+          "tex_local_var_mean": -0.8465707089329099,
+          "tex_local_var_entropy": 0.201043674128641,
+          "psd_low_frac": 0.3198950990598247,
+          "psd_mid_frac": -0.4258420020843879,
+          "psd_high_frac": 0.0812588829279625,
+          "psd_spectral_centroid": 0.22693930460714143,
+          "psd_powerlaw_slope": -0.1270586244391442,
+          "psd_dominant_wavelength": -0.3005220502568029,
+          "psd_log_ac_power": -0.1411953271240993,
+          "morph_otsu_thresh": 0.03167407046122244,
+          "morph_otsu_sep": -0.1556768005326789,
+          "morph_fg_frac": 1.5084642987610681,
+          "morph_domain_count": -0.7634884391294079,
+          "morph_euler": 0.06843148198781156,
+          "morph_max_cc_frac": -0.6286954328937345,
+          "morph_mean_cc_frac": -1.5410932672388424,
+          "morph_perimeter_density": -1.0707157755714134,
+          "morph_autocorr_len": -1.0052634870455952,
+          "aniso_coherence": -0.3208653741351517,
+          "aniso_orient_cos2": 0.4295395992241871,
+          "aniso_orient_sin2": 0.045597331581663146,
+          "spat_center_minus_border_int": -0.1001315543602245,
+          "spat_center_to_border_grad": -0.028885506548029117,
+          "spat_center_to_border_std": 0.04151961719861702,
+          "spat_radial_peak_conc": 0.10120061915041391,
+          "spat_com_offset": -0.4948952331944443,
+          "spat_dev_com_offset": 0.4050821476682742
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": 2.0625239359224103
+          },
+          {
+            "feature": "morph_mean_cc_frac",
+            "weight": -1.5410932672388424
+          },
+          {
+            "feature": "morph_fg_frac",
+            "weight": 1.5084642987610681
+          },
+          {
+            "feature": "glcm_dissimilarity",
+            "weight": -1.2920264780333353
+          },
+          {
+            "feature": "grad_p90",
+            "weight": 1.0999507571128972
+          },
+          {
+            "feature": "morph_perimeter_density",
+            "weight": -1.0707157755714134
+          },
+          {
+            "feature": "glcm_homogeneity",
+            "weight": 1.0253453454594885
+          },
+          {
+            "feature": "morph_autocorr_len",
+            "weight": -1.0052634870455952
+          },
+          {
+            "feature": "int_kurt",
+            "weight": -0.8466563845572469
+          },
+          {
+            "feature": "tex_local_var_mean",
+            "weight": -0.8465707089329099
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.03,
+        "l2_norm": 3.0663558003248297,
+        "weights": {
+          "raw:int_mean": 0.04532728516664905,
+          "raw:int_median": -0.11044549813755898,
+          "raw:int_p05": -0.2814801578259919,
+          "raw:int_p95": -0.08213746040144945,
+          "raw:int_min": -0.07059373062496796,
+          "raw:int_max": 0.05637654526315189,
+          "raw:int_iqr": 0.20083382097301544,
+          "raw:int_p95_p05": 0.17800066064092296,
+          "raw:int_skew": -0.03948517165385908,
+          "raw:int_kurt": -0.26644594276804645,
+          "raw:int_frac_dark": -0.2943989168740266,
+          "raw:int_frac_bright": -0.24650995715760113,
+          "raw:rough_rq": 0.03788401033736362,
+          "raw:rough_ra": 0.019792234412356176,
+          "raw:rough_rz": 0.11098709700922049,
+          "raw:contrast_michelson": 0.021172849437572215,
+          "raw:contrast_rms_norm": 0.00949368084427168,
+          "raw:grad_mean": -0.1526534758887003,
+          "raw:grad_p90": 0.517201929207173,
+          "raw:grad_max": -0.30865767264360655,
+          "raw:grad_std": -0.2642843550680011,
+          "raw:grad_edge_density_abs": -0.4584307852293004,
+          "raw:grad_edge_density_rel": 0.06843470645979591,
+          "raw:grad_to_std_ratio": -0.32620192024252087,
+          "raw:curv_laplacian_energy": 0.9969983967983576,
+          "raw:curv_laplacian_mean": 0.12529147452757566,
+          "raw:hess_ridge_index": -0.060042724938979365,
+          "raw:hess_valley_energy": 0.44186459359884206,
+          "raw:hess_ridge_energy": 0.4464060810192371,
+          "raw:hess_blob_index": -0.06392593651225952,
+          "raw:hess_mean_curv_abs": 0.31028398735975604,
+          "raw:hess_gauss_curv_abs": 0.2661706790932166,
+          "raw:hess_saddle_frac": -0.13182056247150625,
+          "raw:tex_shannon_entropy_global": 0.1151280188499007,
+          "raw:tex_shannon_entropy_norm": 0.21274229446390705,
+          "raw:glcm_contrast": -0.40055442840279676,
+          "raw:glcm_homogeneity": 0.3957326093532724,
+          "raw:glcm_dissimilarity": -0.3345711134749769,
+          "raw:glcm_energy": 0.20897329540086576,
+          "raw:tex_local_var_mean": -0.13035382041203053,
+          "raw:tex_local_var_entropy": -0.07887940203069879,
+          "raw:psd_low_frac": 0.17458886097469892,
+          "raw:psd_mid_frac": -0.21669828423388235,
+          "raw:psd_high_frac": -0.015219747560560421,
+          "raw:psd_spectral_centroid": 0.164378567894289,
+          "raw:psd_powerlaw_slope": -0.021907438193621794,
+          "raw:psd_dominant_wavelength": -0.18129394873315924,
+          "raw:psd_log_ac_power": 0.059713695361425324,
+          "raw:morph_otsu_thresh": 0.06072736218522733,
+          "raw:morph_otsu_sep": 0.004667729794714901,
+          "raw:morph_fg_frac": 0.6635535513481395,
+          "raw:morph_domain_count": -0.19641826828697678,
+          "raw:morph_euler": 0.03567426936209374,
+          "raw:morph_max_cc_frac": -0.2927814895773043,
+          "raw:morph_mean_cc_frac": -0.6125575609876822,
+          "raw:morph_perimeter_density": -0.3679436017261518,
+          "raw:morph_autocorr_len": -0.3885408181090787,
+          "raw:aniso_coherence": -0.08022970599555614,
+          "raw:aniso_orient_cos2": 0.23298101243720545,
+          "raw:aniso_orient_sin2": 0.023210263542483924,
+          "raw:spat_center_minus_border_int": -0.06548147948684387,
+          "raw:spat_center_to_border_grad": -0.07294088800540269,
+          "raw:spat_center_to_border_std": 0.010960766130556916,
+          "raw:spat_radial_peak_conc": 0.03129532780532622,
+          "raw:spat_com_offset": -0.15667206082631405,
+          "raw:spat_dev_com_offset": 0.1791635516665052,
+          "ppn:int_mean": -0.050910853667280605,
+          "ppn:int_median": -0.28134805615128367,
+          "ppn:int_p05": -0.3792166662524337,
+          "ppn:int_p95": -0.18131111446772247,
+          "ppn:int_iqr": -0.2677566232223548,
+          "ppn:int_p95_p05": 0.15054634315104853,
+          "ppn:int_skew": -0.03948517165386235,
+          "ppn:int_kurt": -0.26644594276804645,
+          "ppn:int_frac_dark": 0.06855727121563093,
+          "ppn:int_frac_bright": 0.30065015481941093,
+          "ppn:rough_rq": -0.23527907904787884,
+          "ppn:rough_ra": -0.30801937992780204,
+          "ppn:contrast_rms_norm": -0.12988183192612662,
+          "ppn:grad_mean": -0.5666137539740512,
+          "ppn:grad_p90": 0.3517102327674189,
+          "ppn:grad_max": 0.1578189558579692,
+          "ppn:grad_std": -0.1548324476503019,
+          "ppn:grad_edge_density_abs": 0.008498978899747394,
+          "ppn:grad_edge_density_rel": 0.06843470645979591,
+          "ppn:grad_to_std_ratio": -0.3269035927777231,
+          "ppn:curv_laplacian_energy": 0.9189111513191308,
+          "ppn:curv_laplacian_mean": 0.1418023269373247,
+          "ppn:hess_ridge_index": -0.059956867903456806,
+          "ppn:hess_valley_energy": 0.08458331215098902,
+          "ppn:hess_ridge_energy": 0.10070064040850918,
+          "ppn:hess_blob_index": -0.06385454279563664,
+          "ppn:hess_mean_curv_abs": -0.0381656888846423,
+          "ppn:hess_gauss_curv_abs": 0.08819530866758256,
+          "ppn:hess_saddle_frac": -0.13182056247150625,
+          "ppn:tex_shannon_entropy_global": 0.21274229446390705,
+          "ppn:tex_shannon_entropy_norm": 0.21274229446390705,
+          "ppn:glcm_contrast": -0.2964702710949373,
+          "ppn:glcm_homogeneity": 0.4534656730953728,
+          "ppn:glcm_dissimilarity": -0.5329552836095416,
+          "ppn:glcm_energy": -0.2010654573943537,
+          "ppn:tex_local_var_mean": -0.3621490046614727,
+          "ppn:tex_local_var_entropy": -0.07887940203069879,
+          "ppn:psd_low_frac": 0.1745888609746989,
+          "ppn:psd_mid_frac": -0.21669828423388268,
+          "ppn:psd_high_frac": -0.015219747560561369,
+          "ppn:psd_spectral_centroid": 0.16437856789428837,
+          "ppn:psd_powerlaw_slope": -0.02190743819362412,
+          "ppn:psd_dominant_wavelength": -0.18129394873315924,
+          "ppn:psd_log_ac_power": -0.0215984319332044,
+          "ppn:morph_otsu_thresh": -0.008755233960170536,
+          "ppn:morph_otsu_sep": 0.004667728947956216,
+          "ppn:morph_fg_frac": 0.6635535513481395,
+          "ppn:morph_domain_count": -0.19641826828697678,
+          "ppn:morph_euler": 0.03567426936209374,
+          "ppn:morph_max_cc_frac": -0.2927814895773043,
+          "ppn:morph_mean_cc_frac": -0.6125575609876822,
+          "ppn:morph_perimeter_density": -0.3679436017261518,
+          "ppn:morph_autocorr_len": -0.3885408181090794,
+          "ppn:aniso_coherence": -0.08022970673173845,
+          "ppn:aniso_orient_cos2": 0.23298101243720545,
+          "ppn:aniso_orient_sin2": 0.023210263542484927,
+          "ppn:spat_center_minus_border_int": -0.11255145116907242,
+          "ppn:spat_center_to_border_grad": -0.07530797978528374,
+          "ppn:spat_center_to_border_std": 0.00916200817090425,
+          "ppn:spat_radial_peak_conc": 0.03129532780532622,
+          "ppn:spat_com_offset": -0.15667198834503476,
+          "ppn:spat_dev_com_offset": 0.17916347990721923
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "raw:curv_laplacian_energy",
+            "weight": 0.9969983967983576
+          },
+          {
+            "feature": "ppn:curv_laplacian_energy",
+            "weight": 0.9189111513191308
+          },
+          {
+            "feature": "ppn:morph_fg_frac",
+            "weight": 0.6635535513481395
+          },
+          {
+            "feature": "raw:morph_fg_frac",
+            "weight": 0.6635535513481395
+          },
+          {
+            "feature": "raw:morph_mean_cc_frac",
+            "weight": -0.6125575609876822
+          },
+          {
+            "feature": "ppn:morph_mean_cc_frac",
+            "weight": -0.6125575609876822
+          },
+          {
+            "feature": "ppn:grad_mean",
+            "weight": -0.5666137539740512
+          },
+          {
+            "feature": "ppn:glcm_dissimilarity",
+            "weight": -0.5329552836095416
+          },
+          {
+            "feature": "raw:grad_p90",
+            "weight": 0.517201929207173
+          },
+          {
+            "feature": "raw:grad_edge_density_abs",
+            "weight": -0.4584307852293004
+          }
+        ]
+      },
+      "l1_raw_plus_ppn": {
+        "best_alpha": 0.01,
+        "n_nonzero": 69,
+        "nonzero_weights": [
+          {
+            "feature": "ppn:glcm_dissimilarity",
+            "weight": -2.932487228311084
+          },
+          {
+            "feature": "ppn:curv_laplacian_energy",
+            "weight": 2.012675223046762
+          },
+          {
+            "feature": "raw:grad_p90",
+            "weight": 1.6400993406243076
+          },
+          {
+            "feature": "raw:glcm_contrast",
+            "weight": -1.327097320627397
+          },
+          {
+            "feature": "raw:grad_std",
+            "weight": -1.0095908255125698
+          },
+          {
+            "feature": "raw:curv_laplacian_energy",
+            "weight": 0.9439339249374555
+          },
+          {
+            "feature": "ppn:grad_mean",
+            "weight": -0.892729459800958
+          },
+          {
+            "feature": "raw:hess_ridge_energy",
+            "weight": 0.8660470107583121
+          },
+          {
+            "feature": "raw:hess_valley_energy",
+            "weight": 0.8084683282113554
+          },
+          {
+            "feature": "ppn:morph_fg_frac",
+            "weight": 0.8058828085624137
+          },
+          {
+            "feature": "raw:morph_fg_frac",
+            "weight": 0.8058828085624137
+          },
+          {
+            "feature": "ppn:morph_mean_cc_frac",
+            "weight": -0.7272302026838711
+          },
+          {
+            "feature": "raw:morph_mean_cc_frac",
+            "weight": -0.7272302026838711
+          },
+          {
+            "feature": "raw:grad_edge_density_abs",
+            "weight": -0.6493760992264441
+          },
+          {
+            "feature": "ppn:int_p05",
+            "weight": -0.542509284111202
+          },
+          {
+            "feature": "raw:morph_perimeter_density",
+            "weight": -0.5033151086666232
+          },
+          {
+            "feature": "ppn:morph_perimeter_density",
+            "weight": -0.5033151086666232
+          },
+          {
+            "feature": "ppn:morph_autocorr_len",
+            "weight": -0.4302663175121923
+          },
+          {
+            "feature": "raw:morph_autocorr_len",
+            "weight": -0.4302663175121815
+          },
+          {
+            "feature": "raw:morph_max_cc_frac",
+            "weight": -0.39928238923164816
+          },
+          {
+            "feature": "ppn:morph_max_cc_frac",
+            "weight": -0.39928238923164816
+          },
+          {
+            "feature": "ppn:psd_mid_frac",
+            "weight": -0.2741601416325391
+          },
+          {
+            "feature": "raw:psd_mid_frac",
+            "weight": -0.27416014163251873
+          },
+          {
+            "feature": "raw:int_kurt",
+            "weight": -0.2641068776154317
+          },
+          {
+            "feature": "ppn:int_kurt",
+            "weight": -0.26410687761541385
+          },
+          {
+            "feature": "ppn:tex_shannon_entropy_global",
+            "weight": 0.2570824550272709
+          },
+          {
+            "feature": "raw:tex_shannon_entropy_norm",
+            "weight": 0.2570824550272709
+          },
+          {
+            "feature": "ppn:tex_shannon_entropy_norm",
+            "weight": 0.2570824550272709
+          },
+          {
+            "feature": "ppn:aniso_orient_cos2",
+            "weight": 0.2566085301425368
+          },
+          {
+            "feature": "raw:aniso_orient_cos2",
+            "weight": 0.2566085301424998
+          },
+          {
+            "feature": "raw:int_p05",
+            "weight": -0.22070260511875583
+          },
+          {
+            "feature": "raw:int_frac_bright",
+            "weight": -0.20976477168764152
+          },
+          {
+            "feature": "raw:hess_gauss_curv_abs",
+            "weight": 0.20018775674042638
+          },
+          {
+            "feature": "raw:curv_laplacian_mean",
+            "weight": 0.19528659026259723
+          },
+          {
+            "feature": "ppn:morph_domain_count",
+            "weight": -0.19366345195749748
+          },
+          {
+            "feature": "raw:morph_domain_count",
+            "weight": -0.19366345195749748
+          },
+          {
+            "feature": "raw:glcm_homogeneity",
+            "weight": 0.1856853758784828
+          },
+          {
+            "feature": "raw:int_frac_dark",
+            "weight": -0.1801816577262898
+          },
+          {
+            "feature": "raw:spat_dev_com_offset",
+            "weight": 0.17764843154475726
+          },
+          {
+            "feature": "ppn:spat_dev_com_offset",
+            "weight": 0.1776456764659081
+          },
+          {
+            "feature": "ppn:int_median",
+            "weight": -0.16718701029024546
+          },
+          {
+            "feature": "raw:psd_dominant_wavelength",
+            "weight": -0.16429466794711603
+          },
+          {
+            "feature": "ppn:psd_dominant_wavelength",
+            "weight": -0.16429466794711603
+          },
+          {
+            "feature": "ppn:rough_ra",
+            "weight": -0.16314702175074203
+          },
+          {
+            "feature": "raw:spat_com_offset",
+            "weight": -0.16107987430087017
+          },
+          {
+            "feature": "ppn:spat_com_offset",
+            "weight": -0.1610760266038191
+          },
+          {
+            "feature": "ppn:int_frac_bright",
+            "weight": 0.14404899962061912
+          },
+          {
+            "feature": "ppn:hess_saddle_frac",
+            "weight": -0.1221545110212823
+          },
+          {
+            "feature": "raw:hess_saddle_frac",
+            "weight": -0.1221545110212823
+          },
+          {
+            "feature": "ppn:int_iqr",
+            "weight": -0.11297113403082457
+          },
+          {
+            "feature": "ppn:spat_center_minus_border_int",
+            "weight": -0.11040391113945269
+          },
+          {
+            "feature": "ppn:spat_center_to_border_grad",
+            "weight": -0.10500251665894787
+          },
+          {
+            "feature": "ppn:curv_laplacian_mean",
+            "weight": 0.06271976459485439
+          },
+          {
+            "feature": "ppn:aniso_coherence",
+            "weight": -0.062362447828013604
+          },
+          {
+            "feature": "raw:aniso_coherence",
+            "weight": -0.06236241348301027
+          },
+          {
+            "feature": "ppn:grad_max",
+            "weight": 0.05124402471543273
+          },
+          {
+            "feature": "raw:hess_ridge_index",
+            "weight": -0.03483710318496219
+          },
+          {
+            "feature": "ppn:hess_ridge_index",
+            "weight": -0.029570712516997926
+          },
+          {
+            "feature": "ppn:psd_powerlaw_slope",
+            "weight": -0.017888908749161787
+          },
+          {
+            "feature": "raw:psd_powerlaw_slope",
+            "weight": -0.0178889087489267
+          },
+          {
+            "feature": "ppn:aniso_orient_sin2",
+            "weight": 0.015479124906063254
+          },
+          {
+            "feature": "raw:aniso_orient_sin2",
+            "weight": 0.015479124906002421
+          },
+          {
+            "feature": "ppn:psd_low_frac",
+            "weight": 0.013020208300587284
+          },
+          {
+            "feature": "raw:psd_low_frac",
+            "weight": 0.013020208300571106
+          },
+          {
+            "feature": "raw:spat_center_minus_border_int",
+            "weight": -0.011042431403815119
+          },
+          {
+            "feature": "raw:grad_edge_density_rel",
+            "weight": 0.004512056142777746
+          },
+          {
+            "feature": "ppn:grad_edge_density_rel",
+            "weight": 0.004512056142777746
+          },
+          {
+            "feature": "raw:spat_radial_peak_conc",
+            "weight": 0.0020256694029332934
+          },
+          {
+            "feature": "ppn:spat_radial_peak_conc",
+            "weight": 0.0020256694029332934
+          }
+        ]
+      }
+    },
+    "gpt_1": {
+      "raw_full": {
+        "best_alpha": 0.03,
+        "l2_norm": 2.4140695627782986,
+        "weights": {
+          "int_mean": 0.22069792861705792,
+          "int_median": 0.3675295255085312,
+          "int_p05": -0.2844401392219306,
+          "int_p95": -0.3428362581220767,
+          "int_min": -0.14453486542004063,
+          "int_max": -0.036347716970013315,
+          "int_iqr": 0.34678640502455316,
+          "int_p95_p05": -0.10892389036268593,
+          "int_skew": -0.37174174736301935,
+          "int_kurt": 0.23702297721869797,
+          "int_frac_dark": -0.18822285699881205,
+          "int_frac_bright": -0.14415346696120307,
+          "rough_rq": 0.021846351282166502,
+          "rough_ra": 0.05012637807704095,
+          "rough_rz": 0.07630790630009911,
+          "contrast_michelson": 0.4788398270553665,
+          "contrast_rms_norm": -0.2469360600595215,
+          "grad_mean": 0.14046824239119235,
+          "grad_p90": -0.35896174088806415,
+          "grad_max": -0.21428500051958144,
+          "grad_std": 0.029349672384934723,
+          "grad_edge_density_abs": -0.5969870202598359,
+          "grad_edge_density_rel": -0.010942424817478608,
+          "grad_to_std_ratio": -0.6603182060640661,
+          "curv_laplacian_energy": -0.4590145377577124,
+          "curv_laplacian_mean": -0.039907018514440507,
+          "hess_ridge_index": -0.0033384533494488352,
+          "hess_valley_energy": 0.28616888459855644,
+          "hess_ridge_energy": -0.35894003402444485,
+          "hess_blob_index": 0.27392603443995106,
+          "hess_mean_curv_abs": 0.06089572300781077,
+          "hess_gauss_curv_abs": -0.8144472786586785,
+          "hess_saddle_frac": -0.33379623091997346,
+          "tex_shannon_entropy_global": -0.18904902132493537,
+          "tex_shannon_entropy_norm": -0.25423367926643226,
+          "glcm_contrast": 0.38993839973079186,
+          "glcm_homogeneity": -0.22962245096137054,
+          "glcm_dissimilarity": 0.2818203191956138,
+          "glcm_energy": 0.34295246067364965,
+          "tex_local_var_mean": 0.49893620600655725,
+          "tex_local_var_entropy": 0.4236040053610033,
+          "psd_low_frac": -0.10976639558842512,
+          "psd_mid_frac": 0.004841285919058137,
+          "psd_high_frac": 0.12757881644348262,
+          "psd_spectral_centroid": 0.18970257476102814,
+          "psd_powerlaw_slope": -0.3989297610094799,
+          "psd_dominant_wavelength": -0.14080930726210172,
+          "psd_log_ac_power": -0.02448075843316457,
+          "morph_otsu_thresh": 0.8317180295262657,
+          "morph_otsu_sep": -0.06717436705132906,
+          "morph_fg_frac": -0.3054492057523359,
+          "morph_domain_count": -0.11604239091634674,
+          "morph_euler": 0.11908252811159697,
+          "morph_max_cc_frac": 0.2682246518286405,
+          "morph_mean_cc_frac": 0.17959648463612923,
+          "morph_perimeter_density": 0.11607161595114403,
+          "morph_autocorr_len": 0.013010746597245257,
+          "aniso_coherence": 0.20344253623889777,
+          "aniso_orient_cos2": 0.12636242462786407,
+          "aniso_orient_sin2": 0.3648290552259146,
+          "spat_center_minus_border_int": -0.3040162068938101,
+          "spat_center_to_border_grad": -0.11926756305070689,
+          "spat_center_to_border_std": -0.008232044790811901,
+          "spat_radial_peak_conc": -0.1874254157321781,
+          "spat_com_offset": -0.14643702040848927,
+          "spat_dev_com_offset": 0.1175450292061668
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "morph_otsu_thresh",
+            "weight": 0.8317180295262657
+          },
+          {
+            "feature": "hess_gauss_curv_abs",
+            "weight": -0.8144472786586785
+          },
+          {
+            "feature": "grad_to_std_ratio",
+            "weight": -0.6603182060640661
+          },
+          {
+            "feature": "grad_edge_density_abs",
+            "weight": -0.5969870202598359
+          },
+          {
+            "feature": "tex_local_var_mean",
+            "weight": 0.49893620600655725
+          },
+          {
+            "feature": "contrast_michelson",
+            "weight": 0.4788398270553665
+          },
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": -0.4590145377577124
+          },
+          {
+            "feature": "tex_local_var_entropy",
+            "weight": 0.4236040053610033
+          },
+          {
+            "feature": "psd_powerlaw_slope",
+            "weight": -0.3989297610094799
+          },
+          {
+            "feature": "glcm_contrast",
+            "weight": 0.38993839973079186
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.03,
+        "l2_norm": 2.288068660516701,
+        "weights": {
+          "int_mean": 0.32315930237267493,
+          "int_median": 0.35938523349364015,
+          "int_p05": -0.357697038960699,
+          "int_p95": -0.521205021796281,
+          "int_iqr": 0.3094787700517613,
+          "int_p95_p05": -0.1629634282449832,
+          "int_skew": -0.4072619951036565,
+          "int_kurt": 0.17186483284143586,
+          "int_frac_dark": 0.08255173030673751,
+          "int_frac_bright": -0.11518785963132978,
+          "rough_rq": 0.10749215754200857,
+          "rough_ra": 0.017894589129382462,
+          "contrast_rms_norm": 0.0008704970407459903,
+          "grad_mean": -0.04868496512761568,
+          "grad_p90": -0.47141548086658874,
+          "grad_max": -0.4200894427402605,
+          "grad_std": -0.04885374462069585,
+          "grad_edge_density_abs": -0.897071500949676,
+          "grad_edge_density_rel": -0.06267196207612304,
+          "grad_to_std_ratio": -0.38901420390996344,
+          "curv_laplacian_energy": -0.07571322319175784,
+          "curv_laplacian_mean": 0.004642337743955022,
+          "hess_ridge_index": -0.03869451086370494,
+          "hess_valley_energy": 0.25398433940064913,
+          "hess_ridge_energy": -0.23302150037230565,
+          "hess_blob_index": 0.3549155867174546,
+          "hess_mean_curv_abs": 0.06074521782576709,
+          "hess_gauss_curv_abs": -0.6043035518888165,
+          "hess_saddle_frac": -0.34713486341647987,
+          "tex_shannon_entropy_global": -0.10659711874574024,
+          "tex_shannon_entropy_norm": -0.10659711874574024,
+          "glcm_contrast": 0.11415016450911915,
+          "glcm_homogeneity": -0.5786499853912609,
+          "glcm_dissimilarity": 0.3747328931332094,
+          "glcm_energy": -0.08348309167383285,
+          "tex_local_var_mean": 0.09979990974900232,
+          "tex_local_var_entropy": 0.14187142165906239,
+          "psd_low_frac": -0.1335994819861163,
+          "psd_mid_frac": 0.07032046937865666,
+          "psd_high_frac": 0.004911229831671742,
+          "psd_spectral_centroid": 0.30907027588941555,
+          "psd_powerlaw_slope": -0.3302644445077764,
+          "psd_dominant_wavelength": -0.11508207008230474,
+          "psd_log_ac_power": 0.23454977789312137,
+          "morph_otsu_thresh": 0.694685066072236,
+          "morph_otsu_sep": 0.01728407200700558,
+          "morph_fg_frac": -0.1673190418908831,
+          "morph_domain_count": 0.20454409425240339,
+          "morph_euler": 0.11045017981049017,
+          "morph_max_cc_frac": 0.35328776879380064,
+          "morph_mean_cc_frac": 0.22291496760832913,
+          "morph_perimeter_density": 0.0038825925523579027,
+          "morph_autocorr_len": -0.21354832452222602,
+          "aniso_coherence": 0.19072542621363803,
+          "aniso_orient_cos2": 0.11205917771936504,
+          "aniso_orient_sin2": 0.43784805750506606,
+          "spat_center_minus_border_int": -0.3507312606657323,
+          "spat_center_to_border_grad": -0.29548952256445815,
+          "spat_center_to_border_std": 0.09864265645544665,
+          "spat_radial_peak_conc": -0.13049446347723506,
+          "spat_com_offset": -0.061554374340038735,
+          "spat_dev_com_offset": 0.1928883519858702
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "grad_edge_density_abs",
+            "weight": -0.897071500949676
+          },
+          {
+            "feature": "morph_otsu_thresh",
+            "weight": 0.694685066072236
+          },
+          {
+            "feature": "hess_gauss_curv_abs",
+            "weight": -0.6043035518888165
+          },
+          {
+            "feature": "glcm_homogeneity",
+            "weight": -0.5786499853912609
+          },
+          {
+            "feature": "int_p95",
+            "weight": -0.521205021796281
+          },
+          {
+            "feature": "grad_p90",
+            "weight": -0.47141548086658874
+          },
+          {
+            "feature": "aniso_orient_sin2",
+            "weight": 0.43784805750506606
+          },
+          {
+            "feature": "grad_max",
+            "weight": -0.4200894427402605
+          },
+          {
+            "feature": "int_skew",
+            "weight": -0.4072619951036565
+          },
+          {
+            "feature": "grad_to_std_ratio",
+            "weight": -0.38901420390996344
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.1,
+        "l2_norm": 1.473516354706733,
+        "weights": {
+          "raw:int_mean": 0.052089766856592105,
+          "raw:int_median": 0.06404643270398062,
+          "raw:int_p05": -0.023370077516233087,
+          "raw:int_p95": -0.050506108432043784,
+          "raw:int_min": 0.07624264040797699,
+          "raw:int_max": -0.04786659865868737,
+          "raw:int_iqr": 0.11248965374175868,
+          "raw:int_p95_p05": -0.03377729047448816,
+          "raw:int_skew": -0.17415723712201037,
+          "raw:int_kurt": 0.09407118553901399,
+          "raw:int_frac_dark": 0.00626132026471387,
+          "raw:int_frac_bright": -0.11852499542177705,
+          "raw:rough_rq": 0.012670497028615573,
+          "raw:rough_ra": 0.020736962198088103,
+          "raw:rough_rz": -0.10691958200456238,
+          "raw:contrast_michelson": 0.08378238371194956,
+          "raw:contrast_rms_norm": -0.03382371970177049,
+          "raw:grad_mean": 0.06355884442370216,
+          "raw:grad_p90": -0.03109997097801974,
+          "raw:grad_max": 0.033670634265504366,
+          "raw:grad_std": 0.0946437078420581,
+          "raw:grad_edge_density_abs": -0.2937220825485508,
+          "raw:grad_edge_density_rel": -0.028517834033085478,
+          "raw:grad_to_std_ratio": -0.10304393026879763,
+          "raw:curv_laplacian_energy": -0.1527126223171741,
+          "raw:curv_laplacian_mean": -0.1456043035049167,
+          "raw:hess_ridge_index": -0.0108035204069432,
+          "raw:hess_valley_energy": 0.17580849914659513,
+          "raw:hess_ridge_energy": -0.08987507058983539,
+          "raw:hess_blob_index": 0.09924667239920193,
+          "raw:hess_mean_curv_abs": 0.07202442177677688,
+          "raw:hess_gauss_curv_abs": -0.23728006095979517,
+          "raw:hess_saddle_frac": -0.16546615377712473,
+          "raw:tex_shannon_entropy_global": -0.20381370779660424,
+          "raw:tex_shannon_entropy_norm": -0.009582903787020383,
+          "raw:glcm_contrast": 0.17480997328368594,
+          "raw:glcm_homogeneity": -0.015344689090845031,
+          "raw:glcm_dissimilarity": 0.07791964850605684,
+          "raw:glcm_energy": 0.2749023262122973,
+          "raw:tex_local_var_mean": 0.22594983149335895,
+          "raw:tex_local_var_entropy": 0.11806307509099455,
+          "raw:psd_low_frac": -0.06086374602264,
+          "raw:psd_mid_frac": 0.03044234450652008,
+          "raw:psd_high_frac": 0.048984020257474316,
+          "raw:psd_spectral_centroid": 0.0866116126526142,
+          "raw:psd_powerlaw_slope": -0.1785359412479754,
+          "raw:psd_dominant_wavelength": -0.06861762433870683,
+          "raw:psd_log_ac_power": -0.059299037077362775,
+          "raw:morph_otsu_thresh": 0.20697385189579373,
+          "raw:morph_otsu_sep": -0.016611717052695596,
+          "raw:morph_fg_frac": -0.05979416487574542,
+          "raw:morph_domain_count": -0.005405610804247977,
+          "raw:morph_euler": 0.08183540186584372,
+          "raw:morph_max_cc_frac": 0.10918171455635502,
+          "raw:morph_mean_cc_frac": 0.10911238337661698,
+          "raw:morph_perimeter_density": 0.021119942889208224,
+          "raw:morph_autocorr_len": -0.033885967674882216,
+          "raw:aniso_coherence": 0.09480668362454525,
+          "raw:aniso_orient_cos2": 0.06336097129253078,
+          "raw:aniso_orient_sin2": 0.18400824885986516,
+          "raw:spat_center_minus_border_int": -0.23280807840544493,
+          "raw:spat_center_to_border_grad": -0.0703461496724575,
+          "raw:spat_center_to_border_std": 0.01034479742162073,
+          "raw:spat_radial_peak_conc": -0.07697740579388544,
+          "raw:spat_com_offset": -0.03032002650068137,
+          "raw:spat_dev_com_offset": 0.07514597003535464,
+          "ppn:int_mean": 0.1831516791521108,
+          "ppn:int_median": 0.2322081474776194,
+          "ppn:int_p05": -0.23186996890034614,
+          "ppn:int_p95": -0.2871543296197129,
+          "ppn:int_iqr": 0.16020250794394783,
+          "ppn:int_p95_p05": -0.06147866916226616,
+          "ppn:int_skew": -0.17415723712201048,
+          "ppn:int_kurt": 0.09407118553901476,
+          "ppn:int_frac_dark": -0.0381288852429756,
+          "ppn:int_frac_bright": -0.04194569623579772,
+          "ppn:rough_rq": 0.05640286160556328,
+          "ppn:rough_ra": 0.040539785740316615,
+          "ppn:contrast_rms_norm": -0.07467965517270422,
+          "ppn:grad_mean": 0.008174681209078395,
+          "ppn:grad_p90": -0.2432695675097404,
+          "ppn:grad_max": -0.31779882336328297,
+          "ppn:grad_std": -0.06926089319190284,
+          "ppn:grad_edge_density_abs": -0.4358339539662314,
+          "ppn:grad_edge_density_rel": -0.028517834033085478,
+          "ppn:grad_to_std_ratio": -0.10318971343899731,
+          "ppn:curv_laplacian_energy": -0.09055022724614792,
+          "ppn:curv_laplacian_mean": 0.15344779662487099,
+          "ppn:hess_ridge_index": -0.010735966699905019,
+          "ppn:hess_valley_energy": 0.0025414110566650207,
+          "ppn:hess_ridge_energy": -0.18044488628545902,
+          "ppn:hess_blob_index": 0.09935660288453117,
+          "ppn:hess_mean_curv_abs": -0.06887345263585208,
+          "ppn:hess_gauss_curv_abs": -0.3130168662861645,
+          "ppn:hess_saddle_frac": -0.16546615377712473,
+          "ppn:tex_shannon_entropy_global": -0.009582903787020383,
+          "ppn:tex_shannon_entropy_norm": -0.009582903787020383,
+          "ppn:glcm_contrast": 0.06294916047270062,
+          "ppn:glcm_homogeneity": -0.1385628819061918,
+          "ppn:glcm_dissimilarity": 0.11987641055215771,
+          "ppn:glcm_energy": -0.00850628545497078,
+          "ppn:tex_local_var_mean": 0.05565199253207911,
+          "ppn:tex_local_var_entropy": 0.11806307509099455,
+          "ppn:psd_low_frac": -0.06086374602264045,
+          "ppn:psd_mid_frac": 0.030442344506518875,
+          "ppn:psd_high_frac": 0.04898402025747348,
+          "ppn:psd_spectral_centroid": 0.08661161265261362,
+          "ppn:psd_powerlaw_slope": -0.1785359412479756,
+          "ppn:psd_dominant_wavelength": -0.06861762433870683,
+          "ppn:psd_log_ac_power": 0.07605928265797404,
+          "ppn:morph_otsu_thresh": 0.45575852038536824,
+          "ppn:morph_otsu_sep": -0.01661171698230671,
+          "ppn:morph_fg_frac": -0.05979416487574542,
+          "ppn:morph_domain_count": -0.005405610804247977,
+          "ppn:morph_euler": 0.08183540186584372,
+          "ppn:morph_max_cc_frac": 0.10918171455635502,
+          "ppn:morph_mean_cc_frac": 0.10911238337661698,
+          "ppn:morph_perimeter_density": 0.021119942889208224,
+          "ppn:morph_autocorr_len": -0.033885967674881945,
+          "ppn:aniso_coherence": 0.09480668373123309,
+          "ppn:aniso_orient_cos2": 0.0633609712925311,
+          "ppn:aniso_orient_sin2": 0.18400824885986494,
+          "ppn:spat_center_minus_border_int": -0.05249304743356654,
+          "ppn:spat_center_to_border_grad": -0.07274392147583024,
+          "ppn:spat_center_to_border_std": 0.00908253790267661,
+          "ppn:spat_radial_peak_conc": -0.07697740579388544,
+          "ppn:spat_com_offset": -0.030320025896080315,
+          "ppn:spat_dev_com_offset": 0.07514607913759659
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "ppn:morph_otsu_thresh",
+            "weight": 0.45575852038536824
+          },
+          {
+            "feature": "ppn:grad_edge_density_abs",
+            "weight": -0.4358339539662314
+          },
+          {
+            "feature": "ppn:grad_max",
+            "weight": -0.31779882336328297
+          },
+          {
+            "feature": "ppn:hess_gauss_curv_abs",
+            "weight": -0.3130168662861645
+          },
+          {
+            "feature": "raw:grad_edge_density_abs",
+            "weight": -0.2937220825485508
+          },
+          {
+            "feature": "ppn:int_p95",
+            "weight": -0.2871543296197129
+          },
+          {
+            "feature": "raw:glcm_energy",
+            "weight": 0.2749023262122973
+          },
+          {
+            "feature": "ppn:grad_p90",
+            "weight": -0.2432695675097404
+          },
+          {
+            "feature": "raw:hess_gauss_curv_abs",
+            "weight": -0.23728006095979517
+          },
+          {
+            "feature": "raw:spat_center_minus_border_int",
+            "weight": -0.23280807840544493
+          }
+        ]
+      },
+      "l1_raw_plus_ppn": {
+        "best_alpha": 0.03,
+        "n_nonzero": 50,
+        "nonzero_weights": [
+          {
+            "feature": "ppn:morph_otsu_thresh",
+            "weight": 0.5814484434114727
+          },
+          {
+            "feature": "ppn:grad_edge_density_abs",
+            "weight": -0.45762209359542955
+          },
+          {
+            "feature": "ppn:hess_gauss_curv_abs",
+            "weight": -0.40964292210751374
+          },
+          {
+            "feature": "ppn:grad_max",
+            "weight": -0.4016065422819419
+          },
+          {
+            "feature": "ppn:int_p95",
+            "weight": -0.38425789026211116
+          },
+          {
+            "feature": "raw:grad_edge_density_abs",
+            "weight": -0.3396541235762598
+          },
+          {
+            "feature": "raw:glcm_energy",
+            "weight": 0.30989700395047676
+          },
+          {
+            "feature": "ppn:int_median",
+            "weight": 0.29802916924619494
+          },
+          {
+            "feature": "ppn:glcm_homogeneity",
+            "weight": -0.2921857778843129
+          },
+          {
+            "feature": "ppn:int_skew",
+            "weight": -0.19234702876371632
+          },
+          {
+            "feature": "raw:int_skew",
+            "weight": -0.19234702876362
+          },
+          {
+            "feature": "raw:spat_center_minus_border_int",
+            "weight": -0.18759914524491117
+          },
+          {
+            "feature": "raw:aniso_orient_sin2",
+            "weight": 0.16500880636634432
+          },
+          {
+            "feature": "ppn:aniso_orient_sin2",
+            "weight": 0.16500880636623758
+          },
+          {
+            "feature": "raw:tex_local_var_mean",
+            "weight": 0.15569077235860546
+          },
+          {
+            "feature": "ppn:int_p05",
+            "weight": -0.14663048105624352
+          },
+          {
+            "feature": "raw:hess_saddle_frac",
+            "weight": -0.1401753410542303
+          },
+          {
+            "feature": "ppn:hess_saddle_frac",
+            "weight": -0.1401753410542303
+          },
+          {
+            "feature": "ppn:morph_mean_cc_frac",
+            "weight": 0.10460630847083598
+          },
+          {
+            "feature": "raw:morph_mean_cc_frac",
+            "weight": 0.10460630847083598
+          },
+          {
+            "feature": "ppn:grad_p90",
+            "weight": -0.08313067102577969
+          },
+          {
+            "feature": "ppn:aniso_orient_cos2",
+            "weight": 0.0782707934695382
+          },
+          {
+            "feature": "raw:aniso_orient_cos2",
+            "weight": 0.0782707934694551
+          },
+          {
+            "feature": "ppn:int_kurt",
+            "weight": 0.06735247248292026
+          },
+          {
+            "feature": "raw:int_kurt",
+            "weight": 0.06735247248278121
+          },
+          {
+            "feature": "ppn:int_iqr",
+            "weight": 0.06063006577912812
+          },
+          {
+            "feature": "ppn:curv_laplacian_mean",
+            "weight": 0.044813721956972245
+          },
+          {
+            "feature": "raw:morph_euler",
+            "weight": 0.044039141581347446
+          },
+          {
+            "feature": "ppn:morph_euler",
+            "weight": 0.044039141581347446
+          },
+          {
+            "feature": "ppn:hess_blob_index",
+            "weight": 0.040798148819310154
+          },
+          {
+            "feature": "raw:spat_radial_peak_conc",
+            "weight": -0.03936969487752688
+          },
+          {
+            "feature": "ppn:spat_radial_peak_conc",
+            "weight": -0.03936969487752688
+          },
+          {
+            "feature": "raw:psd_dominant_wavelength",
+            "weight": -0.03614618919211534
+          },
+          {
+            "feature": "ppn:psd_dominant_wavelength",
+            "weight": -0.03614618919211534
+          },
+          {
+            "feature": "ppn:aniso_coherence",
+            "weight": 0.03481243395500636
+          },
+          {
+            "feature": "raw:aniso_coherence",
+            "weight": 0.03481231988007845
+          },
+          {
+            "feature": "ppn:spat_dev_com_offset",
+            "weight": 0.03355832145018615
+          },
+          {
+            "feature": "raw:spat_dev_com_offset",
+            "weight": 0.03351950487163817
+          },
+          {
+            "feature": "raw:morph_otsu_thresh",
+            "weight": 0.028721869458489955
+          },
+          {
+            "feature": "raw:morph_max_cc_frac",
+            "weight": 0.023892513207897408
+          },
+          {
+            "feature": "ppn:morph_max_cc_frac",
+            "weight": 0.023892513207897408
+          },
+          {
+            "feature": "raw:psd_high_frac",
+            "weight": 0.019192373952558454
+          },
+          {
+            "feature": "ppn:psd_high_frac",
+            "weight": 0.019192373952345253
+          },
+          {
+            "feature": "raw:grad_edge_density_rel",
+            "weight": -0.016810899171760697
+          },
+          {
+            "feature": "ppn:grad_edge_density_rel",
+            "weight": -0.016810899171760697
+          },
+          {
+            "feature": "raw:psd_spectral_centroid",
+            "weight": 0.015376365498721192
+          },
+          {
+            "feature": "ppn:psd_spectral_centroid",
+            "weight": 0.015376365498556099
+          },
+          {
+            "feature": "raw:tex_local_var_entropy",
+            "weight": 0.011576525361382616
+          },
+          {
+            "feature": "ppn:tex_local_var_entropy",
+            "weight": 0.011576525361382616
+          },
+          {
+            "feature": "raw:hess_blob_index",
+            "weight": 0.0013595879204521095
+          }
+        ]
+      }
+    },
+    "gpt_2": {
+      "raw_full": {
+        "best_alpha": 1.0,
+        "l2_norm": 0.5400598775253296,
+        "weights": {
+          "int_mean": 0.03532371247078715,
+          "int_median": 0.029467962539008383,
+          "int_p05": 0.05213856627662848,
+          "int_p95": 0.00045974017028565676,
+          "int_min": 0.04645505550521792,
+          "int_max": -0.04199173505903858,
+          "int_iqr": -0.022905581480619153,
+          "int_p95_p05": -0.04746878796704219,
+          "int_skew": -0.015974636172863866,
+          "int_kurt": 0.051492609001861894,
+          "int_frac_dark": 0.035426280143623035,
+          "int_frac_bright": 0.11821813736973538,
+          "rough_rq": -0.03755666333649392,
+          "rough_ra": -0.03230666085259525,
+          "rough_rz": -0.07533724981122046,
+          "contrast_michelson": -0.07697191462383589,
+          "contrast_rms_norm": -0.04288705267303168,
+          "grad_mean": 0.00730160084859795,
+          "grad_p90": -0.030032793089528356,
+          "grad_max": -0.03456271805486911,
+          "grad_std": -0.04223080929079595,
+          "grad_edge_density_abs": 0.0671833824040018,
+          "grad_edge_density_rel": -0.06512706460578348,
+          "grad_to_std_ratio": 0.13452753164790793,
+          "curv_laplacian_energy": 0.043841475784397926,
+          "curv_laplacian_mean": 0.025362217027913806,
+          "hess_ridge_index": 0.09656746967479557,
+          "hess_valley_energy": -0.029483043165170385,
+          "hess_ridge_energy": -0.028973187512060298,
+          "hess_blob_index": -0.10551563002637161,
+          "hess_mean_curv_abs": -0.027615302282275357,
+          "hess_gauss_curv_abs": -0.04487210312658543,
+          "hess_saddle_frac": -0.07995833187466568,
+          "tex_shannon_entropy_global": -0.056121035988945855,
+          "tex_shannon_entropy_norm": 0.014501595728172402,
+          "glcm_contrast": 0.014547538240404539,
+          "glcm_homogeneity": -0.04898932928475312,
+          "glcm_dissimilarity": 0.0330881305600779,
+          "glcm_energy": 0.012089429825803917,
+          "tex_local_var_mean": 0.0025036099968947694,
+          "tex_local_var_entropy": 0.08849607039617545,
+          "psd_low_frac": -0.12073115010540938,
+          "psd_mid_frac": 0.11667345657432135,
+          "psd_high_frac": 0.061294699328902524,
+          "psd_spectral_centroid": 0.11639614372804527,
+          "psd_powerlaw_slope": 0.11441349604381393,
+          "psd_dominant_wavelength": -0.16093838371863178,
+          "psd_log_ac_power": -0.022548839599639537,
+          "morph_otsu_thresh": 0.03275483046474723,
+          "morph_otsu_sep": 0.053718149354116854,
+          "morph_fg_frac": -0.02197529217610206,
+          "morph_domain_count": 0.028974297314361207,
+          "morph_euler": 0.11428564837516844,
+          "morph_max_cc_frac": -0.08375753097128011,
+          "morph_mean_cc_frac": 0.008174444954723607,
+          "morph_perimeter_density": 0.09752556235344542,
+          "morph_autocorr_len": -0.052637996443468414,
+          "aniso_coherence": 0.07935661152931354,
+          "aniso_orient_cos2": 0.1562805270426274,
+          "aniso_orient_sin2": -0.05810676345255712,
+          "spat_center_minus_border_int": 0.04635044264826533,
+          "spat_center_to_border_grad": -0.008237256203020895,
+          "spat_center_to_border_std": 0.017382613604754463,
+          "spat_radial_peak_conc": -0.05845287803188127,
+          "spat_com_offset": -0.021609480467086117,
+          "spat_dev_com_offset": -0.05622364362929225
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "psd_dominant_wavelength",
+            "weight": -0.16093838371863178
+          },
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": 0.1562805270426274
+          },
+          {
+            "feature": "grad_to_std_ratio",
+            "weight": 0.13452753164790793
+          },
+          {
+            "feature": "psd_low_frac",
+            "weight": -0.12073115010540938
+          },
+          {
+            "feature": "int_frac_bright",
+            "weight": 0.11821813736973538
+          },
+          {
+            "feature": "psd_mid_frac",
+            "weight": 0.11667345657432135
+          },
+          {
+            "feature": "psd_spectral_centroid",
+            "weight": 0.11639614372804527
+          },
+          {
+            "feature": "psd_powerlaw_slope",
+            "weight": 0.11441349604381393
+          },
+          {
+            "feature": "morph_euler",
+            "weight": 0.11428564837516844
+          },
+          {
+            "feature": "hess_blob_index",
+            "weight": -0.10551563002637161
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 1.0,
+        "l2_norm": 0.5350613946874175,
+        "weights": {
+          "int_mean": 0.014863174257599834,
+          "int_median": -0.005247435046194895,
+          "int_p05": 0.05405357199169444,
+          "int_p95": 0.010818929855761427,
+          "int_iqr": 0.012345704464038362,
+          "int_p95_p05": -0.03302948473318273,
+          "int_skew": 0.003308569447885619,
+          "int_kurt": 0.09050541050034777,
+          "int_frac_dark": 0.016581987963825984,
+          "int_frac_bright": 0.028343734820742178,
+          "rough_rq": -0.006150596079266469,
+          "rough_ra": 0.0015412950841120802,
+          "contrast_rms_norm": 0.009060380326516054,
+          "grad_mean": 0.07201640886824118,
+          "grad_p90": 0.0008309947219305794,
+          "grad_max": -0.019644225608250545,
+          "grad_std": -0.045454617584120324,
+          "grad_edge_density_abs": 0.03950463344157435,
+          "grad_edge_density_rel": -0.07158007405281372,
+          "grad_to_std_ratio": 0.08623417351337322,
+          "curv_laplacian_energy": 0.15768462033096248,
+          "curv_laplacian_mean": 0.06551838278326175,
+          "hess_ridge_index": 0.03573799497921378,
+          "hess_valley_energy": 0.025770583726813387,
+          "hess_ridge_energy": 0.012156860942967864,
+          "hess_blob_index": -0.04911992094203223,
+          "hess_mean_curv_abs": 0.020639751013528374,
+          "hess_gauss_curv_abs": -0.0008870696649093706,
+          "hess_saddle_frac": -0.07025923671870153,
+          "tex_shannon_entropy_global": -0.05322359980152882,
+          "tex_shannon_entropy_norm": -0.05322359980152882,
+          "glcm_contrast": 0.13400292637149402,
+          "glcm_homogeneity": -0.09753054382484201,
+          "glcm_dissimilarity": 0.12033375049300198,
+          "glcm_energy": 0.009170787007517311,
+          "tex_local_var_mean": 0.11911489486316001,
+          "tex_local_var_entropy": 0.05954464253389797,
+          "psd_low_frac": -0.0967283659014952,
+          "psd_mid_frac": 0.0855285873788597,
+          "psd_high_frac": 0.06999011105183531,
+          "psd_spectral_centroid": 0.10424766633676287,
+          "psd_powerlaw_slope": 0.12227127726765577,
+          "psd_dominant_wavelength": -0.12738668101957912,
+          "psd_log_ac_power": -0.011832983167859547,
+          "morph_otsu_thresh": 0.057326410471256264,
+          "morph_otsu_sep": 0.019880654937880698,
+          "morph_fg_frac": -0.034029276614986254,
+          "morph_domain_count": 0.03377665843066266,
+          "morph_euler": 0.08714883805862493,
+          "morph_max_cc_frac": -0.058309302244541845,
+          "morph_mean_cc_frac": 0.013799336215061042,
+          "morph_perimeter_density": 0.0856433667998348,
+          "morph_autocorr_len": -0.03436448291888619,
+          "aniso_coherence": 0.07699012412495494,
+          "aniso_orient_cos2": 0.20508935289674307,
+          "aniso_orient_sin2": -0.028266418928066014,
+          "spat_center_minus_border_int": 0.02354946227024632,
+          "spat_center_to_border_grad": -0.0215783233433228,
+          "spat_center_to_border_std": -0.010809627499848512,
+          "spat_radial_peak_conc": -0.06826157932231802,
+          "spat_com_offset": -0.0022270342187038794,
+          "spat_dev_com_offset": -0.04600110033628539
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": 0.20508935289674307
+          },
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": 0.15768462033096248
+          },
+          {
+            "feature": "glcm_contrast",
+            "weight": 0.13400292637149402
+          },
+          {
+            "feature": "psd_dominant_wavelength",
+            "weight": -0.12738668101957912
+          },
+          {
+            "feature": "psd_powerlaw_slope",
+            "weight": 0.12227127726765577
+          },
+          {
+            "feature": "glcm_dissimilarity",
+            "weight": 0.12033375049300198
+          },
+          {
+            "feature": "tex_local_var_mean",
+            "weight": 0.11911489486316001
+          },
+          {
+            "feature": "psd_spectral_centroid",
+            "weight": 0.10424766633676287
+          },
+          {
+            "feature": "glcm_homogeneity",
+            "weight": -0.09753054382484201
+          },
+          {
+            "feature": "psd_low_frac",
+            "weight": -0.0967283659014952
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 1.0,
+        "l2_norm": 0.4854213209063204,
+        "weights": {
+          "raw:int_mean": 0.029814364267632548,
+          "raw:int_median": 0.024097907974747226,
+          "raw:int_p05": 0.03593648419467543,
+          "raw:int_p95": 0.006563276771319017,
+          "raw:int_min": 0.011979841728434784,
+          "raw:int_max": -0.01609428429803806,
+          "raw:int_iqr": -0.020153629847299688,
+          "raw:int_p95_p05": -0.025843063089451643,
+          "raw:int_skew": -0.016620310439187155,
+          "raw:int_kurt": 0.06385503982836134,
+          "raw:int_frac_dark": 0.026438672927298026,
+          "raw:int_frac_bright": 0.1018456465160733,
+          "raw:rough_rq": -0.020176992519200004,
+          "raw:rough_ra": -0.02048704526206699,
+          "raw:rough_rz": -0.024586060493080573,
+          "raw:contrast_michelson": -0.0316990532694512,
+          "raw:contrast_rms_norm": -0.030921868675681318,
+          "raw:grad_mean": -0.016765095400674994,
+          "raw:grad_p90": -0.0393777561553963,
+          "raw:grad_max": -0.027650840775869132,
+          "raw:grad_std": -0.04102460502395289,
+          "raw:grad_edge_density_abs": 0.03929207473933756,
+          "raw:grad_edge_density_rel": -0.06450604460504966,
+          "raw:grad_to_std_ratio": 0.05370525316309216,
+          "raw:curv_laplacian_energy": 0.01626293040217024,
+          "raw:curv_laplacian_mean": -0.0022132602922018004,
+          "raw:hess_ridge_index": 0.03896341233841744,
+          "raw:hess_valley_energy": -0.05265261280315964,
+          "raw:hess_ridge_energy": -0.04835979876258795,
+          "raw:hess_blob_index": -0.046541049903596705,
+          "raw:hess_mean_curv_abs": -0.05137717060110142,
+          "raw:hess_gauss_curv_abs": -0.043492672662361336,
+          "raw:hess_saddle_frac": -0.052974710954152855,
+          "raw:tex_shannon_entropy_global": -0.03146831218038841,
+          "raw:tex_shannon_entropy_norm": -0.032940992462848206,
+          "raw:glcm_contrast": -0.008796407000655324,
+          "raw:glcm_homogeneity": -0.01999709140950519,
+          "raw:glcm_dissimilarity": 0.005203151811159523,
+          "raw:glcm_energy": 0.003607933968845446,
+          "raw:tex_local_var_mean": -0.019192340404397105,
+          "raw:tex_local_var_entropy": 0.04370168693825598,
+          "raw:psd_low_frac": -0.05447777346023524,
+          "raw:psd_mid_frac": 0.052931434487278134,
+          "raw:psd_high_frac": 0.02892665559236175,
+          "raw:psd_spectral_centroid": 0.05080497078024805,
+          "raw:psd_powerlaw_slope": 0.054475224951945046,
+          "raw:psd_dominant_wavelength": -0.07443081423274372,
+          "raw:psd_log_ac_power": -0.014867651663788152,
+          "raw:morph_otsu_thresh": 0.027240348062923265,
+          "raw:morph_otsu_sep": 0.013240019446272523,
+          "raw:morph_fg_frac": -0.018999347180562787,
+          "raw:morph_domain_count": -0.009051972083494028,
+          "raw:morph_euler": 0.061028383207921026,
+          "raw:morph_max_cc_frac": -0.05005898632984426,
+          "raw:morph_mean_cc_frac": 0.018266140226924157,
+          "raw:morph_perimeter_density": 0.04299917940608653,
+          "raw:morph_autocorr_len": -0.004621493982234953,
+          "raw:aniso_coherence": 0.03135854244886175,
+          "raw:aniso_orient_cos2": 0.122369866638839,
+          "raw:aniso_orient_sin2": -0.03150597081141748,
+          "raw:spat_center_minus_border_int": 0.03931320988444592,
+          "raw:spat_center_to_border_grad": -0.007002818999086762,
+          "raw:spat_center_to_border_std": -0.007221024454360066,
+          "raw:spat_radial_peak_conc": -0.04680482153423738,
+          "raw:spat_com_offset": 0.0006664089458097498,
+          "raw:spat_dev_com_offset": -0.026734583476815017,
+          "ppn:int_mean": 0.020580642373039564,
+          "ppn:int_median": 0.0012836037874385615,
+          "ppn:int_p05": 0.02558855319817068,
+          "ppn:int_p95": 0.029265043778835265,
+          "ppn:int_iqr": 0.020117347953863007,
+          "ppn:int_p95_p05": 0.005909692212949957,
+          "ppn:int_skew": -0.01662031043918721,
+          "ppn:int_kurt": 0.06385503982836126,
+          "ppn:int_frac_dark": 0.019542405660900382,
+          "ppn:int_frac_bright": 0.0333117929616055,
+          "ppn:rough_rq": 0.018282192852921608,
+          "ppn:rough_ra": 0.01891866008201262,
+          "ppn:contrast_rms_norm": 0.011302859090530373,
+          "ppn:grad_mean": 0.054471661815160145,
+          "ppn:grad_p90": 0.008828729736742338,
+          "ppn:grad_max": 0.005613488833422928,
+          "ppn:grad_std": -0.016611010778377993,
+          "ppn:grad_edge_density_abs": 0.037964737640494406,
+          "ppn:grad_edge_density_rel": -0.06450604460504966,
+          "ppn:grad_to_std_ratio": 0.05376502589667208,
+          "ppn:curv_laplacian_energy": 0.11403205397018004,
+          "ppn:curv_laplacian_mean": 0.06445209787993211,
+          "ppn:hess_ridge_index": 0.03896741443622705,
+          "ppn:hess_valley_energy": 0.033261743986367616,
+          "ppn:hess_ridge_energy": 0.002955561201937184,
+          "ppn:hess_blob_index": -0.04653461581785617,
+          "ppn:hess_mean_curv_abs": 0.01950908985435591,
+          "ppn:hess_gauss_curv_abs": -0.002709700383845933,
+          "ppn:hess_saddle_frac": -0.052974710954152855,
+          "ppn:tex_shannon_entropy_global": -0.032940992462848206,
+          "ppn:tex_shannon_entropy_norm": -0.032940992462848206,
+          "ppn:glcm_contrast": 0.09457370710086478,
+          "ppn:glcm_homogeneity": -0.06921717433440891,
+          "ppn:glcm_dissimilarity": 0.08469890244035128,
+          "ppn:glcm_energy": 0.011299135086333085,
+          "ppn:tex_local_var_mean": 0.08651275598513676,
+          "ppn:tex_local_var_entropy": 0.04370168693825598,
+          "ppn:psd_low_frac": -0.05447777346023525,
+          "ppn:psd_mid_frac": 0.05293143448727822,
+          "ppn:psd_high_frac": 0.028926655592361808,
+          "ppn:psd_spectral_centroid": 0.050804970780248,
+          "ppn:psd_powerlaw_slope": 0.05447522495194503,
+          "ppn:psd_dominant_wavelength": -0.07443081423274372,
+          "ppn:psd_log_ac_power": 0.012087536603394304,
+          "ppn:morph_otsu_thresh": 0.05539992720795585,
+          "ppn:morph_otsu_sep": 0.013240019428753044,
+          "ppn:morph_fg_frac": -0.018999347180562787,
+          "ppn:morph_domain_count": -0.009051972083494028,
+          "ppn:morph_euler": 0.061028383207921026,
+          "ppn:morph_max_cc_frac": -0.05005898632984426,
+          "ppn:morph_mean_cc_frac": 0.018266140226924157,
+          "ppn:morph_perimeter_density": 0.04299917940608653,
+          "ppn:morph_autocorr_len": -0.004621493982234956,
+          "ppn:aniso_coherence": 0.03135854240173192,
+          "ppn:aniso_orient_cos2": 0.12236986663883902,
+          "ppn:aniso_orient_sin2": -0.031505970811417525,
+          "ppn:spat_center_minus_border_int": 0.024955300936907863,
+          "ppn:spat_center_to_border_grad": -0.006951603325277931,
+          "ppn:spat_center_to_border_std": -0.007201241778538902,
+          "ppn:spat_radial_peak_conc": -0.04680482153423738,
+          "ppn:spat_com_offset": 0.0006664097315122218,
+          "ppn:spat_dev_com_offset": -0.02673458314853802
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "ppn:aniso_orient_cos2",
+            "weight": 0.12236986663883902
+          },
+          {
+            "feature": "raw:aniso_orient_cos2",
+            "weight": 0.122369866638839
+          },
+          {
+            "feature": "ppn:curv_laplacian_energy",
+            "weight": 0.11403205397018004
+          },
+          {
+            "feature": "raw:int_frac_bright",
+            "weight": 0.1018456465160733
+          },
+          {
+            "feature": "ppn:glcm_contrast",
+            "weight": 0.09457370710086478
+          },
+          {
+            "feature": "ppn:tex_local_var_mean",
+            "weight": 0.08651275598513676
+          },
+          {
+            "feature": "ppn:glcm_dissimilarity",
+            "weight": 0.08469890244035128
+          },
+          {
+            "feature": "raw:psd_dominant_wavelength",
+            "weight": -0.07443081423274372
+          },
+          {
+            "feature": "ppn:psd_dominant_wavelength",
+            "weight": -0.07443081423274372
+          },
+          {
+            "feature": "ppn:glcm_homogeneity",
+            "weight": -0.06921717433440891
+          }
+        ]
+      },
+      "l1_raw_plus_ppn": {
+        "best_alpha": 0.1,
+        "n_nonzero": 28,
+        "nonzero_weights": [
+          {
+            "feature": "ppn:curv_laplacian_energy",
+            "weight": 0.4516588325956693
+          },
+          {
+            "feature": "ppn:glcm_dissimilarity",
+            "weight": 0.2670323462892355
+          },
+          {
+            "feature": "raw:aniso_orient_cos2",
+            "weight": 0.19846255807792984
+          },
+          {
+            "feature": "ppn:aniso_orient_cos2",
+            "weight": 0.19846255807792954
+          },
+          {
+            "feature": "ppn:psd_low_frac",
+            "weight": -0.18940374233301688
+          },
+          {
+            "feature": "raw:psd_low_frac",
+            "weight": -0.1894037423330069
+          },
+          {
+            "feature": "raw:int_frac_bright",
+            "weight": 0.18602538812208005
+          },
+          {
+            "feature": "raw:hess_gauss_curv_abs",
+            "weight": -0.1707412704412197
+          },
+          {
+            "feature": "ppn:psd_dominant_wavelength",
+            "weight": -0.11260994807578768
+          },
+          {
+            "feature": "raw:psd_dominant_wavelength",
+            "weight": -0.11260994807578768
+          },
+          {
+            "feature": "raw:int_kurt",
+            "weight": 0.0776645854692657
+          },
+          {
+            "feature": "ppn:int_kurt",
+            "weight": 0.07766458546922227
+          },
+          {
+            "feature": "ppn:grad_to_std_ratio",
+            "weight": 0.06927859438119592
+          },
+          {
+            "feature": "ppn:glcm_contrast",
+            "weight": 0.045110261739991164
+          },
+          {
+            "feature": "ppn:curv_laplacian_mean",
+            "weight": 0.03278468248368849
+          },
+          {
+            "feature": "raw:hess_blob_index",
+            "weight": -0.032719897749086485
+          },
+          {
+            "feature": "ppn:morph_euler",
+            "weight": 0.03048250440467689
+          },
+          {
+            "feature": "raw:morph_euler",
+            "weight": 0.03048250440467689
+          },
+          {
+            "feature": "ppn:hess_blob_index",
+            "weight": -0.02631374307046026
+          },
+          {
+            "feature": "ppn:morph_otsu_thresh",
+            "weight": 0.023420360856423364
+          },
+          {
+            "feature": "raw:spat_radial_peak_conc",
+            "weight": -0.023328595232390104
+          },
+          {
+            "feature": "ppn:spat_radial_peak_conc",
+            "weight": -0.023328595232390104
+          },
+          {
+            "feature": "raw:grad_std",
+            "weight": -0.01794699183251929
+          },
+          {
+            "feature": "raw:grad_to_std_ratio",
+            "weight": 0.010827875266494393
+          },
+          {
+            "feature": "raw:psd_powerlaw_slope",
+            "weight": 0.0033048984384930905
+          },
+          {
+            "feature": "ppn:psd_powerlaw_slope",
+            "weight": 0.003304898438438255
+          },
+          {
+            "feature": "raw:hess_saddle_frac",
+            "weight": -0.002822167627859772
+          },
+          {
+            "feature": "ppn:hess_saddle_frac",
+            "weight": -0.002822167627859772
+          }
+        ]
+      }
+    },
+    "sim_0": {
+      "raw_full": {
+        "best_alpha": 0.01,
+        "l2_norm": 4.018930187152499,
+        "weights": {
+          "int_mean": 1.4345933687586345,
+          "int_median": 1.2895831570831808,
+          "int_p05": 1.1533061777516866,
+          "int_p95": 1.0841153601898326,
+          "int_min": 0.33493706728224665,
+          "int_max": 0.7491574705737969,
+          "int_iqr": 0.05090725049648644,
+          "int_p95_p05": 0.10157861170775188,
+          "int_skew": -0.9739074830387062,
+          "int_kurt": 0.3165157317634974,
+          "int_frac_dark": -0.20488859830678205,
+          "int_frac_bright": 1.10170920710324,
+          "rough_rq": 0.2334665282548025,
+          "rough_ra": 0.11006314140946448,
+          "rough_rz": 0.4843935975022245,
+          "contrast_michelson": -0.2528149768356935,
+          "contrast_rms_norm": -0.49406319341336646,
+          "grad_mean": 0.1223423169900198,
+          "grad_p90": 0.19696240779285132,
+          "grad_max": -0.3118851592005578,
+          "grad_std": -0.15237644901963546,
+          "grad_edge_density_abs": 0.49376087737275565,
+          "grad_edge_density_rel": -0.4346741187665343,
+          "grad_to_std_ratio": -0.27812648401308354,
+          "curv_laplacian_energy": -0.09912280890250369,
+          "curv_laplacian_mean": -0.01853149604727402,
+          "hess_ridge_index": 0.10796408971904717,
+          "hess_valley_energy": 0.11184478083471484,
+          "hess_ridge_energy": -0.012983972627592887,
+          "hess_blob_index": 0.001737316235169335,
+          "hess_mean_curv_abs": -0.061571319024726054,
+          "hess_gauss_curv_abs": -0.3254323465431843,
+          "hess_saddle_frac": 0.0342724043828074,
+          "tex_shannon_entropy_global": -0.15257953934556795,
+          "tex_shannon_entropy_norm": -0.5644129653658383,
+          "glcm_contrast": -0.107619439355372,
+          "glcm_homogeneity": -0.04982646342037101,
+          "glcm_dissimilarity": -0.011168233551653592,
+          "glcm_energy": 0.1357501416264781,
+          "tex_local_var_mean": 0.010429615148246921,
+          "tex_local_var_entropy": 1.1685610997714035,
+          "psd_low_frac": 0.11336566924377625,
+          "psd_mid_frac": -0.11144198098257173,
+          "psd_high_frac": -0.1126063637181324,
+          "psd_spectral_centroid": -0.008899987486866214,
+          "psd_powerlaw_slope": 0.34155739129618023,
+          "psd_dominant_wavelength": -0.0013266593636501963,
+          "psd_log_ac_power": -0.19532532642382422,
+          "morph_otsu_thresh": 1.173672764291175,
+          "morph_otsu_sep": 0.291142539798635,
+          "morph_fg_frac": 0.5537041964788199,
+          "morph_domain_count": 0.5890131895526295,
+          "morph_euler": 0.0070000036595451835,
+          "morph_max_cc_frac": -0.47478074303822726,
+          "morph_mean_cc_frac": -0.09857748190057479,
+          "morph_perimeter_density": -0.7522882923915755,
+          "morph_autocorr_len": 0.25640374971215774,
+          "aniso_coherence": 0.1982597600323883,
+          "aniso_orient_cos2": -0.09370400081549787,
+          "aniso_orient_sin2": 0.08846209709466302,
+          "spat_center_minus_border_int": -0.08769867268287422,
+          "spat_center_to_border_grad": -0.06596727599180391,
+          "spat_center_to_border_std": -0.24687318424562543,
+          "spat_radial_peak_conc": 0.16227193523814923,
+          "spat_com_offset": -0.45092856996909975,
+          "spat_dev_com_offset": 0.47049687874921525
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "int_mean",
+            "weight": 1.4345933687586345
+          },
+          {
+            "feature": "int_median",
+            "weight": 1.2895831570831808
+          },
+          {
+            "feature": "morph_otsu_thresh",
+            "weight": 1.173672764291175
+          },
+          {
+            "feature": "tex_local_var_entropy",
+            "weight": 1.1685610997714035
+          },
+          {
+            "feature": "int_p05",
+            "weight": 1.1533061777516866
+          },
+          {
+            "feature": "int_frac_bright",
+            "weight": 1.10170920710324
+          },
+          {
+            "feature": "int_p95",
+            "weight": 1.0841153601898326
+          },
+          {
+            "feature": "int_skew",
+            "weight": -0.9739074830387062
+          },
+          {
+            "feature": "morph_perimeter_density",
+            "weight": -0.7522882923915755
+          },
+          {
+            "feature": "int_max",
+            "weight": 0.7491574705737969
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.1,
+        "l2_norm": 1.8143875511340382,
+        "weights": {
+          "int_mean": 0.13983056200387078,
+          "int_median": -0.15286664680818748,
+          "int_p05": 0.31342520909396293,
+          "int_p95": 0.21084473783425722,
+          "int_iqr": 0.2247891335262784,
+          "int_p95_p05": -0.07131287448889358,
+          "int_skew": 0.00785675437808775,
+          "int_kurt": 0.0005885777666427248,
+          "int_frac_dark": -0.3488570605643812,
+          "int_frac_bright": 0.13402676147201503,
+          "rough_rq": -0.006982643722667316,
+          "rough_ra": 0.05285364478539509,
+          "contrast_rms_norm": -0.10546289061228022,
+          "grad_mean": 0.19096650361230666,
+          "grad_p90": -0.1363928482485248,
+          "grad_max": -0.3155411844312162,
+          "grad_std": -0.42444835936819114,
+          "grad_edge_density_abs": -0.002412990500189422,
+          "grad_edge_density_rel": -0.18931827102901366,
+          "grad_to_std_ratio": 0.01973367227685069,
+          "curv_laplacian_energy": 0.06376354667991964,
+          "curv_laplacian_mean": 0.025191821560557732,
+          "hess_ridge_index": -0.016382206950076045,
+          "hess_valley_energy": -0.2943938923126447,
+          "hess_ridge_energy": 0.1255485720706714,
+          "hess_blob_index": -0.14376773467077403,
+          "hess_mean_curv_abs": -0.09856157807120605,
+          "hess_gauss_curv_abs": -0.008380614874077477,
+          "hess_saddle_frac": -0.3182156218476785,
+          "tex_shannon_entropy_global": 0.10626599282158815,
+          "tex_shannon_entropy_norm": 0.10626599282158815,
+          "glcm_contrast": 0.25770753503212274,
+          "glcm_homogeneity": -0.18448241627573791,
+          "glcm_dissimilarity": 0.25993232496482765,
+          "glcm_energy": -0.0912746626841216,
+          "tex_local_var_mean": 0.28593402812722024,
+          "tex_local_var_entropy": -0.035954718009498406,
+          "psd_low_frac": 0.03185747509664931,
+          "psd_mid_frac": -0.06097447752621749,
+          "psd_high_frac": 0.04685013250421015,
+          "psd_spectral_centroid": -0.16428796756420808,
+          "psd_powerlaw_slope": 0.16713347057995567,
+          "psd_dominant_wavelength": 0.011619266859193164,
+          "psd_log_ac_power": 0.02930855682279817,
+          "morph_otsu_thresh": 0.36238011568646483,
+          "morph_otsu_sep": 0.09131692086794774,
+          "morph_fg_frac": -0.19444818592663624,
+          "morph_domain_count": -0.10457986808572987,
+          "morph_euler": 0.2823501541773849,
+          "morph_max_cc_frac": 0.041239014276657764,
+          "morph_mean_cc_frac": -0.013320028224681184,
+          "morph_perimeter_density": -0.13125753893413003,
+          "morph_autocorr_len": 0.41565635058126993,
+          "aniso_coherence": 0.8254874036676968,
+          "aniso_orient_cos2": 0.75242945828418,
+          "aniso_orient_sin2": 0.4370877135541178,
+          "spat_center_minus_border_int": 0.05859169477583587,
+          "spat_center_to_border_grad": -0.07541647978742215,
+          "spat_center_to_border_std": -0.038426636506569384,
+          "spat_radial_peak_conc": -0.056087320147064815,
+          "spat_com_offset": 0.02187620851544976,
+          "spat_dev_com_offset": 0.17106773687062632
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "aniso_coherence",
+            "weight": 0.8254874036676968
+          },
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": 0.75242945828418
+          },
+          {
+            "feature": "aniso_orient_sin2",
+            "weight": 0.4370877135541178
+          },
+          {
+            "feature": "grad_std",
+            "weight": -0.42444835936819114
+          },
+          {
+            "feature": "morph_autocorr_len",
+            "weight": 0.41565635058126993
+          },
+          {
+            "feature": "morph_otsu_thresh",
+            "weight": 0.36238011568646483
+          },
+          {
+            "feature": "int_frac_dark",
+            "weight": -0.3488570605643812
+          },
+          {
+            "feature": "hess_saddle_frac",
+            "weight": -0.3182156218476785
+          },
+          {
+            "feature": "grad_max",
+            "weight": -0.3155411844312162
+          },
+          {
+            "feature": "int_p05",
+            "weight": 0.31342520909396293
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.01,
+        "l2_norm": 3.838726924508565,
+        "weights": {
+          "raw:int_mean": 1.2513856567247805,
+          "raw:int_median": 1.0819833206736362,
+          "raw:int_p05": 0.9900549307620985,
+          "raw:int_p95": 1.038320877150441,
+          "raw:int_min": 0.8701887046985199,
+          "raw:int_max": 0.9730540024245797,
+          "raw:int_iqr": -0.012597786039629359,
+          "raw:int_p95_p05": 0.20686297952532706,
+          "raw:int_skew": -0.4150744569591274,
+          "raw:int_kurt": 0.08195495028644563,
+          "raw:int_frac_dark": -0.15431553927801547,
+          "raw:int_frac_bright": 1.1422545674385585,
+          "raw:rough_rq": 0.2001373182305427,
+          "raw:rough_ra": 0.08693836899328033,
+          "raw:rough_rz": 0.29059880505931396,
+          "raw:contrast_michelson": -0.47714171429643154,
+          "raw:contrast_rms_norm": -0.3972292821091683,
+          "raw:grad_mean": 0.12772676304233457,
+          "raw:grad_p90": 0.1339146382827489,
+          "raw:grad_max": 0.004368178519771483,
+          "raw:grad_std": 0.0007616848469902114,
+          "raw:grad_edge_density_abs": 0.4197117152399194,
+          "raw:grad_edge_density_rel": -0.29964141755300544,
+          "raw:grad_to_std_ratio": -0.1690877360415383,
+          "raw:curv_laplacian_energy": 0.03333531594602224,
+          "raw:curv_laplacian_mean": 0.061944048467819646,
+          "raw:hess_ridge_index": 0.05126598594164821,
+          "raw:hess_valley_energy": -0.068289296183534,
+          "raw:hess_ridge_energy": -0.0065599254831873646,
+          "raw:hess_blob_index": -0.010237687473586374,
+          "raw:hess_mean_curv_abs": -0.12549892001652938,
+          "raw:hess_gauss_curv_abs": -0.16914515548971093,
+          "raw:hess_saddle_frac": -0.04942375297095682,
+          "raw:tex_shannon_entropy_global": -0.07641321776940405,
+          "raw:tex_shannon_entropy_norm": -0.15936406439605288,
+          "raw:glcm_contrast": -0.026377188282021707,
+          "raw:glcm_homogeneity": -0.07834102078942566,
+          "raw:glcm_dissimilarity": 0.036567052702293365,
+          "raw:glcm_energy": 0.0545795966921513,
+          "raw:tex_local_var_mean": 0.025858909103728508,
+          "raw:tex_local_var_entropy": 0.5538849256013189,
+          "raw:psd_low_frac": 0.135054030280064,
+          "raw:psd_mid_frac": -0.17894169090389284,
+          "raw:psd_high_frac": 0.012067086263698103,
+          "raw:psd_spectral_centroid": 0.03899259989762224,
+          "raw:psd_powerlaw_slope": 0.156046276007472,
+          "raw:psd_dominant_wavelength": 0.014180296942726685,
+          "raw:psd_log_ac_power": -0.12184035797473686,
+          "raw:morph_otsu_thresh": 1.0706122318379157,
+          "raw:morph_otsu_sep": 0.21069152943516337,
+          "raw:morph_fg_frac": 0.2598677781086964,
+          "raw:morph_domain_count": 0.41288149494054316,
+          "raw:morph_euler": 0.004746186779603316,
+          "raw:morph_max_cc_frac": -0.32151018694994266,
+          "raw:morph_mean_cc_frac": -0.01576255220306676,
+          "raw:morph_perimeter_density": -0.5703199001601928,
+          "raw:morph_autocorr_len": 0.039768417793623397,
+          "raw:aniso_coherence": 0.11771286220240196,
+          "raw:aniso_orient_cos2": -0.14508771578872529,
+          "raw:aniso_orient_sin2": 0.12718941636881465,
+          "raw:spat_center_minus_border_int": -0.167792674586769,
+          "raw:spat_center_to_border_grad": -0.030440445012222674,
+          "raw:spat_center_to_border_std": -0.15917682736402752,
+          "raw:spat_radial_peak_conc": 0.06621836491115206,
+          "raw:spat_com_offset": -0.17728235073469875,
+          "raw:spat_dev_com_offset": 0.34147084553480384,
+          "ppn:int_mean": 0.417502284484876,
+          "ppn:int_median": 0.21693824055030939,
+          "ppn:int_p05": 0.286207259286704,
+          "ppn:int_p95": 0.1629977808518201,
+          "ppn:int_iqr": 0.20865218286717857,
+          "ppn:int_p95_p05": -0.0908432828870568,
+          "ppn:int_skew": -0.4150744569591275,
+          "ppn:int_kurt": 0.08195495028644538,
+          "ppn:int_frac_dark": -0.1895812020935215,
+          "ppn:int_frac_bright": 0.408654924122802,
+          "ppn:rough_rq": 0.15738602552429923,
+          "ppn:rough_ra": 0.09447785430120893,
+          "ppn:contrast_rms_norm": -0.18339259663047372,
+          "ppn:grad_mean": 0.11349291105127342,
+          "ppn:grad_p90": 0.22905097763413282,
+          "ppn:grad_max": -0.682608390956085,
+          "ppn:grad_std": -0.22395426096719123,
+          "ppn:grad_edge_density_abs": 0.013904659516884976,
+          "ppn:grad_edge_density_rel": -0.29964141755300544,
+          "ppn:grad_to_std_ratio": -0.1689463758933566,
+          "ppn:curv_laplacian_energy": 0.0725551364267876,
+          "ppn:curv_laplacian_mean": 0.053017206704351484,
+          "ppn:hess_ridge_index": 0.05123373257640888,
+          "ppn:hess_valley_energy": 0.2858610319704142,
+          "ppn:hess_ridge_energy": 0.04870263281103654,
+          "ppn:hess_blob_index": -0.01026839517095812,
+          "ppn:hess_mean_curv_abs": 0.08703505168091046,
+          "ppn:hess_gauss_curv_abs": -0.15079848017370515,
+          "ppn:hess_saddle_frac": -0.04942375297095682,
+          "ppn:tex_shannon_entropy_global": -0.15936406439605288,
+          "ppn:tex_shannon_entropy_norm": -0.15936406439605288,
+          "ppn:glcm_contrast": 0.027168281474064117,
+          "ppn:glcm_homogeneity": -0.04125050644391628,
+          "ppn:glcm_dissimilarity": 0.02423380140643722,
+          "ppn:glcm_energy": 0.0975671785265669,
+          "ppn:tex_local_var_mean": 0.17328337538863217,
+          "ppn:tex_local_var_entropy": 0.5538849256013189,
+          "ppn:psd_low_frac": 0.13505403028006385,
+          "ppn:psd_mid_frac": -0.17894169090389145,
+          "ppn:psd_high_frac": 0.012067086263697197,
+          "ppn:psd_spectral_centroid": 0.0389925998976217,
+          "ppn:psd_powerlaw_slope": 0.15604627600747195,
+          "ppn:psd_dominant_wavelength": 0.014180296942726685,
+          "ppn:psd_log_ac_power": -0.2987189372037209,
+          "ppn:morph_otsu_thresh": 0.2291880488849861,
+          "ppn:morph_otsu_sep": 0.21069152978444391,
+          "ppn:morph_fg_frac": 0.2598677781086964,
+          "ppn:morph_domain_count": 0.41288149494054316,
+          "ppn:morph_euler": 0.004746186779603316,
+          "ppn:morph_max_cc_frac": -0.32151018694994266,
+          "ppn:morph_mean_cc_frac": -0.01576255220306676,
+          "ppn:morph_perimeter_density": -0.5703199001601928,
+          "ppn:morph_autocorr_len": 0.0397684177936226,
+          "ppn:aniso_coherence": 0.11771286175083495,
+          "ppn:aniso_orient_cos2": -0.14508771578872504,
+          "ppn:aniso_orient_sin2": 0.12718941636881526,
+          "ppn:spat_center_minus_border_int": -0.05744488925547558,
+          "ppn:spat_center_to_border_grad": -0.02987247696184832,
+          "ppn:spat_center_to_border_std": -0.15839406239937792,
+          "ppn:spat_radial_peak_conc": 0.06621836491115206,
+          "ppn:spat_com_offset": -0.17728234282261116,
+          "ppn:spat_dev_com_offset": 0.3414707867158535
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "raw:int_mean",
+            "weight": 1.2513856567247805
+          },
+          {
+            "feature": "raw:int_frac_bright",
+            "weight": 1.1422545674385585
+          },
+          {
+            "feature": "raw:int_median",
+            "weight": 1.0819833206736362
+          },
+          {
+            "feature": "raw:morph_otsu_thresh",
+            "weight": 1.0706122318379157
+          },
+          {
+            "feature": "raw:int_p95",
+            "weight": 1.038320877150441
+          },
+          {
+            "feature": "raw:int_p05",
+            "weight": 0.9900549307620985
+          },
+          {
+            "feature": "raw:int_max",
+            "weight": 0.9730540024245797
+          },
+          {
+            "feature": "raw:int_min",
+            "weight": 0.8701887046985199
+          },
+          {
+            "feature": "ppn:grad_max",
+            "weight": -0.682608390956085
+          },
+          {
+            "feature": "raw:morph_perimeter_density",
+            "weight": -0.5703199001601928
+          }
+        ]
+      }
+    },
+    "sim_1": {
+      "raw_full": {
+        "best_alpha": 0.003,
+        "l2_norm": 4.572303971905238,
+        "weights": {
+          "int_mean": -0.7862119206622525,
+          "int_median": -0.7693917731519674,
+          "int_p05": -0.5531532541030751,
+          "int_p95": -0.8589470542246291,
+          "int_min": -0.396688197178986,
+          "int_max": -0.6380924436884003,
+          "int_iqr": 0.028073702368071336,
+          "int_p95_p05": -0.4254816663963227,
+          "int_skew": 0.422653968158166,
+          "int_kurt": -0.19142782023601296,
+          "int_frac_dark": 1.7904176464531227,
+          "int_frac_bright": 0.06087971450667504,
+          "rough_rq": -0.28423367102537617,
+          "rough_ra": -0.18971528204285815,
+          "rough_rz": -0.32590235494891123,
+          "contrast_michelson": 0.5833652820765105,
+          "contrast_rms_norm": 1.6094932044419719,
+          "grad_mean": -0.1668672705050529,
+          "grad_p90": -0.6409141131936836,
+          "grad_max": 0.3698405733685585,
+          "grad_std": -0.127316430253399,
+          "grad_edge_density_abs": -0.036442253267953334,
+          "grad_edge_density_rel": -0.6024905737132976,
+          "grad_to_std_ratio": 0.21663704341970327,
+          "curv_laplacian_energy": -0.4313851609132212,
+          "curv_laplacian_mean": -0.07224290228461352,
+          "hess_ridge_index": -0.16161530794341822,
+          "hess_valley_energy": -0.14366774580732256,
+          "hess_ridge_energy": -0.03896712705846603,
+          "hess_blob_index": 0.11912695467717158,
+          "hess_mean_curv_abs": 0.016159636301446966,
+          "hess_gauss_curv_abs": 0.10140993689571058,
+          "hess_saddle_frac": -0.7751621212561227,
+          "tex_shannon_entropy_global": -0.874821417458302,
+          "tex_shannon_entropy_norm": -0.045405631087550115,
+          "glcm_contrast": -0.21913293917749666,
+          "glcm_homogeneity": 0.9268196201345311,
+          "glcm_dissimilarity": -0.6493473433558911,
+          "glcm_energy": 1.2417210774798157,
+          "tex_local_var_mean": -0.0644563878752449,
+          "tex_local_var_entropy": -0.032560114425961864,
+          "psd_low_frac": 0.2768555222018878,
+          "psd_mid_frac": -0.21194207535648749,
+          "psd_high_frac": -0.3327589868814814,
+          "psd_spectral_centroid": 0.010403778410495853,
+          "psd_powerlaw_slope": -0.14764648538821915,
+          "psd_dominant_wavelength": -0.4852709391264914,
+          "psd_log_ac_power": 0.023446603744390858,
+          "morph_otsu_thresh": -0.7996420537604688,
+          "morph_otsu_sep": 0.02687723239551553,
+          "morph_fg_frac": -0.7235581111338708,
+          "morph_domain_count": -0.2583303848316371,
+          "morph_euler": 1.103798277269219,
+          "morph_max_cc_frac": -0.6187149398201963,
+          "morph_mean_cc_frac": 0.2960718971794289,
+          "morph_perimeter_density": -0.17056205193250484,
+          "morph_autocorr_len": -0.7239061864561424,
+          "aniso_coherence": -0.8941625085222579,
+          "aniso_orient_cos2": 0.38161495485454583,
+          "aniso_orient_sin2": 0.15750570847089987,
+          "spat_center_minus_border_int": 0.290049742730475,
+          "spat_center_to_border_grad": -0.3151143696414378,
+          "spat_center_to_border_std": 0.5940215537746508,
+          "spat_radial_peak_conc": -0.29004160083404695,
+          "spat_com_offset": 0.36643819597678806,
+          "spat_dev_com_offset": -0.359055220547324
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "int_frac_dark",
+            "weight": 1.7904176464531227
+          },
+          {
+            "feature": "contrast_rms_norm",
+            "weight": 1.6094932044419719
+          },
+          {
+            "feature": "glcm_energy",
+            "weight": 1.2417210774798157
+          },
+          {
+            "feature": "morph_euler",
+            "weight": 1.103798277269219
+          },
+          {
+            "feature": "glcm_homogeneity",
+            "weight": 0.9268196201345311
+          },
+          {
+            "feature": "aniso_coherence",
+            "weight": -0.8941625085222579
+          },
+          {
+            "feature": "tex_shannon_entropy_global",
+            "weight": -0.874821417458302
+          },
+          {
+            "feature": "int_p95",
+            "weight": -0.8589470542246291
+          },
+          {
+            "feature": "morph_otsu_thresh",
+            "weight": -0.7996420537604688
+          },
+          {
+            "feature": "int_mean",
+            "weight": -0.7862119206622525
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.3,
+        "l2_norm": 0.992033848323706,
+        "weights": {
+          "int_mean": -0.24726874277857244,
+          "int_median": -0.23954018945961644,
+          "int_p05": -0.14744540770700787,
+          "int_p95": -0.21105912013955772,
+          "int_iqr": -0.007119976387228316,
+          "int_p95_p05": -0.0638780344040733,
+          "int_skew": 0.135541948018207,
+          "int_kurt": -0.05361733596284198,
+          "int_frac_dark": 0.32434739488148856,
+          "int_frac_bright": -0.15336061315624855,
+          "rough_rq": -0.045140397029709754,
+          "rough_ra": -0.03508789494759232,
+          "contrast_rms_norm": 0.2808293529942457,
+          "grad_mean": -0.11786180373353482,
+          "grad_p90": -0.20958316898521462,
+          "grad_max": 0.07893265594809307,
+          "grad_std": -0.16835698560531454,
+          "grad_edge_density_abs": 0.04639949874020893,
+          "grad_edge_density_rel": -0.04621425302255373,
+          "grad_to_std_ratio": -0.10293053531670059,
+          "curv_laplacian_energy": 0.30403615326510175,
+          "curv_laplacian_mean": 0.01974811147310397,
+          "hess_ridge_index": -0.059982573204315014,
+          "hess_valley_energy": 0.009005784040391963,
+          "hess_ridge_energy": 0.11117588356634672,
+          "hess_blob_index": 0.050488859419952056,
+          "hess_mean_curv_abs": 0.049425018456599586,
+          "hess_gauss_curv_abs": 0.07245977760467424,
+          "hess_saddle_frac": -0.018539273243505384,
+          "tex_shannon_entropy_global": -0.08917970454901099,
+          "tex_shannon_entropy_norm": -0.08917970454901099,
+          "glcm_contrast": 0.03633855057994376,
+          "glcm_homogeneity": -0.0261047135198888,
+          "glcm_dissimilarity": 0.011936499759170284,
+          "glcm_energy": 0.006368671740997223,
+          "tex_local_var_mean": 0.0023494633844880946,
+          "tex_local_var_entropy": -0.030148127648422663,
+          "psd_low_frac": -0.030883329053019794,
+          "psd_mid_frac": 0.047580036072734415,
+          "psd_high_frac": -0.061946793451200695,
+          "psd_spectral_centroid": 0.0451875200725547,
+          "psd_powerlaw_slope": 0.15729339941274387,
+          "psd_dominant_wavelength": 0.0537706938404822,
+          "psd_log_ac_power": 0.05751269283133014,
+          "morph_otsu_thresh": -0.23331500680553413,
+          "morph_otsu_sep": 0.0037489554910413517,
+          "morph_fg_frac": -0.19116383940152468,
+          "morph_domain_count": 0.18467453773630518,
+          "morph_euler": 0.29982755853910675,
+          "morph_max_cc_frac": -0.10330292536440729,
+          "morph_mean_cc_frac": -0.07905269578122695,
+          "morph_perimeter_density": 0.023270208720872758,
+          "morph_autocorr_len": -0.008453594722302692,
+          "aniso_coherence": -0.07200270284181814,
+          "aniso_orient_cos2": -0.0013637336515714801,
+          "aniso_orient_sin2": -0.11700193651894429,
+          "spat_center_minus_border_int": 0.042274591798383415,
+          "spat_center_to_border_grad": -0.08712397475786342,
+          "spat_center_to_border_std": 0.0008496461561896571,
+          "spat_radial_peak_conc": -0.12581722490386077,
+          "spat_com_offset": 0.02267399749345128,
+          "spat_dev_com_offset": -0.013950625181557527
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "int_frac_dark",
+            "weight": 0.32434739488148856
+          },
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": 0.30403615326510175
+          },
+          {
+            "feature": "morph_euler",
+            "weight": 0.29982755853910675
+          },
+          {
+            "feature": "contrast_rms_norm",
+            "weight": 0.2808293529942457
+          },
+          {
+            "feature": "int_mean",
+            "weight": -0.24726874277857244
+          },
+          {
+            "feature": "int_median",
+            "weight": -0.23954018945961644
+          },
+          {
+            "feature": "morph_otsu_thresh",
+            "weight": -0.23331500680553413
+          },
+          {
+            "feature": "int_p95",
+            "weight": -0.21105912013955772
+          },
+          {
+            "feature": "grad_p90",
+            "weight": -0.20958316898521462
+          },
+          {
+            "feature": "morph_fg_frac",
+            "weight": -0.19116383940152468
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.003,
+        "l2_norm": 4.091054337662719,
+        "weights": {
+          "raw:int_mean": -0.619592769514996,
+          "raw:int_median": -0.5567945120035535,
+          "raw:int_p05": -0.44542631716145586,
+          "raw:int_p95": -0.7474571735212285,
+          "raw:int_min": -0.39413765502864,
+          "raw:int_max": -0.746691216867986,
+          "raw:int_iqr": -0.19880888099717642,
+          "raw:int_p95_p05": -0.40462787534387945,
+          "raw:int_skew": 0.11821683059665984,
+          "raw:int_kurt": -0.18082141370760402,
+          "raw:int_frac_dark": 1.3958733689449936,
+          "raw:int_frac_bright": 0.03552646744908537,
+          "raw:rough_rq": -0.3672487117440697,
+          "raw:rough_ra": -0.3248498796787571,
+          "raw:rough_rz": -0.43588091554006797,
+          "raw:contrast_michelson": 0.6454255693130807,
+          "raw:contrast_rms_norm": 1.005305483743733,
+          "raw:grad_mean": -0.2566637365175556,
+          "raw:grad_p90": -0.5280649448360591,
+          "raw:grad_max": -8.095320011752965e-05,
+          "raw:grad_std": -0.2694532714227287,
+          "raw:grad_edge_density_abs": -0.20831884676828946,
+          "raw:grad_edge_density_rel": -0.20529318274745942,
+          "raw:grad_to_std_ratio": 0.009356161060313147,
+          "raw:curv_laplacian_energy": -0.47444452253917696,
+          "raw:curv_laplacian_mean": -0.02316124517121425,
+          "raw:hess_ridge_index": -0.08391106537226145,
+          "raw:hess_valley_energy": -0.18738765365859314,
+          "raw:hess_ridge_energy": -0.12321800564916005,
+          "raw:hess_blob_index": 0.031068399484339315,
+          "raw:hess_mean_curv_abs": -0.08102883680513623,
+          "raw:hess_gauss_curv_abs": -0.10058906715308481,
+          "raw:hess_saddle_frac": -0.4516792934950872,
+          "raw:tex_shannon_entropy_global": -0.7638733030563202,
+          "raw:tex_shannon_entropy_norm": 0.07653088071113534,
+          "raw:glcm_contrast": -0.24206905554583064,
+          "raw:glcm_homogeneity": 0.7598640296609301,
+          "raw:glcm_dissimilarity": -0.5581495129242704,
+          "raw:glcm_energy": 0.9510891453243401,
+          "raw:tex_local_var_mean": -0.1380013224006383,
+          "raw:tex_local_var_entropy": 0.1176106145379658,
+          "raw:psd_low_frac": 0.17166171193830018,
+          "raw:psd_mid_frac": -0.17577184916763486,
+          "raw:psd_high_frac": -0.0887057790402302,
+          "raw:psd_spectral_centroid": -0.00965333223124367,
+          "raw:psd_powerlaw_slope": -0.001332898602954835,
+          "raw:psd_dominant_wavelength": -0.19513607464807964,
+          "raw:psd_log_ac_power": -0.3161603456689594,
+          "raw:morph_otsu_thresh": -0.6800726897862491,
+          "raw:morph_otsu_sep": -0.029773073166081063,
+          "raw:morph_fg_frac": -0.3575466463529411,
+          "raw:morph_domain_count": -0.23530877358497593,
+          "raw:morph_euler": 0.6233264625396856,
+          "raw:morph_max_cc_frac": -0.4093679070565384,
+          "raw:morph_mean_cc_frac": 0.309440191378976,
+          "raw:morph_perimeter_density": -0.21751157876016367,
+          "raw:morph_autocorr_len": -0.45994328001158485,
+          "raw:aniso_coherence": -0.4688075158428591,
+          "raw:aniso_orient_cos2": 0.17713757103675615,
+          "raw:aniso_orient_sin2": 0.07301182185442277,
+          "raw:spat_center_minus_border_int": 0.13179248065268598,
+          "raw:spat_center_to_border_grad": -0.30975491619879636,
+          "raw:spat_center_to_border_std": 0.37753206735406064,
+          "raw:spat_radial_peak_conc": -0.20663366276051556,
+          "raw:spat_com_offset": 0.1675994793575081,
+          "raw:spat_dev_com_offset": 0.004393444783806521,
+          "ppn:int_mean": -0.2172379284985787,
+          "ppn:int_median": -0.23521606315903004,
+          "ppn:int_p05": -0.21642755959800394,
+          "ppn:int_p95": -0.4437463326837031,
+          "ppn:int_iqr": 0.1648501248931413,
+          "ppn:int_p95_p05": -0.21041173667603816,
+          "ppn:int_skew": 0.11821683059665979,
+          "ppn:int_kurt": -0.18082141370760593,
+          "ppn:int_frac_dark": 0.6004014952895104,
+          "ppn:int_frac_bright": 0.08483204692306985,
+          "ppn:rough_rq": 0.005489921955763783,
+          "ppn:rough_ra": 0.0633676001671643,
+          "ppn:contrast_rms_norm": 0.7585995267741203,
+          "ppn:grad_mean": -0.02168835892407357,
+          "ppn:grad_p90": -0.4713190492035412,
+          "ppn:grad_max": 0.6566389541709836,
+          "ppn:grad_std": 0.10871721934779256,
+          "ppn:grad_edge_density_abs": 0.30787895101938684,
+          "ppn:grad_edge_density_rel": -0.20529318274745942,
+          "ppn:grad_to_std_ratio": 0.011300312438536653,
+          "ppn:curv_laplacian_energy": 0.08337742873053282,
+          "ppn:curv_laplacian_mean": -0.18678375754939258,
+          "ppn:hess_ridge_index": -0.08367018495784553,
+          "ppn:hess_valley_energy": 0.037172425988675026,
+          "ppn:hess_ridge_energy": 0.19244283332197906,
+          "ppn:hess_blob_index": 0.031227392862777908,
+          "ppn:hess_mean_curv_abs": 0.25470803546771653,
+          "ppn:hess_gauss_curv_abs": 0.09074937453261006,
+          "ppn:hess_saddle_frac": -0.4516792934950872,
+          "ppn:tex_shannon_entropy_global": 0.07653088071113534,
+          "ppn:tex_shannon_entropy_norm": 0.07653088071113534,
+          "ppn:glcm_contrast": -0.15153987447620132,
+          "ppn:glcm_homogeneity": 0.05886582444221945,
+          "ppn:glcm_dissimilarity": -0.0923096410818145,
+          "ppn:glcm_energy": 0.15391683626900132,
+          "ppn:tex_local_var_mean": -0.1531316843110965,
+          "ppn:tex_local_var_entropy": 0.1176106145379658,
+          "ppn:psd_low_frac": 0.1716617119383009,
+          "ppn:psd_mid_frac": -0.17577184916763544,
+          "ppn:psd_high_frac": -0.0887057790402301,
+          "ppn:psd_spectral_centroid": -0.009653332231243142,
+          "ppn:psd_powerlaw_slope": -0.0013328986029532731,
+          "ppn:psd_dominant_wavelength": -0.19513607464807964,
+          "ppn:psd_log_ac_power": 0.3723376195592732,
+          "ppn:morph_otsu_thresh": -0.12921708695503123,
+          "ppn:morph_otsu_sep": -0.029773070206901026,
+          "ppn:morph_fg_frac": -0.3575466463529411,
+          "ppn:morph_domain_count": -0.23530877358497593,
+          "ppn:morph_euler": 0.6233264625396856,
+          "ppn:morph_max_cc_frac": -0.4093679070565384,
+          "ppn:morph_mean_cc_frac": 0.309440191378976,
+          "ppn:morph_perimeter_density": -0.21751157876016367,
+          "ppn:morph_autocorr_len": -0.45994328001158574,
+          "ppn:aniso_coherence": -0.46880751361642636,
+          "ppn:aniso_orient_cos2": 0.17713757103675531,
+          "ppn:aniso_orient_sin2": 0.0730118218544232,
+          "ppn:spat_center_minus_border_int": 0.27995897478297344,
+          "ppn:spat_center_to_border_grad": -0.3090456156580998,
+          "ppn:spat_center_to_border_std": 0.37658602769916355,
+          "ppn:spat_radial_peak_conc": -0.20663366276051556,
+          "ppn:spat_com_offset": 0.1675996090771477,
+          "ppn:spat_dev_com_offset": 0.004393686707987907
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "raw:int_frac_dark",
+            "weight": 1.3958733689449936
+          },
+          {
+            "feature": "raw:contrast_rms_norm",
+            "weight": 1.005305483743733
+          },
+          {
+            "feature": "raw:glcm_energy",
+            "weight": 0.9510891453243401
+          },
+          {
+            "feature": "raw:tex_shannon_entropy_global",
+            "weight": -0.7638733030563202
+          },
+          {
+            "feature": "raw:glcm_homogeneity",
+            "weight": 0.7598640296609301
+          },
+          {
+            "feature": "ppn:contrast_rms_norm",
+            "weight": 0.7585995267741203
+          },
+          {
+            "feature": "raw:int_p95",
+            "weight": -0.7474571735212285
+          },
+          {
+            "feature": "raw:int_max",
+            "weight": -0.746691216867986
+          },
+          {
+            "feature": "raw:morph_otsu_thresh",
+            "weight": -0.6800726897862491
+          },
+          {
+            "feature": "ppn:grad_max",
+            "weight": 0.6566389541709836
+          }
+        ]
+      }
+    },
+    "sim_2": {
+      "raw_full": {
+        "best_alpha": 0.01,
+        "l2_norm": 3.590604174026144,
+        "weights": {
+          "int_mean": -0.1390505610383417,
+          "int_median": -0.0961006504903858,
+          "int_p05": 0.12193016379210397,
+          "int_p95": -0.5122322573887292,
+          "int_min": 0.3383318696204082,
+          "int_max": -0.6110487573114188,
+          "int_iqr": -0.459902843415074,
+          "int_p95_p05": -0.6859769188669836,
+          "int_skew": -0.13095385773534943,
+          "int_kurt": -0.27355415531885874,
+          "int_frac_dark": 0.030122860238332858,
+          "int_frac_bright": -0.16685949673754835,
+          "rough_rq": -0.7747062291171593,
+          "rough_ra": -0.654655937271781,
+          "rough_rz": -0.8708809430849062,
+          "contrast_michelson": -0.5344856721004854,
+          "contrast_rms_norm": -0.603102273565883,
+          "grad_mean": -0.5501094372345955,
+          "grad_p90": -0.5880115324732761,
+          "grad_max": -0.3034491795677306,
+          "grad_std": -0.6294117321972059,
+          "grad_edge_density_abs": -0.743862387300004,
+          "grad_edge_density_rel": 0.15268445083989812,
+          "grad_to_std_ratio": 0.352930836316447,
+          "curv_laplacian_energy": -0.2493184408470761,
+          "curv_laplacian_mean": -0.007674566634940644,
+          "hess_ridge_index": -0.20180748111751715,
+          "hess_valley_energy": -0.5021755325872868,
+          "hess_ridge_energy": -0.35077695302319273,
+          "hess_blob_index": 0.23396505158602113,
+          "hess_mean_curv_abs": -0.42386485477730723,
+          "hess_gauss_curv_abs": -0.4445061827977551,
+          "hess_saddle_frac": -0.12642231943427412,
+          "tex_shannon_entropy_global": -1.194294167504874,
+          "tex_shannon_entropy_norm": -0.10077526062010865,
+          "glcm_contrast": -0.10693207646890246,
+          "glcm_homogeneity": 0.43778380286231405,
+          "glcm_dissimilarity": -0.29698539795252166,
+          "glcm_energy": 0.9696436660098495,
+          "tex_local_var_mean": -0.20238461924404616,
+          "tex_local_var_entropy": -0.6080613974684552,
+          "psd_low_frac": 0.3511841771329636,
+          "psd_mid_frac": -0.44137416803040064,
+          "psd_high_frac": -0.01865308291920701,
+          "psd_spectral_centroid": 0.32615498484948136,
+          "psd_powerlaw_slope": 0.47289253789004193,
+          "psd_dominant_wavelength": 0.1038889620812236,
+          "psd_log_ac_power": -0.7295479875084447,
+          "morph_otsu_thresh": -0.23303477022250682,
+          "morph_otsu_sep": 0.2523406050071888,
+          "morph_fg_frac": 0.013162823611361585,
+          "morph_domain_count": 0.1851377087681247,
+          "morph_euler": 0.12253996713163356,
+          "morph_max_cc_frac": -0.16216597147046496,
+          "morph_mean_cc_frac": -0.2787191079092856,
+          "morph_perimeter_density": -0.40051909226727955,
+          "morph_autocorr_len": -0.4514184262415284,
+          "aniso_coherence": -0.4100573412797762,
+          "aniso_orient_cos2": 0.42393204549345437,
+          "aniso_orient_sin2": 0.23298094563486046,
+          "spat_center_minus_border_int": -0.07804822354007505,
+          "spat_center_to_border_grad": 0.06752395323238976,
+          "spat_center_to_border_std": 0.6269808523584977,
+          "spat_radial_peak_conc": 0.38275710961488146,
+          "spat_com_offset": -0.4814504730773313,
+          "spat_dev_com_offset": 0.07334154899305204
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "tex_shannon_entropy_global",
+            "weight": -1.194294167504874
+          },
+          {
+            "feature": "glcm_energy",
+            "weight": 0.9696436660098495
+          },
+          {
+            "feature": "rough_rz",
+            "weight": -0.8708809430849062
+          },
+          {
+            "feature": "rough_rq",
+            "weight": -0.7747062291171593
+          },
+          {
+            "feature": "grad_edge_density_abs",
+            "weight": -0.743862387300004
+          },
+          {
+            "feature": "psd_log_ac_power",
+            "weight": -0.7295479875084447
+          },
+          {
+            "feature": "int_p95_p05",
+            "weight": -0.6859769188669836
+          },
+          {
+            "feature": "rough_ra",
+            "weight": -0.654655937271781
+          },
+          {
+            "feature": "grad_std",
+            "weight": -0.6294117321972059
+          },
+          {
+            "feature": "spat_center_to_border_std",
+            "weight": 0.6269808523584977
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.1,
+        "l2_norm": 1.8644273766900317,
+        "weights": {
+          "int_mean": -0.19263259964980722,
+          "int_median": -0.17814728236348973,
+          "int_p05": 0.018648259644270915,
+          "int_p95": -0.1640755312835263,
+          "int_iqr": 0.09598994459096706,
+          "int_p95_p05": -0.15805787510062888,
+          "int_skew": 0.16069715103756807,
+          "int_kurt": -0.03517943449200259,
+          "int_frac_dark": 0.124290991525239,
+          "int_frac_bright": -0.02327891394503263,
+          "rough_rq": -0.1712149558555654,
+          "rough_ra": -0.07006680668782575,
+          "contrast_rms_norm": 0.036051438383960015,
+          "grad_mean": -0.44114010708411117,
+          "grad_p90": -0.4252362265021144,
+          "grad_max": -0.13712443468213534,
+          "grad_std": -0.41717130882830245,
+          "grad_edge_density_abs": -0.11574502550509953,
+          "grad_edge_density_rel": -0.026752866767837963,
+          "grad_to_std_ratio": -0.33438796898652756,
+          "curv_laplacian_energy": 1.048857762272598,
+          "curv_laplacian_mean": -0.024777695915394984,
+          "hess_ridge_index": -0.2364345443082374,
+          "hess_valley_energy": -0.0950658092683349,
+          "hess_ridge_energy": 0.1100866037232756,
+          "hess_blob_index": 0.2199212133361821,
+          "hess_mean_curv_abs": -0.02255125828441102,
+          "hess_gauss_curv_abs": 0.11071935507508059,
+          "hess_saddle_frac": 0.01731925785258609,
+          "tex_shannon_entropy_global": -0.12243924971669068,
+          "tex_shannon_entropy_norm": -0.12243924971669068,
+          "glcm_contrast": 0.13805776711383416,
+          "glcm_homogeneity": -0.2224978530067295,
+          "glcm_dissimilarity": 0.12168030323088729,
+          "glcm_energy": -0.3067545776034514,
+          "tex_local_var_mean": 0.0014663906722833502,
+          "tex_local_var_entropy": -0.10282030556446736,
+          "psd_low_frac": 0.2254341198180917,
+          "psd_mid_frac": -0.2453064666366807,
+          "psd_high_frac": -0.18496459010104005,
+          "psd_spectral_centroid": 0.1559410965756903,
+          "psd_powerlaw_slope": 0.5219877121086302,
+          "psd_dominant_wavelength": 0.10059044897831901,
+          "psd_log_ac_power": 0.05773324447138279,
+          "morph_otsu_thresh": -0.08511243296375265,
+          "morph_otsu_sep": 0.09029853232328976,
+          "morph_fg_frac": -0.07972888247835876,
+          "morph_domain_count": 0.5235228821996778,
+          "morph_euler": 0.04937956219769567,
+          "morph_max_cc_frac": 0.41645964079145775,
+          "morph_mean_cc_frac": -0.03739837022187087,
+          "morph_perimeter_density": -0.11800871828261986,
+          "morph_autocorr_len": -0.159594071056221,
+          "aniso_coherence": 0.03599212683079724,
+          "aniso_orient_cos2": 0.1678082371969577,
+          "aniso_orient_sin2": -0.05476053807791116,
+          "spat_center_minus_border_int": 0.13421096111469627,
+          "spat_center_to_border_grad": -0.20698048346252,
+          "spat_center_to_border_std": 0.1688030635097249,
+          "spat_radial_peak_conc": 0.03577726726308116,
+          "spat_com_offset": -0.11844710151616471,
+          "spat_dev_com_offset": -0.10352034111431865
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": 1.048857762272598
+          },
+          {
+            "feature": "morph_domain_count",
+            "weight": 0.5235228821996778
+          },
+          {
+            "feature": "psd_powerlaw_slope",
+            "weight": 0.5219877121086302
+          },
+          {
+            "feature": "grad_mean",
+            "weight": -0.44114010708411117
+          },
+          {
+            "feature": "grad_p90",
+            "weight": -0.4252362265021144
+          },
+          {
+            "feature": "grad_std",
+            "weight": -0.41717130882830245
+          },
+          {
+            "feature": "morph_max_cc_frac",
+            "weight": 0.41645964079145775
+          },
+          {
+            "feature": "grad_to_std_ratio",
+            "weight": -0.33438796898652756
+          },
+          {
+            "feature": "glcm_energy",
+            "weight": -0.3067545776034514
+          },
+          {
+            "feature": "psd_mid_frac",
+            "weight": -0.2453064666366807
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.03,
+        "l2_norm": 2.408657766296055,
+        "weights": {
+          "raw:int_mean": -0.07771167592492655,
+          "raw:int_median": -0.05688387802763032,
+          "raw:int_p05": 0.09612428119387637,
+          "raw:int_p95": -0.2900218163986705,
+          "raw:int_min": 0.16493108838211,
+          "raw:int_max": -0.44352057388657784,
+          "raw:int_iqr": -0.25220287542768066,
+          "raw:int_p95_p05": -0.41431023334966494,
+          "raw:int_skew": -0.052646121618544414,
+          "raw:int_kurt": -0.06274909874140043,
+          "raw:int_frac_dark": 0.03787956152410961,
+          "raw:int_frac_bright": -0.05463247851753833,
+          "raw:rough_rq": -0.4406731455257417,
+          "raw:rough_ra": -0.36856956432337623,
+          "raw:rough_rz": -0.5693735104688376,
+          "raw:contrast_michelson": -0.28122635093440673,
+          "raw:contrast_rms_norm": -0.2301545047318939,
+          "raw:grad_mean": -0.36408405426568236,
+          "raw:grad_p90": -0.3969790323293854,
+          "raw:grad_max": -0.38915375953346093,
+          "raw:grad_std": -0.4480410190113227,
+          "raw:grad_edge_density_abs": -0.4727325781313803,
+          "raw:grad_edge_density_rel": 0.10788006445484778,
+          "raw:grad_to_std_ratio": 0.03188552238099421,
+          "raw:curv_laplacian_energy": -0.3175833199259677,
+          "raw:curv_laplacian_mean": -0.04440639709883196,
+          "raw:hess_ridge_index": -0.12493217717278879,
+          "raw:hess_valley_energy": -0.31059533544859635,
+          "raw:hess_ridge_energy": -0.2553288688161261,
+          "raw:hess_blob_index": 0.14076894379400065,
+          "raw:hess_mean_curv_abs": -0.2802386459339455,
+          "raw:hess_gauss_curv_abs": -0.3181284891138498,
+          "raw:hess_saddle_frac": -0.06410371469124093,
+          "raw:tex_shannon_entropy_global": -0.7197446871087366,
+          "raw:tex_shannon_entropy_norm": -0.10575822956937773,
+          "raw:glcm_contrast": -0.1477621739544757,
+          "raw:glcm_homogeneity": 0.4023314959152772,
+          "raw:glcm_dissimilarity": -0.29714150407142836,
+          "raw:glcm_energy": 0.7199868333327687,
+          "raw:tex_local_var_mean": -0.1731652561911119,
+          "raw:tex_local_var_entropy": -0.23659626266336675,
+          "raw:psd_low_frac": 0.1728569079531933,
+          "raw:psd_mid_frac": -0.2016475932112639,
+          "raw:psd_high_frac": -0.05682331591434509,
+          "raw:psd_spectral_centroid": 0.11727451928444749,
+          "raw:psd_powerlaw_slope": 0.20732759511493573,
+          "raw:psd_dominant_wavelength": 0.024315326404606496,
+          "raw:psd_log_ac_power": -0.5031064913365089,
+          "raw:morph_otsu_thresh": -0.13007344780815347,
+          "raw:morph_otsu_sep": 0.10793343590617546,
+          "raw:morph_fg_frac": -0.007616942315167187,
+          "raw:morph_domain_count": 0.06315746418941905,
+          "raw:morph_euler": 0.031159613649104603,
+          "raw:morph_max_cc_frac": -0.001669361143149389,
+          "raw:morph_mean_cc_frac": -0.0888619690076956,
+          "raw:morph_perimeter_density": -0.18273325029903942,
+          "raw:morph_autocorr_len": -0.1854737589296554,
+          "raw:aniso_coherence": -0.15337407443107212,
+          "raw:aniso_orient_cos2": 0.24758579320475022,
+          "raw:aniso_orient_sin2": 0.08080126846333256,
+          "raw:spat_center_minus_border_int": -0.011314414409309354,
+          "raw:spat_center_to_border_grad": 0.03656746744814483,
+          "raw:spat_center_to_border_std": 0.21909658752073524,
+          "raw:spat_radial_peak_conc": 0.14012406254468873,
+          "raw:spat_com_offset": -0.17039980657042447,
+          "raw:spat_dev_com_offset": -0.006976578579752253,
+          "ppn:int_mean": -0.0640985244754789,
+          "ppn:int_median": -0.07496960174029305,
+          "ppn:int_p05": 0.0224719515962547,
+          "ppn:int_p95": -0.03218729177937784,
+          "ppn:int_iqr": 0.0010612906970499337,
+          "ppn:int_p95_p05": -0.0463093867767515,
+          "ppn:int_skew": -0.05264612161854496,
+          "ppn:int_kurt": -0.06274909874140132,
+          "ppn:int_frac_dark": -0.16588701333643918,
+          "ppn:int_frac_bright": -0.05750568439070383,
+          "ppn:rough_rq": -0.18034721425800765,
+          "ppn:rough_ra": -0.09040238515792087,
+          "ppn:contrast_rms_norm": -0.1286291156613385,
+          "ppn:grad_mean": -0.09576874695235861,
+          "ppn:grad_p90": -0.05579386753568618,
+          "ppn:grad_max": 0.21945597690032734,
+          "ppn:grad_std": -0.07313909088009833,
+          "ppn:grad_edge_density_abs": -0.008119417466255973,
+          "ppn:grad_edge_density_rel": 0.10788006445484778,
+          "ppn:grad_to_std_ratio": 0.03395464357012578,
+          "ppn:curv_laplacian_energy": 0.41891848016020894,
+          "ppn:curv_laplacian_mean": 0.014735057849394231,
+          "ppn:hess_ridge_index": -0.12462233893347882,
+          "ppn:hess_valley_energy": -0.049827265243609795,
+          "ppn:hess_ridge_energy": -0.01488608062469368,
+          "ppn:hess_blob_index": 0.1411051110244286,
+          "ppn:hess_mean_curv_abs": -0.030833605630327166,
+          "ppn:hess_gauss_curv_abs": -0.010366578688524569,
+          "ppn:hess_saddle_frac": -0.06410371469124093,
+          "ppn:tex_shannon_entropy_global": -0.10575822956937773,
+          "ppn:tex_shannon_entropy_norm": -0.10575822956937773,
+          "ppn:glcm_contrast": 0.15707391828044925,
+          "ppn:glcm_homogeneity": -0.05525152606997703,
+          "ppn:glcm_dissimilarity": 0.08976105401251276,
+          "ppn:glcm_energy": -0.17349436572228608,
+          "ppn:tex_local_var_mean": 0.10556260376537907,
+          "ppn:tex_local_var_entropy": -0.23659626266336675,
+          "ppn:psd_low_frac": 0.1728569079531935,
+          "ppn:psd_mid_frac": -0.20164759321126424,
+          "ppn:psd_high_frac": -0.05682331591434577,
+          "ppn:psd_spectral_centroid": 0.11727451928444715,
+          "ppn:psd_powerlaw_slope": 0.20732759511493584,
+          "ppn:psd_dominant_wavelength": 0.024315326404606496,
+          "ppn:psd_log_ac_power": 0.10974965707314194,
+          "ppn:morph_otsu_thresh": 0.01444974060121027,
+          "ppn:morph_otsu_sep": 0.10793343883714744,
+          "ppn:morph_fg_frac": -0.007616942315167187,
+          "ppn:morph_domain_count": 0.06315746418941905,
+          "ppn:morph_euler": 0.031159613649104603,
+          "ppn:morph_max_cc_frac": -0.001669361143149389,
+          "ppn:morph_mean_cc_frac": -0.0888619690076956,
+          "ppn:morph_perimeter_density": -0.18273325029903942,
+          "ppn:morph_autocorr_len": -0.18547375892965504,
+          "ppn:aniso_coherence": -0.1533740725648403,
+          "ppn:aniso_orient_cos2": 0.24758579320475008,
+          "ppn:aniso_orient_sin2": 0.08080126846333237,
+          "ppn:spat_center_minus_border_int": -0.07724976137359532,
+          "ppn:spat_center_to_border_grad": 0.03484804228604884,
+          "ppn:spat_center_to_border_std": 0.21770731834540372,
+          "ppn:spat_radial_peak_conc": 0.14012406254468873,
+          "ppn:spat_com_offset": -0.17039974470653593,
+          "ppn:spat_dev_com_offset": -0.006976408070738758
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "raw:glcm_energy",
+            "weight": 0.7199868333327687
+          },
+          {
+            "feature": "raw:tex_shannon_entropy_global",
+            "weight": -0.7197446871087366
+          },
+          {
+            "feature": "raw:rough_rz",
+            "weight": -0.5693735104688376
+          },
+          {
+            "feature": "raw:psd_log_ac_power",
+            "weight": -0.5031064913365089
+          },
+          {
+            "feature": "raw:grad_edge_density_abs",
+            "weight": -0.4727325781313803
+          },
+          {
+            "feature": "raw:grad_std",
+            "weight": -0.4480410190113227
+          },
+          {
+            "feature": "raw:int_max",
+            "weight": -0.44352057388657784
+          },
+          {
+            "feature": "raw:rough_rq",
+            "weight": -0.4406731455257417
+          },
+          {
+            "feature": "ppn:curv_laplacian_energy",
+            "weight": 0.41891848016020894
+          },
+          {
+            "feature": "raw:int_p95_p05",
+            "weight": -0.41431023334966494
+          }
+        ]
+      }
+    },
+    "sim_3": {
+      "raw_full": {
+        "best_alpha": 0.03,
+        "l2_norm": 3.356853091416287,
+        "weights": {
+          "int_mean": 0.08617108663615333,
+          "int_median": 0.27087401766236263,
+          "int_p05": 0.05009323049955752,
+          "int_p95": 0.15034136533477205,
+          "int_min": 0.061859023345370086,
+          "int_max": 0.030927152528084676,
+          "int_iqr": 0.2375205705645494,
+          "int_p95_p05": 0.11917407289549611,
+          "int_skew": -0.2620659224943756,
+          "int_kurt": -0.05576299985077644,
+          "int_frac_dark": 0.25112749221660124,
+          "int_frac_bright": -0.2668023965749994,
+          "rough_rq": 0.002879912771958926,
+          "rough_ra": 0.020671992377810984,
+          "rough_rz": -0.017373551189557496,
+          "contrast_michelson": 0.15703323006639253,
+          "contrast_rms_norm": 0.18683313566076065,
+          "grad_mean": -0.12331586503979222,
+          "grad_p90": -0.22962879038023185,
+          "grad_max": -0.2201883533589697,
+          "grad_std": 0.13669038596544536,
+          "grad_edge_density_abs": -0.23151342417322487,
+          "grad_edge_density_rel": 0.2493948110030614,
+          "grad_to_std_ratio": -0.5204361452351349,
+          "curv_laplacian_energy": 0.4436930174515373,
+          "curv_laplacian_mean": 0.12026675874295445,
+          "hess_ridge_index": -0.15049719271635836,
+          "hess_valley_energy": 0.3253647332055584,
+          "hess_ridge_energy": -0.09371085924352655,
+          "hess_blob_index": 0.2289978507040341,
+          "hess_mean_curv_abs": 0.029434197215911572,
+          "hess_gauss_curv_abs": -0.0007216324075321989,
+          "hess_saddle_frac": 0.20099561664347776,
+          "tex_shannon_entropy_global": 0.2419363503182634,
+          "tex_shannon_entropy_norm": 0.3163900816940161,
+          "glcm_contrast": -0.26029570614849695,
+          "glcm_homogeneity": 0.3628654357066283,
+          "glcm_dissimilarity": -0.3191993951729216,
+          "glcm_energy": -0.02328053835977195,
+          "tex_local_var_mean": -0.23688699612444583,
+          "tex_local_var_entropy": -0.2895502755642626,
+          "psd_low_frac": -0.1954889403299382,
+          "psd_mid_frac": 0.27774661640916687,
+          "psd_high_frac": -0.13696169984148357,
+          "psd_spectral_centroid": 0.3550149206161973,
+          "psd_powerlaw_slope": 0.22454774146424566,
+          "psd_dominant_wavelength": -0.1378855289776613,
+          "psd_log_ac_power": 0.8554199713191195,
+          "morph_otsu_thresh": 0.08853407481645788,
+          "morph_otsu_sep": -0.1846055416231593,
+          "morph_fg_frac": 0.008912576901400964,
+          "morph_domain_count": -0.3723813433778149,
+          "morph_euler": -0.054720383465695153,
+          "morph_max_cc_frac": -0.08401842865464239,
+          "morph_mean_cc_frac": -0.2997332311416991,
+          "morph_perimeter_density": -0.16490183648499623,
+          "morph_autocorr_len": 0.15049847441765613,
+          "aniso_coherence": -0.05190766372948892,
+          "aniso_orient_cos2": -0.12439722189397781,
+          "aniso_orient_sin2": -0.025594887828789034,
+          "spat_center_minus_border_int": -0.02401375405286505,
+          "spat_center_to_border_grad": 2.5452291856326124,
+          "spat_center_to_border_std": 1.1388361550082262,
+          "spat_radial_peak_conc": 0.17911879914177173,
+          "spat_com_offset": 0.050980370308626774,
+          "spat_dev_com_offset": 0.18796385638485935
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "spat_center_to_border_grad",
+            "weight": 2.5452291856326124
+          },
+          {
+            "feature": "spat_center_to_border_std",
+            "weight": 1.1388361550082262
+          },
+          {
+            "feature": "psd_log_ac_power",
+            "weight": 0.8554199713191195
+          },
+          {
+            "feature": "grad_to_std_ratio",
+            "weight": -0.5204361452351349
+          },
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": 0.4436930174515373
+          },
+          {
+            "feature": "morph_domain_count",
+            "weight": -0.3723813433778149
+          },
+          {
+            "feature": "glcm_homogeneity",
+            "weight": 0.3628654357066283
+          },
+          {
+            "feature": "psd_spectral_centroid",
+            "weight": 0.3550149206161973
+          },
+          {
+            "feature": "hess_valley_energy",
+            "weight": 0.3253647332055584
+          },
+          {
+            "feature": "glcm_dissimilarity",
+            "weight": -0.3191993951729216
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.03,
+        "l2_norm": 3.2506360364403615,
+        "weights": {
+          "int_mean": -0.12611574453545973,
+          "int_median": 0.097779550854414,
+          "int_p05": -0.0934028092517852,
+          "int_p95": 0.1689168840169255,
+          "int_iqr": 0.24461273218062857,
+          "int_p95_p05": 0.223077759770955,
+          "int_skew": -0.2737676494669145,
+          "int_kurt": -0.06904566427939096,
+          "int_frac_dark": 0.168755282497516,
+          "int_frac_bright": -0.03643622110626536,
+          "rough_rq": -0.05844479071717176,
+          "rough_ra": -0.002776954560995521,
+          "contrast_rms_norm": 0.023686367665940004,
+          "grad_mean": -0.22084163112810665,
+          "grad_p90": -0.3076559707976099,
+          "grad_max": -0.17935244789579147,
+          "grad_std": 0.23067161038546793,
+          "grad_edge_density_abs": -0.20273269295139854,
+          "grad_edge_density_rel": 0.19319262864944683,
+          "grad_to_std_ratio": -0.31671492322265626,
+          "curv_laplacian_energy": 0.35697411084007113,
+          "curv_laplacian_mean": 0.09399258695138346,
+          "hess_ridge_index": -0.1321033307607291,
+          "hess_valley_energy": 0.2835677232908442,
+          "hess_ridge_energy": -0.12681575844969917,
+          "hess_blob_index": 0.20592892606989827,
+          "hess_mean_curv_abs": -0.03751489683773859,
+          "hess_gauss_curv_abs": 0.04576823377601647,
+          "hess_saddle_frac": 0.17591618794481612,
+          "tex_shannon_entropy_global": 0.2683842318923975,
+          "tex_shannon_entropy_norm": 0.2683842318923975,
+          "glcm_contrast": -0.32044304709274146,
+          "glcm_homogeneity": 0.34344170050309814,
+          "glcm_dissimilarity": -0.34426322180454066,
+          "glcm_energy": 0.09076048127910043,
+          "tex_local_var_mean": -0.2815775505431355,
+          "tex_local_var_entropy": -0.3490032549414986,
+          "psd_low_frac": -0.32226425677548465,
+          "psd_mid_frac": 0.3873803686037729,
+          "psd_high_frac": -0.042647339495079,
+          "psd_spectral_centroid": 0.47444400091402344,
+          "psd_powerlaw_slope": 0.19790374426986942,
+          "psd_dominant_wavelength": -0.14211146078016648,
+          "psd_log_ac_power": 0.9740522571236214,
+          "morph_otsu_thresh": 0.05124845888461765,
+          "morph_otsu_sep": -0.13602104541507254,
+          "morph_fg_frac": 0.06825149321036056,
+          "morph_domain_count": -0.3896853864094336,
+          "morph_euler": -0.06824227775847395,
+          "morph_max_cc_frac": -0.10615079908943287,
+          "morph_mean_cc_frac": -0.33830640149286845,
+          "morph_perimeter_density": -0.1586742974110373,
+          "morph_autocorr_len": 0.12966098000979695,
+          "aniso_coherence": -0.13096932590987276,
+          "aniso_orient_cos2": -0.2057850620302929,
+          "aniso_orient_sin2": 0.036352663952843846,
+          "spat_center_minus_border_int": 0.004172012059874939,
+          "spat_center_to_border_grad": 2.399637842954863,
+          "spat_center_to_border_std": 1.0650469638481217,
+          "spat_radial_peak_conc": 0.15099211540823748,
+          "spat_com_offset": -0.10449899498730807,
+          "spat_dev_com_offset": 0.165965374174871
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "spat_center_to_border_grad",
+            "weight": 2.399637842954863
+          },
+          {
+            "feature": "spat_center_to_border_std",
+            "weight": 1.0650469638481217
+          },
+          {
+            "feature": "psd_log_ac_power",
+            "weight": 0.9740522571236214
+          },
+          {
+            "feature": "psd_spectral_centroid",
+            "weight": 0.47444400091402344
+          },
+          {
+            "feature": "morph_domain_count",
+            "weight": -0.3896853864094336
+          },
+          {
+            "feature": "psd_mid_frac",
+            "weight": 0.3873803686037729
+          },
+          {
+            "feature": "curv_laplacian_energy",
+            "weight": 0.35697411084007113
+          },
+          {
+            "feature": "tex_local_var_entropy",
+            "weight": -0.3490032549414986
+          },
+          {
+            "feature": "glcm_dissimilarity",
+            "weight": -0.34426322180454066
+          },
+          {
+            "feature": "glcm_homogeneity",
+            "weight": 0.34344170050309814
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.1,
+        "l2_norm": 1.9704970547640068,
+        "weights": {
+          "raw:int_mean": 0.03207522868084579,
+          "raw:int_median": 0.10076326333940465,
+          "raw:int_p05": 0.021080530471310567,
+          "raw:int_p95": 0.057521989006478605,
+          "raw:int_min": 0.03190471834557188,
+          "raw:int_max": 0.045506693946644264,
+          "raw:int_iqr": 0.06976822546796799,
+          "raw:int_p95_p05": 0.0437655823568302,
+          "raw:int_skew": -0.1009668149685292,
+          "raw:int_kurt": -0.02343221310516711,
+          "raw:int_frac_dark": 0.06876206733002906,
+          "raw:int_frac_bright": -0.14431252306315887,
+          "raw:rough_rq": -0.00011417712517291564,
+          "raw:rough_ra": 0.003946943409362058,
+          "raw:rough_rz": 0.020430331263802042,
+          "raw:contrast_michelson": 0.04565840563069865,
+          "raw:contrast_rms_norm": 0.054321223025798115,
+          "raw:grad_mean": -0.05424491202969696,
+          "raw:grad_p90": -0.07455066497170455,
+          "raw:grad_max": -0.05482713876396062,
+          "raw:grad_std": 0.06481653098795007,
+          "raw:grad_edge_density_abs": -0.09070816879211085,
+          "raw:grad_edge_density_rel": 0.10328229880030997,
+          "raw:grad_to_std_ratio": -0.15316233279985225,
+          "raw:curv_laplacian_energy": 0.16701632920651882,
+          "raw:curv_laplacian_mean": 0.09000726900091714,
+          "raw:hess_ridge_index": -0.0809677552154201,
+          "raw:hess_valley_energy": 0.13919799066070054,
+          "raw:hess_ridge_energy": -0.05187925984581351,
+          "raw:hess_blob_index": 0.10667457424622072,
+          "raw:hess_mean_curv_abs": 0.016631615332429992,
+          "raw:hess_gauss_curv_abs": 0.03198561284094211,
+          "raw:hess_saddle_frac": 0.09303497848881875,
+          "raw:tex_shannon_entropy_global": 0.09436218006661311,
+          "raw:tex_shannon_entropy_norm": 0.1106707632248555,
+          "raw:glcm_contrast": -0.11557787914106177,
+          "raw:glcm_homogeneity": 0.12230674825658117,
+          "raw:glcm_dissimilarity": -0.1189526726021658,
+          "raw:glcm_energy": -0.037867710496624,
+          "raw:tex_local_var_mean": -0.11004548170859277,
+          "raw:tex_local_var_entropy": -0.1442091626178652,
+          "raw:psd_low_frac": -0.11293176059164133,
+          "raw:psd_mid_frac": 0.140017086890618,
+          "raw:psd_high_frac": -0.02671810541739716,
+          "raw:psd_spectral_centroid": 0.16409472666924654,
+          "raw:psd_powerlaw_slope": 0.08411776901055966,
+          "raw:psd_dominant_wavelength": -0.0568948326028846,
+          "raw:psd_log_ac_power": 0.3356775148872712,
+          "raw:morph_otsu_thresh": 0.03289542408053919,
+          "raw:morph_otsu_sep": -0.07982813730617828,
+          "raw:morph_fg_frac": 0.02398259525589109,
+          "raw:morph_domain_count": -0.13224967589313355,
+          "raw:morph_euler": -0.023545652405657726,
+          "raw:morph_max_cc_frac": -0.04727725770941377,
+          "raw:morph_mean_cc_frac": -0.13659662014990107,
+          "raw:morph_perimeter_density": -0.07204183748988136,
+          "raw:morph_autocorr_len": 0.09015897122061232,
+          "raw:aniso_coherence": -0.0290086558297172,
+          "raw:aniso_orient_cos2": -0.08552623074205694,
+          "raw:aniso_orient_sin2": -0.002306792694225966,
+          "raw:spat_center_minus_border_int": 0.001554744004071162,
+          "raw:spat_center_to_border_grad": 1.0384526637850506,
+          "raw:spat_center_to_border_std": 0.485645332596748,
+          "raw:spat_radial_peak_conc": 0.09116913472732752,
+          "raw:spat_com_offset": -0.01550652008643739,
+          "raw:spat_dev_com_offset": 0.06869805005095939,
+          "ppn:int_mean": -0.034703042894681305,
+          "ppn:int_median": 0.03672969354880159,
+          "ppn:int_p05": -0.07062283291923101,
+          "ppn:int_p95": 0.0717441627141099,
+          "ppn:int_iqr": 0.1247818185874725,
+          "ppn:int_p95_p05": 0.11992343873605385,
+          "ppn:int_skew": -0.10096681496852995,
+          "ppn:int_kurt": -0.023432213105166785,
+          "ppn:int_frac_dark": 0.06481473559683258,
+          "ppn:int_frac_bright": 0.0007998243994133935,
+          "ppn:rough_rq": 0.021960429055873733,
+          "ppn:rough_ra": 0.029304218205364115,
+          "ppn:contrast_rms_norm": 0.020516743204666132,
+          "ppn:grad_mean": -0.11413782918789743,
+          "ppn:grad_p90": -0.09421574578184631,
+          "ppn:grad_max": -0.07988472502959866,
+          "ppn:grad_std": 0.1061403675152224,
+          "ppn:grad_edge_density_abs": -0.10191446831597264,
+          "ppn:grad_edge_density_rel": 0.10328229880030997,
+          "ppn:grad_to_std_ratio": -0.1532506895156011,
+          "ppn:curv_laplacian_energy": 0.11537016895783637,
+          "ppn:curv_laplacian_mean": 0.012680435478761834,
+          "ppn:hess_ridge_index": -0.08098355110049206,
+          "ppn:hess_valley_energy": 0.08262323260575784,
+          "ppn:hess_ridge_energy": -0.05938454699202019,
+          "ppn:hess_blob_index": 0.10666106895096795,
+          "ppn:hess_mean_curv_abs": -0.02452400631296722,
+          "ppn:hess_gauss_curv_abs": -0.001688107844150095,
+          "ppn:hess_saddle_frac": 0.09303497848881875,
+          "ppn:tex_shannon_entropy_global": 0.1106707632248555,
+          "ppn:tex_shannon_entropy_norm": 0.1106707632248555,
+          "ppn:glcm_contrast": -0.13496798740361593,
+          "ppn:glcm_homogeneity": 0.17111724333060585,
+          "ppn:glcm_dissimilarity": -0.15908649422094834,
+          "ppn:glcm_energy": 0.047146818202487756,
+          "ppn:tex_local_var_mean": -0.12428525123286309,
+          "ppn:tex_local_var_entropy": -0.1442091626178652,
+          "ppn:psd_low_frac": -0.11293176059164185,
+          "ppn:psd_mid_frac": 0.14001708689061784,
+          "ppn:psd_high_frac": -0.026718105417397067,
+          "ppn:psd_spectral_centroid": 0.1640947266692462,
+          "ppn:psd_powerlaw_slope": 0.08411776901056062,
+          "ppn:psd_dominant_wavelength": -0.0568948326028846,
+          "ppn:psd_log_ac_power": 0.4476676185962365,
+          "ppn:morph_otsu_thresh": 0.022029269247534164,
+          "ppn:morph_otsu_sep": -0.07982813745874778,
+          "ppn:morph_fg_frac": 0.02398259525589109,
+          "ppn:morph_domain_count": -0.13224967589313355,
+          "ppn:morph_euler": -0.023545652405657726,
+          "ppn:morph_max_cc_frac": -0.04727725770941377,
+          "ppn:morph_mean_cc_frac": -0.13659662014990107,
+          "ppn:morph_perimeter_density": -0.07204183748988136,
+          "ppn:morph_autocorr_len": 0.0901589712206122,
+          "ppn:aniso_coherence": -0.029008655945517527,
+          "ppn:aniso_orient_cos2": -0.08552623074205773,
+          "ppn:aniso_orient_sin2": -0.0023067926942255358,
+          "ppn:spat_center_minus_border_int": -0.027004574307537204,
+          "ppn:spat_center_to_border_grad": 1.037743335698602,
+          "ppn:spat_center_to_border_std": 0.48544288616662806,
+          "ppn:spat_radial_peak_conc": 0.09116913472732752,
+          "ppn:spat_com_offset": -0.01550652087465781,
+          "ppn:spat_dev_com_offset": 0.06869803697404746
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "raw:spat_center_to_border_grad",
+            "weight": 1.0384526637850506
+          },
+          {
+            "feature": "ppn:spat_center_to_border_grad",
+            "weight": 1.037743335698602
+          },
+          {
+            "feature": "raw:spat_center_to_border_std",
+            "weight": 0.485645332596748
+          },
+          {
+            "feature": "ppn:spat_center_to_border_std",
+            "weight": 0.48544288616662806
+          },
+          {
+            "feature": "ppn:psd_log_ac_power",
+            "weight": 0.4476676185962365
+          },
+          {
+            "feature": "raw:psd_log_ac_power",
+            "weight": 0.3356775148872712
+          },
+          {
+            "feature": "ppn:glcm_homogeneity",
+            "weight": 0.17111724333060585
+          },
+          {
+            "feature": "raw:curv_laplacian_energy",
+            "weight": 0.16701632920651882
+          },
+          {
+            "feature": "raw:psd_spectral_centroid",
+            "weight": 0.16409472666924654
+          },
+          {
+            "feature": "ppn:psd_spectral_centroid",
+            "weight": 0.1640947266692462
+          }
+        ]
+      }
+    },
+    "sim_4": {
+      "raw_full": {
+        "best_alpha": 0.01,
+        "l2_norm": 5.026798175433636,
+        "weights": {
+          "int_mean": 0.034594288663035086,
+          "int_median": -0.030669393109049137,
+          "int_p05": -0.184069512568275,
+          "int_p95": -0.011870458910950281,
+          "int_min": 0.496134223195779,
+          "int_max": -0.3972137964560419,
+          "int_iqr": 0.2245492956832291,
+          "int_p95_p05": 0.16290649337921997,
+          "int_skew": -0.6250874034995897,
+          "int_kurt": 0.4022230685362866,
+          "int_frac_dark": 0.31020387056086013,
+          "int_frac_bright": 0.03465611585091135,
+          "rough_rq": 0.10071389140463975,
+          "rough_ra": 0.07235834599244091,
+          "rough_rz": -0.7810123446413942,
+          "contrast_michelson": -0.8105966189988213,
+          "contrast_rms_norm": -0.003366079242213638,
+          "grad_mean": 0.2931282738634909,
+          "grad_p90": 0.3736640769809403,
+          "grad_max": 0.6730165579257026,
+          "grad_std": 0.3746195766876064,
+          "grad_edge_density_abs": 0.15515351616543577,
+          "grad_edge_density_rel": -0.33481363397218356,
+          "grad_to_std_ratio": 0.1431218109999267,
+          "curv_laplacian_energy": -0.451119516935048,
+          "curv_laplacian_mean": 0.17976563949726435,
+          "hess_ridge_index": 0.1435790575737719,
+          "hess_valley_energy": -0.22370750555992902,
+          "hess_ridge_energy": -0.04840808238686779,
+          "hess_blob_index": -0.10361360131426674,
+          "hess_mean_curv_abs": -0.17972789062406366,
+          "hess_gauss_curv_abs": -1.168145772254749,
+          "hess_saddle_frac": -0.060391245858688616,
+          "tex_shannon_entropy_global": -0.04724010461580685,
+          "tex_shannon_entropy_norm": 0.4832003961060845,
+          "glcm_contrast": 0.16778350792247038,
+          "glcm_homogeneity": -0.22242863898688303,
+          "glcm_dissimilarity": 0.28277425303845705,
+          "glcm_energy": -0.14281569246250983,
+          "tex_local_var_mean": 0.3960946769909329,
+          "tex_local_var_entropy": 0.06498675380393934,
+          "psd_low_frac": -0.1554581823202702,
+          "psd_mid_frac": 0.10195883167088468,
+          "psd_high_frac": 0.1442299137431,
+          "psd_spectral_centroid": -0.2404858865504816,
+          "psd_powerlaw_slope": -0.8509902346490807,
+          "psd_dominant_wavelength": -0.1214361008707936,
+          "psd_log_ac_power": 0.08188472420959873,
+          "morph_otsu_thresh": -0.00031265537826147033,
+          "morph_otsu_sep": 0.08613222188369074,
+          "morph_fg_frac": -0.20648668947024928,
+          "morph_domain_count": 0.1071938767481616,
+          "morph_euler": 0.50173235094143,
+          "morph_max_cc_frac": -0.268699068030896,
+          "morph_mean_cc_frac": 0.30635131185892506,
+          "morph_perimeter_density": 0.1084909573487537,
+          "morph_autocorr_len": -0.3076472504821368,
+          "aniso_coherence": 2.6367386824518997,
+          "aniso_orient_cos2": 3.3034166917754035,
+          "aniso_orient_sin2": 0.2551754434822049,
+          "spat_center_minus_border_int": -0.05580159076125266,
+          "spat_center_to_border_grad": -0.14423176561568699,
+          "spat_center_to_border_std": -0.3105691243393916,
+          "spat_radial_peak_conc": -0.14778648685057133,
+          "spat_com_offset": 0.054104098622720226,
+          "spat_dev_com_offset": 0.17056835231297351
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": 3.3034166917754035
+          },
+          {
+            "feature": "aniso_coherence",
+            "weight": 2.6367386824518997
+          },
+          {
+            "feature": "hess_gauss_curv_abs",
+            "weight": -1.168145772254749
+          },
+          {
+            "feature": "psd_powerlaw_slope",
+            "weight": -0.8509902346490807
+          },
+          {
+            "feature": "contrast_michelson",
+            "weight": -0.8105966189988213
+          },
+          {
+            "feature": "rough_rz",
+            "weight": -0.7810123446413942
+          },
+          {
+            "feature": "grad_max",
+            "weight": 0.6730165579257026
+          },
+          {
+            "feature": "int_skew",
+            "weight": -0.6250874034995897
+          },
+          {
+            "feature": "morph_euler",
+            "weight": 0.50173235094143
+          },
+          {
+            "feature": "int_min",
+            "weight": 0.496134223195779
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.01,
+        "l2_norm": 5.004182319040144,
+        "weights": {
+          "int_mean": 0.10510595735631773,
+          "int_median": -0.1685963948643052,
+          "int_p05": -0.27075290418180203,
+          "int_p95": 0.1224641309353069,
+          "int_iqr": 0.21934757114334463,
+          "int_p95_p05": 0.32687561680323346,
+          "int_skew": -0.363050947939963,
+          "int_kurt": 0.4630836771704278,
+          "int_frac_dark": -0.4342868616311829,
+          "int_frac_bright": -0.019272263106632617,
+          "rough_rq": 0.20299302899591,
+          "rough_ra": 0.10359883098279789,
+          "contrast_rms_norm": -0.07499324889705905,
+          "grad_mean": 0.3197857301611206,
+          "grad_p90": 0.10301819993751836,
+          "grad_max": 0.770596647619927,
+          "grad_std": -0.4631458525907774,
+          "grad_edge_density_abs": -0.32020939833564316,
+          "grad_edge_density_rel": -0.23149262073082846,
+          "grad_to_std_ratio": 0.07103010559793313,
+          "curv_laplacian_energy": -0.3293935014978875,
+          "curv_laplacian_mean": 0.17298575508291783,
+          "hess_ridge_index": -0.13672453692360176,
+          "hess_valley_energy": -0.1933856262299349,
+          "hess_ridge_energy": 0.2050595153018121,
+          "hess_blob_index": -0.042696970233624676,
+          "hess_mean_curv_abs": -0.037625725068757145,
+          "hess_gauss_curv_abs": -1.1034697621961655,
+          "hess_saddle_frac": -0.09036967139458038,
+          "tex_shannon_entropy_global": 0.14939652222318975,
+          "tex_shannon_entropy_norm": 0.14939652222318975,
+          "glcm_contrast": 0.08733384480668287,
+          "glcm_homogeneity": -0.2610144854428045,
+          "glcm_dissimilarity": 0.17676775184287585,
+          "glcm_energy": 0.04233974148418032,
+          "tex_local_var_mean": 0.5091856018452072,
+          "tex_local_var_entropy": 0.3735080510566072,
+          "psd_low_frac": -0.06404308379288287,
+          "psd_mid_frac": 0.008162123679507515,
+          "psd_high_frac": 0.06762674742913095,
+          "psd_spectral_centroid": -0.35158199712316673,
+          "psd_powerlaw_slope": -0.4084151102466342,
+          "psd_dominant_wavelength": -0.12782559858820447,
+          "psd_log_ac_power": 0.025778241850406242,
+          "morph_otsu_thresh": 0.11480136588704716,
+          "morph_otsu_sep": 0.12360453723272777,
+          "morph_fg_frac": -0.2575782295961292,
+          "morph_domain_count": 0.20435819630190824,
+          "morph_euler": 0.45421288814974176,
+          "morph_max_cc_frac": -0.07397011109124267,
+          "morph_mean_cc_frac": 0.1459065998318234,
+          "morph_perimeter_density": 0.2908473989576658,
+          "morph_autocorr_len": -0.1845765346640732,
+          "aniso_coherence": 2.9441680950989535,
+          "aniso_orient_cos2": 3.3600632343437686,
+          "aniso_orient_sin2": 0.45447325116148285,
+          "spat_center_minus_border_int": -0.11928900234284502,
+          "spat_center_to_border_grad": -0.09779178132559792,
+          "spat_center_to_border_std": -0.03957822981887299,
+          "spat_radial_peak_conc": -0.22770890022621113,
+          "spat_com_offset": 0.07914610466129125,
+          "spat_dev_com_offset": 0.11614391881216198
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": 3.3600632343437686
+          },
+          {
+            "feature": "aniso_coherence",
+            "weight": 2.9441680950989535
+          },
+          {
+            "feature": "hess_gauss_curv_abs",
+            "weight": -1.1034697621961655
+          },
+          {
+            "feature": "grad_max",
+            "weight": 0.770596647619927
+          },
+          {
+            "feature": "tex_local_var_mean",
+            "weight": 0.5091856018452072
+          },
+          {
+            "feature": "grad_std",
+            "weight": -0.4631458525907774
+          },
+          {
+            "feature": "int_kurt",
+            "weight": 0.4630836771704278
+          },
+          {
+            "feature": "aniso_orient_sin2",
+            "weight": 0.45447325116148285
+          },
+          {
+            "feature": "morph_euler",
+            "weight": 0.45421288814974176
+          },
+          {
+            "feature": "int_frac_dark",
+            "weight": -0.4342868616311829
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.03,
+        "l2_norm": 2.9711195699743906,
+        "weights": {
+          "raw:int_mean": 0.06906928664009238,
+          "raw:int_median": 0.0253825262447053,
+          "raw:int_p05": 0.04987994234371417,
+          "raw:int_p95": 0.024322812048028223,
+          "raw:int_min": 0.16226990263799837,
+          "raw:int_max": 0.019114159335812883,
+          "raw:int_iqr": 0.08985018335173799,
+          "raw:int_p95_p05": -0.020686498849115435,
+          "raw:int_skew": -0.19988309583920516,
+          "raw:int_kurt": 0.15227147509442518,
+          "raw:int_frac_dark": 0.061133712079902244,
+          "raw:int_frac_bright": 0.010521423668404275,
+          "raw:rough_rq": 0.012956026958128298,
+          "raw:rough_ra": 0.013174649546746312,
+          "raw:rough_rz": -0.10724400452985167,
+          "raw:contrast_michelson": -0.2686240781259116,
+          "raw:contrast_rms_norm": -0.06522625908476086,
+          "raw:grad_mean": 0.11419323688480462,
+          "raw:grad_p90": 0.10772594791518496,
+          "raw:grad_max": 0.13315247754274542,
+          "raw:grad_std": 0.029266713209400254,
+          "raw:grad_edge_density_abs": 0.052847832847831594,
+          "raw:grad_edge_density_rel": -0.1549023523586171,
+          "raw:grad_to_std_ratio": 0.02503263987624984,
+          "raw:curv_laplacian_energy": -0.2746136625185842,
+          "raw:curv_laplacian_mean": 0.2002953853128223,
+          "raw:hess_ridge_index": 0.05632944762361548,
+          "raw:hess_valley_energy": -0.08321023947055808,
+          "raw:hess_ridge_energy": -0.10498865076654088,
+          "raw:hess_blob_index": -0.06052072773453363,
+          "raw:hess_mean_curv_abs": -0.10533934839827443,
+          "raw:hess_gauss_curv_abs": -0.4852701136358399,
+          "raw:hess_saddle_frac": -0.01611266469951874,
+          "raw:tex_shannon_entropy_global": -0.0119180985982895,
+          "raw:tex_shannon_entropy_norm": 0.007791446949805362,
+          "raw:glcm_contrast": 0.013303307216115752,
+          "raw:glcm_homogeneity": -0.10304903944351049,
+          "raw:glcm_dissimilarity": 0.09257376149701214,
+          "raw:glcm_energy": -0.07712804967673843,
+          "raw:tex_local_var_mean": 0.11401048711081209,
+          "raw:tex_local_var_entropy": 0.12258209740109179,
+          "raw:psd_low_frac": -0.05014118919552574,
+          "raw:psd_mid_frac": 0.01853020097066659,
+          "raw:psd_high_frac": 0.07780845004587504,
+          "raw:psd_spectral_centroid": -0.07609021291325302,
+          "raw:psd_powerlaw_slope": -0.39938527645906663,
+          "raw:psd_dominant_wavelength": -0.05102963147649996,
+          "raw:psd_log_ac_power": -0.02066017412261217,
+          "raw:morph_otsu_thresh": 0.041906693187838455,
+          "raw:morph_otsu_sep": -0.021027235457717786,
+          "raw:morph_fg_frac": -0.06588865412761717,
+          "raw:morph_domain_count": 0.05030879222127017,
+          "raw:morph_euler": 0.22418998746447585,
+          "raw:morph_max_cc_frac": -0.10393255912357656,
+          "raw:morph_mean_cc_frac": 0.10983677242907745,
+          "raw:morph_perimeter_density": 0.09625401433696931,
+          "raw:morph_autocorr_len": -0.14253700356424565,
+          "raw:aniso_coherence": 1.062685934755091,
+          "raw:aniso_orient_cos2": 1.4247594360830507,
+          "raw:aniso_orient_sin2": 0.15296291486585178,
+          "raw:spat_center_minus_border_int": -0.0424158354774609,
+          "raw:spat_center_to_border_grad": -0.04665166003703048,
+          "raw:spat_center_to_border_std": -0.11484115722365304,
+          "raw:spat_radial_peak_conc": -0.10089098038711217,
+          "raw:spat_com_offset": 0.015735902961857794,
+          "raw:spat_dev_com_offset": 0.04321007575207556,
+          "ppn:int_mean": 0.05160715341007012,
+          "ppn:int_median": -0.06102985678360962,
+          "ppn:int_p05": -0.214249441292112,
+          "ppn:int_p95": 0.10271832588018219,
+          "ppn:int_iqr": 0.08922770839866448,
+          "ppn:int_p95_p05": 0.26372078973651775,
+          "ppn:int_skew": -0.19988309583920522,
+          "ppn:int_kurt": 0.15227147509442637,
+          "ppn:int_frac_dark": -0.042318684950207054,
+          "ppn:int_frac_bright": 0.04625058432303899,
+          "ppn:rough_rq": 0.12639512546691054,
+          "ppn:rough_ra": 0.04645663444719444,
+          "ppn:contrast_rms_norm": -0.018574338737176094,
+          "ppn:grad_mean": 0.20098818204478144,
+          "ppn:grad_p90": 0.16929402614060185,
+          "ppn:grad_max": 0.4859176009744278,
+          "ppn:grad_std": 0.05980232021141505,
+          "ppn:grad_edge_density_abs": 0.047067940197243426,
+          "ppn:grad_edge_density_rel": -0.1549023523586171,
+          "ppn:grad_to_std_ratio": 0.024783427573094482,
+          "ppn:curv_laplacian_energy": -0.3264834053139188,
+          "ppn:curv_laplacian_mean": -0.019360686012469222,
+          "ppn:hess_ridge_index": 0.05630451122955362,
+          "ppn:hess_valley_energy": -0.05571636029418271,
+          "ppn:hess_ridge_energy": 0.12164898489347463,
+          "ppn:hess_blob_index": -0.060490021739060006,
+          "ppn:hess_mean_curv_abs": 0.020898706111230018,
+          "ppn:hess_gauss_curv_abs": -0.5564598245460446,
+          "ppn:hess_saddle_frac": -0.01611266469951874,
+          "ppn:tex_shannon_entropy_global": 0.007791446949805362,
+          "ppn:tex_shannon_entropy_norm": 0.007791446949805362,
+          "ppn:glcm_contrast": 0.0728875116304817,
+          "ppn:glcm_homogeneity": -0.08629582908635512,
+          "ppn:glcm_dissimilarity": 0.06280098276625459,
+          "ppn:glcm_energy": 0.030453858045271315,
+          "ppn:tex_local_var_mean": 0.2743860731619991,
+          "ppn:tex_local_var_entropy": 0.12258209740109179,
+          "ppn:psd_low_frac": -0.05014118919552548,
+          "ppn:psd_mid_frac": 0.018530200970665215,
+          "ppn:psd_high_frac": 0.07780845004587446,
+          "ppn:psd_spectral_centroid": -0.07609021291325634,
+          "ppn:psd_powerlaw_slope": -0.39938527645906574,
+          "ppn:psd_dominant_wavelength": -0.05102963147649996,
+          "ppn:psd_log_ac_power": -0.013671786060990634,
+          "ppn:morph_otsu_thresh": 0.037148824133185626,
+          "ppn:morph_otsu_sep": -0.021027235837133933,
+          "ppn:morph_fg_frac": -0.06588865412761717,
+          "ppn:morph_domain_count": 0.05030879222127017,
+          "ppn:morph_euler": 0.22418998746447585,
+          "ppn:morph_max_cc_frac": -0.10393255912357656,
+          "ppn:morph_mean_cc_frac": 0.10983677242907745,
+          "ppn:morph_perimeter_density": 0.09625401433696931,
+          "ppn:morph_autocorr_len": -0.14253700356424517,
+          "ppn:aniso_coherence": 1.062685934371825,
+          "ppn:aniso_orient_cos2": 1.4247594360830507,
+          "ppn:aniso_orient_sin2": 0.15296291486585167,
+          "ppn:spat_center_minus_border_int": -0.07674257509218706,
+          "ppn:spat_center_to_border_grad": -0.046318063961275024,
+          "ppn:spat_center_to_border_std": -0.1148944912379633,
+          "ppn:spat_radial_peak_conc": -0.10089098038711217,
+          "ppn:spat_com_offset": 0.01573589718536859,
+          "ppn:spat_dev_com_offset": 0.04321008677535747
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "raw:aniso_orient_cos2",
+            "weight": 1.4247594360830507
+          },
+          {
+            "feature": "ppn:aniso_orient_cos2",
+            "weight": 1.4247594360830507
+          },
+          {
+            "feature": "raw:aniso_coherence",
+            "weight": 1.062685934755091
+          },
+          {
+            "feature": "ppn:aniso_coherence",
+            "weight": 1.062685934371825
+          },
+          {
+            "feature": "ppn:hess_gauss_curv_abs",
+            "weight": -0.5564598245460446
+          },
+          {
+            "feature": "ppn:grad_max",
+            "weight": 0.4859176009744278
+          },
+          {
+            "feature": "raw:hess_gauss_curv_abs",
+            "weight": -0.4852701136358399
+          },
+          {
+            "feature": "raw:psd_powerlaw_slope",
+            "weight": -0.39938527645906663
+          },
+          {
+            "feature": "ppn:psd_powerlaw_slope",
+            "weight": -0.39938527645906574
+          },
+          {
+            "feature": "ppn:curv_laplacian_energy",
+            "weight": -0.3264834053139188
+          }
+        ]
+      }
+    },
+    "sim_5": {
+      "raw_full": {
+        "best_alpha": 0.003,
+        "l2_norm": 8.00766295195589,
+        "weights": {
+          "int_mean": 0.35277187890208384,
+          "int_median": 0.749407975369613,
+          "int_p05": -0.024761881763949632,
+          "int_p95": 0.610471589958294,
+          "int_min": 0.9354895976476063,
+          "int_max": 0.05971463849442239,
+          "int_iqr": -0.5797892479565887,
+          "int_p95_p05": 0.7022047583736116,
+          "int_skew": -0.39010785954336347,
+          "int_kurt": 0.4608236537081825,
+          "int_frac_dark": 0.07254325147023727,
+          "int_frac_bright": -2.275172929966108,
+          "rough_rq": 0.19391858265633932,
+          "rough_ra": -0.26441022743072634,
+          "rough_rz": -0.6684619444916363,
+          "contrast_michelson": -0.8885419281633082,
+          "contrast_rms_norm": 0.839703707118068,
+          "grad_mean": 0.1286275597081003,
+          "grad_p90": 0.038626027929070376,
+          "grad_max": 0.9832672704741153,
+          "grad_std": 0.7299610399188128,
+          "grad_edge_density_abs": 1.0459949913800972,
+          "grad_edge_density_rel": -0.07837327023694732,
+          "grad_to_std_ratio": 0.004401772491883651,
+          "curv_laplacian_energy": 0.3102371890081502,
+          "curv_laplacian_mean": -0.05219876855342773,
+          "hess_ridge_index": 0.9918926321573089,
+          "hess_valley_energy": 0.038772762190929067,
+          "hess_ridge_energy": -0.4613389830660387,
+          "hess_blob_index": -0.3972831858798183,
+          "hess_mean_curv_abs": -0.1257397796906573,
+          "hess_gauss_curv_abs": -2.541572221749931,
+          "hess_saddle_frac": -0.01141058386849686,
+          "tex_shannon_entropy_global": -0.1836226721975974,
+          "tex_shannon_entropy_norm": -0.7194876298866678,
+          "glcm_contrast": -0.12039459204458383,
+          "glcm_homogeneity": 0.05385532680812811,
+          "glcm_dissimilarity": 0.05681012099292792,
+          "glcm_energy": -0.25920005881549907,
+          "tex_local_var_mean": -0.062373857422437874,
+          "tex_local_var_entropy": 0.04380698926302858,
+          "psd_low_frac": 0.2961239416249438,
+          "psd_mid_frac": -0.09399490740580725,
+          "psd_high_frac": -0.5582025685279185,
+          "psd_spectral_centroid": -0.6859023896139805,
+          "psd_powerlaw_slope": 1.081036346599541,
+          "psd_dominant_wavelength": 0.1400627690318308,
+          "psd_log_ac_power": 0.2720091589775293,
+          "morph_otsu_thresh": -0.5454869452624405,
+          "morph_otsu_sep": -0.4584877575226209,
+          "morph_fg_frac": 0.3246211282988429,
+          "morph_domain_count": -0.4035231161407403,
+          "morph_euler": -0.4764142246943281,
+          "morph_max_cc_frac": 0.5907379967412005,
+          "morph_mean_cc_frac": 0.15591911411683504,
+          "morph_perimeter_density": -0.027612703070210413,
+          "morph_autocorr_len": -0.4397837931624721,
+          "aniso_coherence": 4.121929095465102,
+          "aniso_orient_cos2": -4.431343720473541,
+          "aniso_orient_sin2": -0.3975084885810315,
+          "spat_center_minus_border_int": -0.2213243145858637,
+          "spat_center_to_border_grad": 0.813348194425516,
+          "spat_center_to_border_std": 0.3828096863196707,
+          "spat_radial_peak_conc": -0.024689705018531218,
+          "spat_com_offset": 0.6015830502633929,
+          "spat_dev_com_offset": -0.9223759655824291
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": -4.431343720473541
+          },
+          {
+            "feature": "aniso_coherence",
+            "weight": 4.121929095465102
+          },
+          {
+            "feature": "hess_gauss_curv_abs",
+            "weight": -2.541572221749931
+          },
+          {
+            "feature": "int_frac_bright",
+            "weight": -2.275172929966108
+          },
+          {
+            "feature": "psd_powerlaw_slope",
+            "weight": 1.081036346599541
+          },
+          {
+            "feature": "grad_edge_density_abs",
+            "weight": 1.0459949913800972
+          },
+          {
+            "feature": "hess_ridge_index",
+            "weight": 0.9918926321573089
+          },
+          {
+            "feature": "grad_max",
+            "weight": 0.9832672704741153
+          },
+          {
+            "feature": "int_min",
+            "weight": 0.9354895976476063
+          },
+          {
+            "feature": "spat_dev_com_offset",
+            "weight": -0.9223759655824291
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.03,
+        "l2_norm": 3.4169488157701107,
+        "weights": {
+          "int_mean": -0.09129926456678536,
+          "int_median": 0.2188547054047771,
+          "int_p05": -0.1075243583444128,
+          "int_p95": 0.2322823429187178,
+          "int_iqr": -0.10452811379677196,
+          "int_p95_p05": 0.2897475045156763,
+          "int_skew": -0.2910412066654139,
+          "int_kurt": 0.17388488689813228,
+          "int_frac_dark": 0.1629357734662486,
+          "int_frac_bright": -0.25478914209082043,
+          "rough_rq": 0.12768773045134102,
+          "rough_ra": -0.0004792434840384967,
+          "contrast_rms_norm": 0.15720386670853473,
+          "grad_mean": 0.09530940318544676,
+          "grad_p90": -0.13917321781931574,
+          "grad_max": 0.1156933566654483,
+          "grad_std": 0.300453182226486,
+          "grad_edge_density_abs": 0.009811773300858124,
+          "grad_edge_density_rel": 0.049736750623661265,
+          "grad_to_std_ratio": 0.05178627633873435,
+          "curv_laplacian_energy": -0.17699148068205417,
+          "curv_laplacian_mean": -0.07357921231199403,
+          "hess_ridge_index": 0.4681864594561396,
+          "hess_valley_energy": 0.14794622309196614,
+          "hess_ridge_energy": -0.05687921005784544,
+          "hess_blob_index": -0.32311188321373213,
+          "hess_mean_curv_abs": 0.08907736473561507,
+          "hess_gauss_curv_abs": -1.1770726608055455,
+          "hess_saddle_frac": 0.15508327096304053,
+          "tex_shannon_entropy_global": -0.11223317464280623,
+          "tex_shannon_entropy_norm": -0.11223317464280623,
+          "glcm_contrast": 0.13796589005244536,
+          "glcm_homogeneity": 0.0369162915578055,
+          "glcm_dissimilarity": 0.17726644723402776,
+          "glcm_energy": -0.0070575395277707505,
+          "tex_local_var_mean": 0.14778369816715672,
+          "tex_local_var_entropy": -0.16417530987274986,
+          "psd_low_frac": 0.09328601619939848,
+          "psd_mid_frac": -0.02012568122206957,
+          "psd_high_frac": -0.2143862677313683,
+          "psd_spectral_centroid": -0.18916674585355087,
+          "psd_powerlaw_slope": 0.30950982546892697,
+          "psd_dominant_wavelength": -0.07296776852009958,
+          "psd_log_ac_power": -0.18749447462347188,
+          "morph_otsu_thresh": -0.14125573892463056,
+          "morph_otsu_sep": -0.12563928830588914,
+          "morph_fg_frac": 0.2277364288621551,
+          "morph_domain_count": -0.1817091860704414,
+          "morph_euler": -0.27236447633390376,
+          "morph_max_cc_frac": 0.3783335559429641,
+          "morph_mean_cc_frac": 0.02957772049728487,
+          "morph_perimeter_density": 0.09051574676460086,
+          "morph_autocorr_len": -0.1517797487490761,
+          "aniso_coherence": 1.8739305449200543,
+          "aniso_orient_cos2": -2.1445993200113587,
+          "aniso_orient_sin2": -0.3490027174496675,
+          "spat_center_minus_border_int": -0.25316070909824845,
+          "spat_center_to_border_grad": 0.14705047557848647,
+          "spat_center_to_border_std": 0.27506297860200857,
+          "spat_radial_peak_conc": -0.055225856856023305,
+          "spat_com_offset": -0.13796021375983367,
+          "spat_dev_com_offset": -0.3632700368245048
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": -2.1445993200113587
+          },
+          {
+            "feature": "aniso_coherence",
+            "weight": 1.8739305449200543
+          },
+          {
+            "feature": "hess_gauss_curv_abs",
+            "weight": -1.1770726608055455
+          },
+          {
+            "feature": "hess_ridge_index",
+            "weight": 0.4681864594561396
+          },
+          {
+            "feature": "morph_max_cc_frac",
+            "weight": 0.3783335559429641
+          },
+          {
+            "feature": "spat_dev_com_offset",
+            "weight": -0.3632700368245048
+          },
+          {
+            "feature": "aniso_orient_sin2",
+            "weight": -0.3490027174496675
+          },
+          {
+            "feature": "hess_blob_index",
+            "weight": -0.32311188321373213
+          },
+          {
+            "feature": "psd_powerlaw_slope",
+            "weight": 0.30950982546892697
+          },
+          {
+            "feature": "grad_std",
+            "weight": 0.300453182226486
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.03,
+        "l2_norm": 3.1934105590671495,
+        "weights": {
+          "raw:int_mean": 0.10656833251253323,
+          "raw:int_median": 0.22218796215522166,
+          "raw:int_p05": 0.10621003399991867,
+          "raw:int_p95": 0.15231621497778716,
+          "raw:int_min": 0.0798050343067203,
+          "raw:int_max": 0.10384395155574744,
+          "raw:int_iqr": -0.24482896630612178,
+          "raw:int_p95_p05": 0.06768186994723943,
+          "raw:int_skew": -0.14832874886685418,
+          "raw:int_kurt": 0.14719382827549704,
+          "raw:int_frac_dark": -0.18315916727204212,
+          "raw:int_frac_bright": -0.8578393054738656,
+          "raw:rough_rq": -0.030158099050746005,
+          "raw:rough_ra": -0.14607137371638823,
+          "raw:rough_rz": 0.04117464901687834,
+          "raw:contrast_michelson": -0.16641718938459207,
+          "raw:contrast_rms_norm": 0.08612564976030919,
+          "raw:grad_mean": 0.0006760840239329873,
+          "raw:grad_p90": -0.05513083628950676,
+          "raw:grad_max": 0.24102535644109555,
+          "raw:grad_std": 0.12420458042394358,
+          "raw:grad_edge_density_abs": 0.18250184277321285,
+          "raw:grad_edge_density_rel": 0.0017031042888099358,
+          "raw:grad_to_std_ratio": -0.024131019027372604,
+          "raw:curv_laplacian_energy": 0.11364313069412582,
+          "raw:curv_laplacian_mean": -0.12772303843070784,
+          "raw:hess_ridge_index": 0.3058350055136373,
+          "raw:hess_valley_energy": 0.008597242814444024,
+          "raw:hess_ridge_energy": -0.1798653277855202,
+          "raw:hess_blob_index": -0.1971421090142241,
+          "raw:hess_mean_curv_abs": -0.06808028533932302,
+          "raw:hess_gauss_curv_abs": -0.5624588723318714,
+          "raw:hess_saddle_frac": 0.04983581383750003,
+          "raw:tex_shannon_entropy_global": 0.05536171457058506,
+          "raw:tex_shannon_entropy_norm": -0.1639714250699586,
+          "raw:glcm_contrast": -0.08026336982584509,
+          "raw:glcm_homogeneity": -0.03391858527558317,
+          "raw:glcm_dissimilarity": 0.008656512440259891,
+          "raw:glcm_energy": -0.16306854227675885,
+          "raw:tex_local_var_mean": -0.0662388307077966,
+          "raw:tex_local_var_entropy": -0.087995424116228,
+          "raw:psd_low_frac": 0.08085594095929788,
+          "raw:psd_mid_frac": -0.034170433611255234,
+          "raw:psd_high_frac": -0.1482402007952793,
+          "raw:psd_spectral_centroid": -0.13402813722779974,
+          "raw:psd_powerlaw_slope": 0.2467335255103037,
+          "raw:psd_dominant_wavelength": -0.026170419406488413,
+          "raw:psd_log_ac_power": 0.06272776986160224,
+          "raw:morph_otsu_thresh": 0.0020867896799736567,
+          "raw:morph_otsu_sep": -0.11760989218284322,
+          "raw:morph_fg_frac": 0.11195749763741752,
+          "raw:morph_domain_count": -0.10496745252731306,
+          "raw:morph_euler": -0.1667351765918355,
+          "raw:morph_max_cc_frac": 0.1933161331083782,
+          "raw:morph_mean_cc_frac": 0.048612130224542194,
+          "raw:morph_perimeter_density": 0.040818120773600246,
+          "raw:morph_autocorr_len": -0.13058649480844406,
+          "raw:aniso_coherence": 1.1622350196532352,
+          "raw:aniso_orient_cos2": -1.310405300971676,
+          "raw:aniso_orient_sin2": -0.18506191135490044,
+          "raw:spat_center_minus_border_int": -0.12170670872505603,
+          "raw:spat_center_to_border_grad": 0.1511007859131592,
+          "raw:spat_center_to_border_std": 0.1428091187367637,
+          "raw:spat_radial_peak_conc": -0.024315330926233197,
+          "raw:spat_com_offset": -0.006683060466237384,
+          "raw:spat_dev_com_offset": -0.2798675451612437,
+          "ppn:int_mean": -0.0617511645102316,
+          "ppn:int_median": 0.1372064567343053,
+          "ppn:int_p05": -0.1405705894906537,
+          "ppn:int_p95": 0.21422783533786424,
+          "ppn:int_iqr": -0.000945900380732218,
+          "ppn:int_p95_p05": 0.30090328276547096,
+          "ppn:int_skew": -0.1483287488668542,
+          "ppn:int_kurt": 0.14719382827549607,
+          "ppn:int_frac_dark": 0.23442225903790895,
+          "ppn:int_frac_bright": -0.20716534422225383,
+          "ppn:rough_rq": 0.17577807145413582,
+          "ppn:rough_ra": 0.0689131141724866,
+          "ppn:contrast_rms_norm": 0.17939462415739066,
+          "ppn:grad_mean": 0.06265748845744634,
+          "ppn:grad_p90": -0.035054039471303866,
+          "ppn:grad_max": 0.11633923796653974,
+          "ppn:grad_std": 0.2246451709472492,
+          "ppn:grad_edge_density_abs": 0.017261307278972418,
+          "ppn:grad_edge_density_rel": 0.0017031042888099358,
+          "ppn:grad_to_std_ratio": -0.024723041258274913,
+          "ppn:curv_laplacian_energy": -0.1515840777623585,
+          "ppn:curv_laplacian_mean": 0.05157066035868432,
+          "ppn:hess_ridge_index": 0.3058217212719138,
+          "ppn:hess_valley_energy": 0.07253134067114139,
+          "ppn:hess_ridge_energy": 0.0001247158259341837,
+          "ppn:hess_blob_index": -0.19712675318525308,
+          "ppn:hess_mean_curv_abs": 0.07419426331486834,
+          "ppn:hess_gauss_curv_abs": -0.864670244865824,
+          "ppn:hess_saddle_frac": 0.04983581383750003,
+          "ppn:tex_shannon_entropy_global": -0.1639714250699586,
+          "ppn:tex_shannon_entropy_norm": -0.1639714250699586,
+          "ppn:glcm_contrast": 0.117249745159038,
+          "ppn:glcm_homogeneity": 0.02585259641253523,
+          "ppn:glcm_dissimilarity": 0.12685378957223714,
+          "ppn:glcm_energy": 0.039764467750551216,
+          "ppn:tex_local_var_mean": 0.11721419444320513,
+          "ppn:tex_local_var_entropy": -0.087995424116228,
+          "ppn:psd_low_frac": 0.08085594095929693,
+          "ppn:psd_mid_frac": -0.03417043361125511,
+          "ppn:psd_high_frac": -0.14824020079527966,
+          "ppn:psd_spectral_centroid": -0.13402813722780063,
+          "ppn:psd_powerlaw_slope": 0.24673352551030434,
+          "ppn:psd_dominant_wavelength": -0.026170419406488413,
+          "ppn:psd_log_ac_power": -0.06809128442598485,
+          "ppn:morph_otsu_thresh": -0.12096674524771761,
+          "ppn:morph_otsu_sep": -0.11760989261743118,
+          "ppn:morph_fg_frac": 0.11195749763741752,
+          "ppn:morph_domain_count": -0.10496745252731306,
+          "ppn:morph_euler": -0.1667351765918355,
+          "ppn:morph_max_cc_frac": 0.1933161331083782,
+          "ppn:morph_mean_cc_frac": 0.048612130224542194,
+          "ppn:morph_perimeter_density": 0.040818120773600246,
+          "ppn:morph_autocorr_len": -0.13058649480844312,
+          "ppn:aniso_coherence": 1.1622350192697404,
+          "ppn:aniso_orient_cos2": -1.3104053009716763,
+          "ppn:aniso_orient_sin2": -0.18506191135490055,
+          "ppn:spat_center_minus_border_int": -0.08489248227393785,
+          "ppn:spat_center_to_border_grad": 0.15148821850526473,
+          "ppn:spat_center_to_border_std": 0.14335336331847048,
+          "ppn:spat_radial_peak_conc": -0.024315330926233197,
+          "ppn:spat_com_offset": -0.006683066046830575,
+          "ppn:spat_dev_com_offset": -0.2798676452154627
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "ppn:aniso_orient_cos2",
+            "weight": -1.3104053009716763
+          },
+          {
+            "feature": "raw:aniso_orient_cos2",
+            "weight": -1.310405300971676
+          },
+          {
+            "feature": "raw:aniso_coherence",
+            "weight": 1.1622350196532352
+          },
+          {
+            "feature": "ppn:aniso_coherence",
+            "weight": 1.1622350192697404
+          },
+          {
+            "feature": "ppn:hess_gauss_curv_abs",
+            "weight": -0.864670244865824
+          },
+          {
+            "feature": "raw:int_frac_bright",
+            "weight": -0.8578393054738656
+          },
+          {
+            "feature": "raw:hess_gauss_curv_abs",
+            "weight": -0.5624588723318714
+          },
+          {
+            "feature": "raw:hess_ridge_index",
+            "weight": 0.3058350055136373
+          },
+          {
+            "feature": "ppn:hess_ridge_index",
+            "weight": 0.3058217212719138
+          },
+          {
+            "feature": "ppn:int_p95_p05",
+            "weight": 0.30090328276547096
+          }
+        ]
+      }
+    },
+    "sim_6": {
+      "raw_full": {
+        "best_alpha": 0.3,
+        "l2_norm": 0.8945016649923521,
+        "weights": {
+          "int_mean": -0.002982011181316473,
+          "int_median": -0.027601175510980805,
+          "int_p05": 0.032700367755785255,
+          "int_p95": 0.01171533188540618,
+          "int_min": 0.12165031014250566,
+          "int_max": 0.02572015759070816,
+          "int_iqr": -0.1103841083981415,
+          "int_p95_p05": -0.018263445547673455,
+          "int_skew": 0.09440172658573186,
+          "int_kurt": -0.08835061332948349,
+          "int_frac_dark": -0.012833222790697759,
+          "int_frac_bright": 0.1870047153813586,
+          "rough_rq": -0.06256762230401958,
+          "rough_ra": -0.07045821037452155,
+          "rough_rz": -0.06907130010842853,
+          "contrast_michelson": -0.09915837380603872,
+          "contrast_rms_norm": -0.0494867809212723,
+          "grad_mean": 0.0396357806194434,
+          "grad_p90": -0.006171951887822202,
+          "grad_max": -0.052955234566479645,
+          "grad_std": -0.023328495212981373,
+          "grad_edge_density_abs": 0.06552762436642,
+          "grad_edge_density_rel": -0.007664740453375206,
+          "grad_to_std_ratio": 0.27392867962466777,
+          "curv_laplacian_energy": 0.1502127460809254,
+          "curv_laplacian_mean": -0.007891193735774018,
+          "hess_ridge_index": 0.16479068500521862,
+          "hess_valley_energy": -0.10073820640626743,
+          "hess_ridge_energy": 0.017259493360901688,
+          "hess_blob_index": -0.19509345965319047,
+          "hess_mean_curv_abs": -0.03637279298804166,
+          "hess_gauss_curv_abs": -0.06642801011779599,
+          "hess_saddle_frac": -0.10942264931145171,
+          "tex_shannon_entropy_global": -0.043182038143760114,
+          "tex_shannon_entropy_norm": 0.08043670206206821,
+          "glcm_contrast": 0.05949427581994839,
+          "glcm_homogeneity": -0.09533644696256503,
+          "glcm_dissimilarity": 0.08571592433494522,
+          "glcm_energy": -0.05982123790791182,
+          "tex_local_var_mean": 0.014161088984115064,
+          "tex_local_var_entropy": 0.12001551680184065,
+          "psd_low_frac": -0.148958752637613,
+          "psd_mid_frac": 0.08116426580549699,
+          "psd_high_frac": 0.233891818823729,
+          "psd_spectral_centroid": 0.1637489008614106,
+          "psd_powerlaw_slope": 0.020223787657431595,
+          "psd_dominant_wavelength": -0.005886796707652826,
+          "psd_log_ac_power": 0.0062357263080743824,
+          "morph_otsu_thresh": -0.014172517106712088,
+          "morph_otsu_sep": -0.07874704085725631,
+          "morph_fg_frac": -0.018845584355646233,
+          "morph_domain_count": -0.08039608726101068,
+          "morph_euler": 0.005640251890373443,
+          "morph_max_cc_frac": -0.05929193336519055,
+          "morph_mean_cc_frac": 0.0348126934199458,
+          "morph_perimeter_density": 0.28045489597799655,
+          "morph_autocorr_len": -0.22886671165013853,
+          "aniso_coherence": 0.20366971847842952,
+          "aniso_orient_cos2": 0.08478378924478706,
+          "aniso_orient_sin2": -0.24429480099185735,
+          "spat_center_minus_border_int": -0.19290874103987635,
+          "spat_center_to_border_grad": 0.07626570962303664,
+          "spat_center_to_border_std": 0.0533742695045895,
+          "spat_radial_peak_conc": 0.0223765082706207,
+          "spat_com_offset": 0.11103665607091584,
+          "spat_dev_com_offset": -0.1367580535061945
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "morph_perimeter_density",
+            "weight": 0.28045489597799655
+          },
+          {
+            "feature": "grad_to_std_ratio",
+            "weight": 0.27392867962466777
+          },
+          {
+            "feature": "aniso_orient_sin2",
+            "weight": -0.24429480099185735
+          },
+          {
+            "feature": "psd_high_frac",
+            "weight": 0.233891818823729
+          },
+          {
+            "feature": "morph_autocorr_len",
+            "weight": -0.22886671165013853
+          },
+          {
+            "feature": "aniso_coherence",
+            "weight": 0.20366971847842952
+          },
+          {
+            "feature": "hess_blob_index",
+            "weight": -0.19509345965319047
+          },
+          {
+            "feature": "spat_center_minus_border_int",
+            "weight": -0.19290874103987635
+          },
+          {
+            "feature": "int_frac_bright",
+            "weight": 0.1870047153813586
+          },
+          {
+            "feature": "hess_ridge_index",
+            "weight": 0.16479068500521862
+          }
+        ]
+      },
+      "ppn_full": {
+        "best_alpha": 0.1,
+        "l2_norm": 1.3388514891753547,
+        "weights": {
+          "int_mean": -0.04491880152147696,
+          "int_median": -0.12185512192758267,
+          "int_p05": 0.05455296908283724,
+          "int_p95": 0.07282628763215068,
+          "int_iqr": -0.20627316588092254,
+          "int_p95_p05": 0.019050677874933954,
+          "int_skew": 0.028542215455305175,
+          "int_kurt": -0.15300229991815711,
+          "int_frac_dark": -0.1298799306485919,
+          "int_frac_bright": -0.14184175579321895,
+          "rough_rq": -0.13118219027907585,
+          "rough_ra": -0.13406044169372355,
+          "contrast_rms_norm": -0.07596403429938718,
+          "grad_mean": 0.1968267450041883,
+          "grad_p90": -0.01207162852821342,
+          "grad_max": -0.08151942301423462,
+          "grad_std": -0.1691395840712205,
+          "grad_edge_density_abs": -0.05943149907691325,
+          "grad_edge_density_rel": -0.09791502401406624,
+          "grad_to_std_ratio": 0.30283669788854667,
+          "curv_laplacian_energy": 0.045673651964466835,
+          "curv_laplacian_mean": -0.012559786004538488,
+          "hess_ridge_index": 0.1561185365298704,
+          "hess_valley_energy": -0.10887632611294701,
+          "hess_ridge_energy": 0.15966404068674814,
+          "hess_blob_index": -0.22744228547072282,
+          "hess_mean_curv_abs": 0.06851330105202785,
+          "hess_gauss_curv_abs": -0.04629771361824924,
+          "hess_saddle_frac": -0.1561753140200979,
+          "tex_shannon_entropy_global": 0.01464114626000383,
+          "tex_shannon_entropy_norm": 0.01464114626000383,
+          "glcm_contrast": 0.19043145496024255,
+          "glcm_homogeneity": -0.14426603273039854,
+          "glcm_dissimilarity": 0.22427724991894485,
+          "glcm_energy": -0.018572342886190252,
+          "tex_local_var_mean": 0.12749950581391947,
+          "tex_local_var_entropy": 0.09130210224139844,
+          "psd_low_frac": -0.13112109552163953,
+          "psd_mid_frac": 0.02667029086874839,
+          "psd_high_frac": 0.3284621748380802,
+          "psd_spectral_centroid": 0.11849484093406396,
+          "psd_powerlaw_slope": -0.0026512249378673174,
+          "psd_dominant_wavelength": 0.05049069111972374,
+          "psd_log_ac_power": 0.03968917439958524,
+          "morph_otsu_thresh": -0.11512877395584431,
+          "morph_otsu_sep": -0.2085055506935698,
+          "morph_fg_frac": 0.026636902656025477,
+          "morph_domain_count": -0.3389476252249092,
+          "morph_euler": -0.06802558995398844,
+          "morph_max_cc_frac": 0.011813524666627493,
+          "morph_mean_cc_frac": 0.09952398469423646,
+          "morph_perimeter_density": 0.39950469012660594,
+          "morph_autocorr_len": -0.3157764669542036,
+          "aniso_coherence": 0.2810254663731013,
+          "aniso_orient_cos2": 0.2818591797894099,
+          "aniso_orient_sin2": -0.2303837884481773,
+          "spat_center_minus_border_int": -0.34978093935115045,
+          "spat_center_to_border_grad": 0.20888125533233673,
+          "spat_center_to_border_std": 0.026018732389138995,
+          "spat_radial_peak_conc": -0.008845036516429702,
+          "spat_com_offset": 0.3893387630552739,
+          "spat_dev_com_offset": -0.20874370063032882
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "morph_perimeter_density",
+            "weight": 0.39950469012660594
+          },
+          {
+            "feature": "spat_com_offset",
+            "weight": 0.3893387630552739
+          },
+          {
+            "feature": "spat_center_minus_border_int",
+            "weight": -0.34978093935115045
+          },
+          {
+            "feature": "morph_domain_count",
+            "weight": -0.3389476252249092
+          },
+          {
+            "feature": "psd_high_frac",
+            "weight": 0.3284621748380802
+          },
+          {
+            "feature": "morph_autocorr_len",
+            "weight": -0.3157764669542036
+          },
+          {
+            "feature": "grad_to_std_ratio",
+            "weight": 0.30283669788854667
+          },
+          {
+            "feature": "aniso_orient_cos2",
+            "weight": 0.2818591797894099
+          },
+          {
+            "feature": "aniso_coherence",
+            "weight": 0.2810254663731013
+          },
+          {
+            "feature": "aniso_orient_sin2",
+            "weight": -0.2303837884481773
+          }
+        ]
+      },
+      "raw_plus_ppn": {
+        "best_alpha": 0.3,
+        "l2_norm": 0.8048380041878599,
+        "weights": {
+          "raw:int_mean": 0.03216739518361991,
+          "raw:int_median": 0.008429898685928538,
+          "raw:int_p05": 0.05100728870332653,
+          "raw:int_p95": 0.04886228036752942,
+          "raw:int_min": 0.049843260126145914,
+          "raw:int_max": 0.04850344476055438,
+          "raw:int_iqr": -0.07994470500845827,
+          "raw:int_p95_p05": 0.00550961043986948,
+          "raw:int_skew": 0.02521877982835709,
+          "raw:int_kurt": -0.05915107941005236,
+          "raw:int_frac_dark": -0.03454834769178241,
+          "raw:int_frac_bright": 0.17899364534638348,
+          "raw:rough_rq": -0.027906024747085947,
+          "raw:rough_ra": -0.03837777507333088,
+          "raw:rough_rz": 0.009453575228740544,
+          "raw:contrast_michelson": -0.015079697532655714,
+          "raw:contrast_rms_norm": -0.046167770733359835,
+          "raw:grad_mean": 0.0101863670705236,
+          "raw:grad_p90": -0.010258145312682303,
+          "raw:grad_max": -0.03778508366535057,
+          "raw:grad_std": -0.01730826913758068,
+          "raw:grad_edge_density_abs": 0.02048844626937035,
+          "raw:grad_edge_density_rel": -0.02372216127035182,
+          "raw:grad_to_std_ratio": 0.1371754740661543,
+          "raw:curv_laplacian_energy": 0.08313071982811929,
+          "raw:curv_laplacian_mean": 0.022353348570526125,
+          "raw:hess_ridge_index": 0.0855053340526344,
+          "raw:hess_valley_energy": -0.09964762951723295,
+          "raw:hess_ridge_energy": -0.01198124684003461,
+          "raw:hess_blob_index": -0.10764346895052267,
+          "raw:hess_mean_curv_abs": -0.05178881930209535,
+          "raw:hess_gauss_curv_abs": -0.05881418098759025,
+          "raw:hess_saddle_frac": -0.0679078500840189,
+          "raw:tex_shannon_entropy_global": -0.008313429044440724,
+          "raw:tex_shannon_entropy_norm": 0.0008368886835363719,
+          "raw:glcm_contrast": 0.019673425049822488,
+          "raw:glcm_homogeneity": -0.04854376138909347,
+          "raw:glcm_dissimilarity": 0.03997333501465443,
+          "raw:glcm_energy": -0.06408615106633787,
+          "raw:tex_local_var_mean": -0.014675470737619892,
+          "raw:tex_local_var_entropy": 0.046344926619323,
+          "raw:psd_low_frac": -0.06695866592265637,
+          "raw:psd_mid_frac": 0.02440981436020173,
+          "raw:psd_high_frac": 0.13938688409490402,
+          "raw:psd_spectral_centroid": 0.07587416233422337,
+          "raw:psd_powerlaw_slope": -0.02597530938368273,
+          "raw:psd_dominant_wavelength": 0.011135629509821726,
+          "raw:psd_log_ac_power": 0.014179295855527452,
+          "raw:morph_otsu_thresh": 0.024754494442491497,
+          "raw:morph_otsu_sep": -0.09236246305690787,
+          "raw:morph_fg_frac": 0.0009162793183804508,
+          "raw:morph_domain_count": -0.09855300721317325,
+          "raw:morph_euler": -0.013724786323943299,
+          "raw:morph_max_cc_frac": -0.011581585156257372,
+          "raw:morph_mean_cc_frac": 0.043288169124100245,
+          "raw:morph_perimeter_density": 0.17905011477806582,
+          "raw:morph_autocorr_len": -0.13742881492451783,
+          "raw:aniso_coherence": 0.10578194179446727,
+          "raw:aniso_orient_cos2": 0.056553841023016825,
+          "raw:aniso_orient_sin2": -0.15145259879712142,
+          "raw:spat_center_minus_border_int": -0.11360066131683749,
+          "raw:spat_center_to_border_grad": 0.06757256495366723,
+          "raw:spat_center_to_border_std": 0.013382950692265451,
+          "raw:spat_radial_peak_conc": 0.0019352620743150696,
+          "raw:spat_com_offset": 0.10605230070107517,
+          "raw:spat_dev_com_offset": -0.08490229527377281,
+          "ppn:int_mean": -0.04651630976142679,
+          "ppn:int_median": -0.06987017017814859,
+          "ppn:int_p05": -0.016543183712650865,
+          "ppn:int_p95": -0.0009307713062409404,
+          "ppn:int_iqr": -0.10064054094426536,
+          "ppn:int_p95_p05": 0.012645262190627171,
+          "ppn:int_skew": 0.025218779828357664,
+          "ppn:int_kurt": -0.05915107941005255,
+          "ppn:int_frac_dark": -0.028572044977749348,
+          "ppn:int_frac_bright": -0.08765088001929718,
+          "ppn:rough_rq": -0.06400591956722375,
+          "ppn:rough_ra": -0.06672646325598536,
+          "ppn:contrast_rms_norm": -0.017576659343294918,
+          "ppn:grad_mean": 0.07691804710417026,
+          "ppn:grad_p90": 0.012677701928163553,
+          "ppn:grad_max": -0.014794251946362146,
+          "ppn:grad_std": -0.03271085712595863,
+          "ppn:grad_edge_density_abs": 0.007205808803919802,
+          "ppn:grad_edge_density_rel": -0.02372216127035182,
+          "ppn:grad_to_std_ratio": 0.13698632337716243,
+          "ppn:curv_laplacian_energy": 0.0539690002448811,
+          "ppn:curv_laplacian_mean": -0.05094108414360657,
+          "ppn:hess_ridge_index": 0.08548036550865118,
+          "ppn:hess_valley_energy": -0.011928227462270149,
+          "ppn:hess_ridge_energy": 0.09352626291297939,
+          "ppn:hess_blob_index": -0.10765685032234339,
+          "ppn:hess_mean_curv_abs": 0.0545373605130764,
+          "ppn:hess_gauss_curv_abs": 0.02480119741528315,
+          "ppn:hess_saddle_frac": -0.0679078500840189,
+          "ppn:tex_shannon_entropy_global": 0.0008368886835363719,
+          "ppn:tex_shannon_entropy_norm": 0.0008368886835363719,
+          "ppn:glcm_contrast": 0.08630144143515756,
+          "ppn:glcm_homogeneity": -0.05864158891701522,
+          "ppn:glcm_dissimilarity": 0.09331484132758903,
+          "ppn:glcm_energy": -0.012218401125156023,
+          "ppn:tex_local_var_mean": 0.057371468253001615,
+          "ppn:tex_local_var_entropy": 0.046344926619323,
+          "ppn:psd_low_frac": -0.06695866592265622,
+          "ppn:psd_mid_frac": 0.024409814360201305,
+          "ppn:psd_high_frac": 0.13938688409490407,
+          "ppn:psd_spectral_centroid": 0.0758741623342229,
+          "ppn:psd_powerlaw_slope": -0.025975309383682813,
+          "ppn:psd_dominant_wavelength": 0.011135629509821726,
+          "ppn:psd_log_ac_power": 0.011834201631825908,
+          "ppn:morph_otsu_thresh": -0.08851662575250219,
+          "ppn:morph_otsu_sep": -0.09236246355885057,
+          "ppn:morph_fg_frac": 0.0009162793183804508,
+          "ppn:morph_domain_count": -0.09855300721317325,
+          "ppn:morph_euler": -0.013724786323943299,
+          "ppn:morph_max_cc_frac": -0.011581585156257372,
+          "ppn:morph_mean_cc_frac": 0.043288169124100245,
+          "ppn:morph_perimeter_density": 0.17905011477806582,
+          "ppn:morph_autocorr_len": -0.13742881492451786,
+          "ppn:aniso_coherence": 0.10578194151103876,
+          "ppn:aniso_orient_cos2": 0.0565538410230168,
+          "ppn:aniso_orient_sin2": -0.15145259879712145,
+          "ppn:spat_center_minus_border_int": -0.16839598458180147,
+          "ppn:spat_center_to_border_grad": 0.06794211547654437,
+          "ppn:spat_center_to_border_std": 0.013520881871642895,
+          "ppn:spat_radial_peak_conc": 0.0019352620743150696,
+          "ppn:spat_com_offset": 0.10605230844451514,
+          "ppn:spat_dev_com_offset": -0.08490230498516708
+        },
+        "top_10_by_abs_weight": [
+          {
+            "feature": "raw:morph_perimeter_density",
+            "weight": 0.17905011477806582
+          },
+          {
+            "feature": "ppn:morph_perimeter_density",
+            "weight": 0.17905011477806582
+          },
+          {
+            "feature": "raw:int_frac_bright",
+            "weight": 0.17899364534638348
+          },
+          {
+            "feature": "ppn:spat_center_minus_border_int",
+            "weight": -0.16839598458180147
+          },
+          {
+            "feature": "ppn:aniso_orient_sin2",
+            "weight": -0.15145259879712145
+          },
+          {
+            "feature": "raw:aniso_orient_sin2",
+            "weight": -0.15145259879712142
+          },
+          {
+            "feature": "ppn:psd_high_frac",
+            "weight": 0.13938688409490407
+          },
+          {
+            "feature": "raw:psd_high_frac",
+            "weight": 0.13938688409490402
+          },
+          {
+            "feature": "ppn:morph_autocorr_len",
+            "weight": -0.13742881492451786
+          },
+          {
+            "feature": "raw:morph_autocorr_len",
+            "weight": -0.13742881492451783
+          }
+        ]
+      }
+    }
+  }
+}
