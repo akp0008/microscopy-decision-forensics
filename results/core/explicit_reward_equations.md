@@ -4,7 +4,7 @@
 
 For every decision trace $g$, candidate choice probabilities follow the conditional-logit (Plackett–Luce) law:
 $$P^{(g)}(j \mid C_t) = \frac{\exp\!\left(R^{(g)}(x_{t,j})\right)}{\sum_{k=1}^{20} \exp\!\left(R^{(g)}(x_{t,k})\right)}, \qquad R^{(g)}(x) = \sum_{m} \beta_m^{(g)} \, \tilde{\phi}_m(x),$$
-where $\tilde{\phi}_m(x) = (\phi_m(x) - \mu_m)/\sigma_m$ is standardized strictly inside training folds. Descriptors prefixed `raw:` are computed on globally min–max normalized `[0, 1]` `Amplitude2` patches (`19.61 nm/px`); descriptors prefixed `ppn:` are computed after independent per-patch `[0, 1]` min–max autoscaling (matching default `matplotlib.axes.Axes.imshow(patch, cmap='gray')` rendering).
+where $\tilde{\phi}_m(x) = (\phi_m(x) - \mu_m)/\sigma_m$ is standardized strictly inside training folds. Descriptors prefixed `raw:` are computed on globally min–max normalized `[0, 1]` `Amplitude2` patches (`19.61 nm/px`); descriptors prefixed `ppn:` are computed after independent per-patch `[0, 1]` min–max autoscaling (matching default `matplotlib.axes.Axes.imshow(patch, cmap='gray')` rendering, evaluated on full 20-candidate sets against the 5.0% random baseline).
 
 ---
 

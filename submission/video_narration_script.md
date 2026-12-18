@@ -1,24 +1,24 @@
-# Video Narration Script (100–110 Seconds)
+# Video Narration Script (190–210 Words)
 
 **Challenge:** Microscopy Hackathon 3 — Challenge 1.3: Decision-Making Forensics  
 **Author:** Ayush Kumar Pandey — Department of Physics, Indian Institute of Technology Roorkee, India  
-**Exact Spoken Word Count:** 256 words  
-**Estimated Speaking Duration:** 110 s at 140 WPM (114 s at 135 WPM) — target 100–110 s
+**Exact Spoken Word Count:** 202 words (target: 190–210 words)  
+**Estimated Speaking Duration:** 90 s at 135 WPM (97 s at 125 WPM)
 
 ---
 
-### Slide 1 (0:00–0:26) — Forensic DGP Breakthrough & Three Divergent GPT Policies *(79 words)*
+### Slide 1 (0:00–0:26) — Identical Alternatives, Divergent Choices *(60 words)*
 
-Can we decipher what an autonomous microscopy agent values solely from its measurement choices? On this five-micrometer ferroelectric DART-PFM scan, exact registration proves all twenty thousand candidate patches match globally normalized Amplitude2 to zero-pixel error. Crucially, GPT traces zero and one saw identical candidate sets yet agreed only once, refuting a shared objective by Cauchy-Schwarz, p equals zero point zero zero zero five. Each trace has zero preference cycles; pooling creates ninety-nine artificial cycles across three distinct ferroelectric personas.
+Can we infer what an autonomous microscopy agent values solely from its choices? Exact registration maps all twenty thousand candidate patches onto globally normalized Amplitude2 with zero-pixel error. Crucially, GPT traces zero and one saw identical candidate sets yet agreed only once, giving strong statistical evidence against a single shared policy, with zero observed preference cycles or detectable history dependence.
 
-### Slide 2 (0:26–0:53) — Zero-Leakage Prediction & Display-Rendering Forensics *(74 words)*
+### Slide 2 (0:26–0:52) — Recovering Interpretable Policy-Specific Preferences *(60 words)*
 
-Pooled transfer therefore fails at three percent, while causal self-adaptation reaches eleven percent. Modeled per trace with sixty-six AFM descriptors and sixty-two per-patch autoscaled counterparts mimicking imshow, Plackett-Luce and listwise GBDT reach thirty-eight to fifty percent Top-1—up to eighty percent Top-3, eight times chance. Under zero-pixel-overlap spatial validation, per-patch features alone hit forty-nine percent on trace two, while slot permutations isolate display-order bias solely in trace one, p equals zero point zero zero five.
+Because policies differ, zero-shot transfer across unseen traces collapses to three percent, while online history reaches eleven percent. Per-trace physics-informed and autoscaled models reach thirty-eight percent linear and forty-one percent gradient-boosted Top-1 accuracy across full twenty-candidate sets, versus five percent random. Linear accuracy holds at thirty-two percent under zero-pixel-overlap spatial splits, while slot shuffles detect candidate-index bias in trace one.
 
-### Slide 3 (0:53–1:18) — Explicit Closed-Form Utilities & Identifiability Geometry *(55 words)*
+### Slide 3 (0:52–1:11) — Testing Physical Associations with Co-Registered Channels *(42 words)*
 
-Distilled five-term equations reveal the physics: trace zero targets domain-wall junctions, trace one smooth plateaus, and trace two periodic stripe interiors—hitting fifty percent Top-1 and transferring at fifty-three percent onto simulated trace six. Fisher spectra compress features to four to seven effective dimensions, yet sixty-eight percent weight shifts alter choice probabilities by under eight percent.
+Post-hoc co-registered hidden channels reveal clear physical associations: trace zero associates with strong Phase2 switching and low height roughness, trace one with smooth plateaus, and trace two with high-floor periodic stripes. Even when correlated weights remain ambiguous, predicted choice probabilities stay stable.
 
-### Slide 4 (1:18–1:44) — Post-Hoc DART-PFM Oracle, Optimal Next Query & Verification *(48 words)*
+### Slide 4 (1:11–1:30) — Designing the Next Experiment to Distinguish Competing Preferences *(40 words)*
 
-Post-hoc hidden Phase2 switching confirms trace zero finds genuine one-hundred-eighty-degree domain walls with zero height crosstalk. Active BALD synthesizes one twenty-patch montage reaching ninety-four percent of theoretical mutual information, separating all policies by query five. Every claim passes twenty-five zero-leakage tests and reproduces in one command. Thank you.
+Finally, using fitted models and simulated oracles without re-querying GPT, active query selection designs one twenty-patch experiment separating all three preference regimes. Standardizing image scaling and randomizing candidate indices are vital controls. All twenty-five zero-leakage verification tests pass. Thank you.

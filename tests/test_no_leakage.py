@@ -745,11 +745,55 @@ class TestPhase2ModulesAndArtifactVerification(unittest.TestCase):
                 for ln in script_md.read_text(encoding="utf-8").splitlines()
                 if ln.strip() and not ln.strip().startswith(("#", "**", "---", "*("))
             ]
+            spoken_text = " ".join(lines)
             spoken_words = sum(len(ln.split()) for ln in lines)
             self.assertTrue(
-                225 <= spoken_words <= 270,
-                msg=f"video_narration_script.md spoken words={spoken_words} outside 225-270 (~100-110s at 135-145 WPM)!",
+                190 <= spoken_words <= 210,
+                msg=f"video_narration_script.md spoken words={spoken_words} outside strict 190-210 target!",
             )
+            banned_narration_jargon = (
+                "SARP",
+                "Houtman",
+                "Farkas",
+                "Luce-IIA",
+                "Herfindahl",
+                "BALD",
+                "PPN",
+                "OOF",
+                "d_eff",
+                "d_TV",
+                "Shapley",
+            )
+            for term in banned_narration_jargon:
+                self.assertNotIn(
+                    term,
+                    spoken_text,
+                    msg=f"Spoken narration contains banned heavy jargon '{term}'!",
+                )
+
+        # Scientific precision guardrails across key prose deliverables
+        banned_overclaims = (
+            "mathematically refutes",
+            "refutes mathematically",
+            "mathematically disproves",
+            "irreducible stochasticity",
+            "100% SARP-rational",
+        )
+        for rel_p in (
+            "README.md",
+            "submission/summary_report.md",
+            "submission/video_narration_script.md",
+            "docs/theory_and_discoveries.md",
+        ):
+            fp = WORKSPACE_ROOT / rel_p
+            if fp.exists():
+                txt = fp.read_text(encoding="utf-8")
+                for bad in banned_overclaims:
+                    self.assertNotIn(
+                        bad.lower(),
+                        txt.lower(),
+                        msg=f"Overclaim phrase '{bad}' found in {rel_p}!",
+                    )
 
 
 if __name__ == "__main__":

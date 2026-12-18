@@ -132,7 +132,7 @@ def build_fig1_dgp_and_choices() -> None:
     # --- Panel (a): Master 5x5 um DART-PFM Amplitude2 scan with registered selections ---
     ax_map = fig.add_subplot(outer[:, 0])
     im = ax_map.imshow(master, cmap="gray", vmin=0.0, vmax=1.0, origin="upper")
-    markers = {"gpt_0": ("o", "gpt_0 (wall junctions)"), "gpt_1": ("s", "gpt_1 (smooth domains)"), "gpt_2": ("^", "gpt_2 (stripe bundles)")}
+    markers = {"gpt_0": ("o", "gpt_0 (phase-wall junctions)"), "gpt_1": ("s", "gpt_1 (smooth plateaus)"), "gpt_2": ("^", "gpt_2 (stripe domains)")}
     for tid in GPT_TRACE_IDS:
         pos = reg[f"{tid}_recorded_pos"]
         mk, lbl = markers[tid]
@@ -187,8 +187,8 @@ def build_fig1_dgp_and_choices() -> None:
     y0_s = tr0[shared_best].selected_candidate
     y1_s = tr1[shared_best].selected_candidate
     w = 0.38
-    ax_div.bar(idx_k - w / 2, p0_oof[shared_best], width=w, color=PALETTE["gpt_0"], alpha=0.88, label=f"OOF P(j|C) gpt_0 (true=#{y0_s})")
-    ax_div.bar(idx_k + w / 2, p1_oof[shared_best], width=w, color=PALETTE["gpt_1"], alpha=0.88, label=f"OOF P(j|C) gpt_1 (true=#{y1_s})")
+    ax_div.bar(idx_k - w / 2, p0_oof[shared_best], width=w, color=PALETTE["gpt_0"], alpha=0.88, label=f"Held-out P(j|C) gpt_0 (true=#{y0_s})")
+    ax_div.bar(idx_k + w / 2, p1_oof[shared_best], width=w, color=PALETTE["gpt_1"], alpha=0.88, label=f"Held-out P(j|C) gpt_1 (true=#{y1_s})")
     ax_div.axhline(0.05, color="#555555", ls="--", lw=0.8, label="Random (0.05)")
     ax_div.annotate(f"gpt_0 true (#{y0_s})", xy=(y0_s - w / 2, p0_oof[shared_best, y0_s]),
                     xytext=(y0_s - 5.2, p0_oof[shared_best, y0_s] + 0.04),
@@ -201,25 +201,25 @@ def build_fig1_dgp_and_choices() -> None:
     ax_div.set_xlim(-0.7, 19.7)
     ax_div.set_ylim(0, max(float(p0_oof[shared_best].max()), float(p1_oof[shared_best].max())) * 1.48)
     ax_div.set_xticks(idx_k)
-    ax_div.set_xlabel("Candidate Slot j (Identical 20-Patch Set Presented to Both gpt_0 and gpt_1)")
-    ax_div.set_ylabel("OOF Choice Prob.")
-    ax_div.set_title(f"(b) Divergent Policies on Identical Candidate Set (Step {shared_best}; 1/100 Overall Agreement)", loc="left", pad=6)
+    ax_div.set_xlabel("Candidate Index j (Identical 20-Patch Set Shown to Both gpt_0 and gpt_1)")
+    ax_div.set_ylabel("Held-Out Choice Prob.")
+    ax_div.set_title(f"(b) Divergent Choices on Identical Candidate Set (Step {shared_best}; 1/100 Agreement)", loc="left", pad=6)
     ax_div.spines["top"].set_visible(False)
     ax_div.spines["right"].set_visible(False)
     ax_div.legend(loc="upper center", ncol=3, frameon=False, fontsize=7.1)
 
-    # Bottom sub-row of Panel (b): Global [0,1] vs Per-Patch Autoscaled (`imshow`) rendering of chosen patches!
+    # Bottom sub-row of Panel (b): Global [0,1] vs Per-Patch Autoscaled rendering of chosen patches!
     patch_row = gridspec.GridSpecFromSubplotSpec(1, 6, subplot_spec=right_top[1], wspace=0.16)
     p_g0 = tr0[shared_best].patches[y0_s]
     p_g1 = tr1[shared_best].patches[y1_s]
     p_g2 = tr2[g2_hit].patches[tr2[g2_hit].selected_candidate]
     triplets = [
         (p_g0, True, f"gpt_0 #{y0_s}\nGlobal [0,1]", PALETTE["gpt_0"]),
-        (norm01(p_g0), False, f"gpt_0 #{y0_s}\nPPN autoscale", PALETTE["gpt_0"]),
+        (norm01(p_g0), False, f"gpt_0 #{y0_s}\nAutoscale", PALETTE["gpt_0"]),
         (p_g1, True, f"gpt_1 #{y1_s}\nGlobal [0,1]", PALETTE["gpt_1"]),
-        (norm01(p_g1), False, f"gpt_1 #{y1_s}\nPPN autoscale", PALETTE["gpt_1"]),
+        (norm01(p_g1), False, f"gpt_1 #{y1_s}\nAutoscale", PALETTE["gpt_1"]),
         (p_g2, True, f"gpt_2 Step {g2_hit}\nGlobal [0,1]", PALETTE["gpt_2"]),
-        (norm01(p_g2), False, f"gpt_2 Step {g2_hit}\nPPN autoscale", PALETTE["gpt_2"]),
+        (norm01(p_g2), False, f"gpt_2 Step {g2_hit}\nAutoscale", PALETTE["gpt_2"]),
     ]
     for ci, (img_p, is_glob, ttl, col) in enumerate(triplets):
         ax_p = fig.add_subplot(patch_row[ci])
@@ -251,8 +251,8 @@ def build_fig1_dgp_and_choices() -> None:
         for sp in ax_m.spines.values():
             sp.set_edgecolor(PALETTE["gpt_2"] if is_t else "#CCCCCC")
             sp.set_linewidth(2.2 if is_t else 0.5)
-    fig.text(0.470, 0.455, f"(c) gpt_2 Step {g2_hit} OOF Hit (#{y2_hit}, P={p2_oof[g2_hit, y2_hit]:.2f}; PPN)",
-             fontsize=8.6, fontweight="bold")
+    fig.text(0.470, 0.455, f"(c) gpt_2 Step {g2_hit} Held-Out Hit (#{y2_hit}, P={p2_oof[g2_hit, y2_hit]:.2f}; Autoscaled)",
+             fontsize=8.5, fontweight="bold")
 
     ax_nm = fig.add_subplot(right_bot[1])
     y2_nm = tr2[g2_nearmiss].selected_candidate
@@ -263,7 +263,7 @@ def build_fig1_dgp_and_choices() -> None:
     ax_nm.set_yticks(np.arange(6)[::-1])
     ax_nm.set_yticklabels([f"#{j}" + (" ★" if j == y2_nm else (" (R1)" if j == top6[0] else "")) for j in top6], fontsize=7.6)
     ax_nm.axvline(0.05, color="#555555", ls="--", lw=0.8)
-    ax_nm.set_xlabel("OOF Predicted P(j | C_t)")
+    ax_nm.set_xlabel("Held-Out Predicted P(j | C_t)")
     ax_nm.set_title(f"(d) Near-Miss (gpt_2\nStep {g2_nearmiss}, Rank 2)", fontsize=8.4, loc="left", pad=6)
     ax_nm.spines["top"].set_visible(False)
     ax_nm.spines["right"].set_visible(False)
@@ -284,9 +284,9 @@ def build_fig3_policy_taxonomy_and_display_forensics() -> None:
     fig = plt.figure(figsize=(13.6, 8.2))
     gs = gridspec.GridSpec(2, 2, width_ratios=[1.25, 1.0], height_ratios=[1.05, 1.0], wspace=0.25, hspace=0.36)
 
-    # --- Panel (a): Held-out Top-1 accuracy across LOGO vs Per-Trace 5F OOF & 0.00-px Luce-IIA Spatial ---
+    # --- Panel (a): Held-out Top-1 accuracy across LOGO vs Per-Trace 5-Fold & 0-px Spatial (Full-20) ---
     ax_a = fig.add_subplot(gs[0, :])
-    groups = ["LOGO Pooled\n(300 GPT)", "gpt_0\n(5F OOF)", "gpt_1\n(5F OOF)", "gpt_2\n(5F OOF)", "gpt_0–2 Mean\n(0.00-px Spatial)"]
+    groups = ["Unseen-Trace LOGO\n(300 GPT)", "gpt_0\n(5-Fold Held-Out)", "gpt_1\n(5-Fold Held-Out)", "gpt_2\n(5-Fold Held-Out)", "gpt_0–2 Mean\n(0-px Spatial Full-20)"]
     models = [
         ("Best Single Feature", "#999999", [
             base["logo_gpt"]["best_single_feature_raw"]["pooled_300"],
@@ -302,28 +302,28 @@ def build_fig3_policy_taxonomy_and_display_forensics() -> None:
             abl["per_trace_blocked_5fold"]["simple_saliency"]["gpt_2"],
             None,
         ]),
-        ("CondLogit L2 (Raw)", PALETTE["gpt_0"], [
+        ("Linear Choice (Global)", PALETTE["gpt_0"], [
             core["logo_gpt"]["cond_logit_l2_raw_full"]["pooled_300"],
             core["per_trace_blocked_5fold"]["cond_logit_l2_raw_full"]["gpt_0"],
             core["per_trace_blocked_5fold"]["cond_logit_l2_raw_full"]["gpt_1"],
             core["per_trace_blocked_5fold"]["cond_logit_l2_raw_full"]["gpt_2"],
             None,
         ]),
-        ("CondLogit L2 (Raw+PPN)", PALETTE["gpt_2"], [
+        ("Linear Choice (Global+Auto)", PALETTE["gpt_2"], [
             core["logo_gpt"]["cond_logit_l2_raw_plus_ppn"]["pooled_300"],
             core["per_trace_blocked_5fold"]["cond_logit_l2_raw_plus_ppn"]["gpt_0"],
             core["per_trace_blocked_5fold"]["cond_logit_l2_raw_plus_ppn"]["gpt_1"],
             core["per_trace_blocked_5fold"]["cond_logit_l2_raw_plus_ppn"]["gpt_2"],
             None,
         ]),
-        ("Online Self-Adapt (<t)", PALETTE["sky"], [
+        ("Online History (<t)", PALETTE["sky"], [
             abl["logo_gpt"]["raw_plus_ppn_plus_history"]["pooled_300"],
             abl["per_trace_blocked_5fold"]["raw_plus_ppn_plus_history"]["gpt_0"],
             abl["per_trace_blocked_5fold"]["raw_plus_ppn_plus_history"]["gpt_1"],
             abl["per_trace_blocked_5fold"]["raw_plus_ppn_plus_history"]["gpt_2"],
             None,
         ]),
-        ("Listwise GBDT (Raw+PPN)", PALETTE["gpt_1"], [
+        ("Listwise GBDT (Global+Auto)", PALETTE["gpt_1"], [
             nl["logo_gpt"]["gbdt_listwise_raw_plus_ppn"]["pooled_300"],
             nl["per_trace_blocked_5fold"]["gbdt_listwise_raw_plus_ppn"]["gpt_0"],
             nl["per_trace_blocked_5fold"]["gbdt_listwise_raw_plus_ppn"]["gpt_1"],
@@ -331,14 +331,13 @@ def build_fig3_policy_taxonomy_and_display_forensics() -> None:
             None,
         ]),
     ]
-    # Compute 3-GPT mean for 0.00-px Luce-IIA Spatial Full-20
     sp_lookup = [
         ("Best Single Feature", np.mean([base["per_trace_spatial_luce_iia"]["best_single_feature_raw"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
         ("Simple Saliency (8f)", np.mean([abl["per_trace_spatial_luce_iia"]["simple_saliency"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
-        ("CondLogit L2 (Raw)", np.mean([core["per_trace_spatial_luce_iia"]["cond_logit_l2_raw_full"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
-        ("CondLogit L2 (Raw+PPN)", np.mean([core["per_trace_spatial_luce_iia"]["cond_logit_l2_raw_plus_ppn"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
-        ("Online Self-Adapt (<t)", np.mean([abl["per_trace_spatial_luce_iia"]["raw_plus_ppn_plus_history"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
-        ("Listwise GBDT (Raw+PPN)", np.mean([nl["per_trace_spatial_luce_iia"]["gbdt_listwise_raw_plus_ppn"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
+        ("Linear Choice (Global)", np.mean([core["per_trace_spatial_luce_iia"]["cond_logit_l2_raw_full"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
+        ("Linear Choice (Global+Auto)", np.mean([core["per_trace_spatial_luce_iia"]["cond_logit_l2_raw_plus_ppn"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
+        ("Online History (<t)", np.mean([abl["per_trace_spatial_luce_iia"]["raw_plus_ppn_plus_history"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
+        ("Listwise GBDT (Global+Auto)", np.mean([nl["per_trace_spatial_luce_iia"]["gbdt_listwise_raw_plus_ppn"][t]["full20"]["top1"] for t in GPT_TRACE_IDS])),
     ]
     sp_dict = dict(sp_lookup)
 
@@ -374,7 +373,7 @@ def build_fig3_policy_taxonomy_and_display_forensics() -> None:
     ax_a.set_xticklabels(groups, fontsize=8.5, fontweight="bold")
     ax_a.set_ylabel("Held-Out Top-1 Accuracy (%)")
     ax_a.set_ylim(0, 72)
-    ax_a.set_title("(a) LOGO Negative Transfer vs. Causal Self-Adaptation & Per-Trace Generalization (with 95% Bootstrap CIs)", loc="left", pad=8)
+    ax_a.set_title("(a) Unseen-Trace Transfer vs. Within-Trace Held-Out Generalization (Full 20-Candidate Sets, 95% CIs)", loc="left", pad=8)
     ax_a.spines["top"].set_visible(False)
     ax_a.spines["right"].set_visible(False)
     ax_a.legend(loc="upper left", ncol=4, frameon=False, fontsize=7.5)
@@ -401,25 +400,24 @@ def build_fig3_policy_taxonomy_and_display_forensics() -> None:
     ax_b.set_xticklabels(tids, rotation=40, ha="right", fontsize=7.8)
     ax_b.set_yticks(range(len(tids)))
     ax_b.set_yticklabels(tids, fontsize=7.8)
-    ax_b.set_xlabel("Evaluated Target Trace (Diagonal = 5F OOF)")
+    ax_b.set_xlabel("Evaluated Target Trace (Diagonal = 5-Fold Held-Out)")
     ax_b.set_ylabel("Training Source Trace")
-    ax_b.set_title("(b) 10×10 Cross-Trace Policy Transfer Matrix (Top-1 %)", loc="left", pad=6)
+    ax_b.set_title("(b) 10×10 Cross-Trace Policy Transfer Matrix (Full-20 Top-1 %)", loc="left", pad=6)
     cb = fig.colorbar(im, ax=ax_b, fraction=0.045, pad=0.02)
     cb.set_label("Top-1 Accuracy (%)", fontsize=7.8)
 
-    # --- Panel (c): Forensic Rendering (Raw vs PPN) & 200-Trial Slot-Permutation Control ---
+    # --- Panel (c): Forensic Rendering (Global vs Per-Patch Autoscale) & 200-Trial Candidate-Index Shuffle ---
     sub_c = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=gs[1, 1], wspace=0.34)
 
-    # Left subpanel: Global Raw vs Per-Patch Autoscaled (PPN) 0.00-px Spatial Top-1 & 5F Log-Loss
     ax_c1 = fig.add_subplot(sub_c[0])
     gx = np.arange(3)
     raw_sp = [core["per_trace_spatial_luce_iia"]["cond_logit_l2_raw_full"][t]["full20"]["top1"] * 100 for t in GPT_TRACE_IDS]
     ppn_sp = [core["per_trace_spatial_luce_iia"]["cond_logit_l2_ppn_full"][t]["full20"]["top1"] * 100 for t in GPT_TRACE_IDS]
     comb_sp = [core["per_trace_spatial_luce_iia"]["cond_logit_l2_raw_plus_ppn"][t]["full20"]["top1"] * 100 for t in GPT_TRACE_IDS]
     w2 = 0.25
-    ax_c1.bar(gx - w2, raw_sp, width=w2, color=PALETTE["gpt_0"], label="Global Raw")
-    ax_c1.bar(gx, ppn_sp, width=w2, color=PALETTE["gpt_2"], label="PPN (autoscale)")
-    ax_c1.bar(gx + w2, comb_sp, width=w2, color=PALETTE["accent"], label="Raw + PPN")
+    ax_c1.bar(gx - w2, raw_sp, width=w2, color=PALETTE["gpt_0"], label="Global Scale")
+    ax_c1.bar(gx, ppn_sp, width=w2, color=PALETTE["gpt_2"], label="Per-Patch Autoscale")
+    ax_c1.bar(gx + w2, comb_sp, width=w2, color=PALETTE["accent"], label="Global + Autoscale")
     ax_c1.axhline(5.0, color="#555555", ls="--", lw=0.8)
     for gi in range(3):
         ax_c1.text(gi - w2, raw_sp[gi] + 1.0, f"{raw_sp[gi]:.0f}", ha="center", fontsize=6.7)
@@ -427,14 +425,13 @@ def build_fig3_policy_taxonomy_and_display_forensics() -> None:
         ax_c1.text(gi + w2, comb_sp[gi] + 1.0, f"{comb_sp[gi]:.0f}", ha="center", fontsize=6.7)
     ax_c1.set_xticks(gx)
     ax_c1.set_xticklabels(list(GPT_TRACE_IDS), fontweight="bold")
-    ax_c1.set_ylabel("0.00-px Spatial Top-1 (%)")
-    ax_c1.set_ylim(0, 60)
-    ax_c1.set_title("(c1) Global vs. PPN Autoscale", loc="left", fontsize=8.5, pad=6)
+    ax_c1.set_ylabel("0-px Spatial Full-20 Top-1 (%)")
+    ax_c1.set_ylim(0, 62)
+    ax_c1.set_title("(c1) Global vs. Autoscale", loc="left", fontsize=8.5, pad=6)
     ax_c1.spines["top"].set_visible(False)
     ax_c1.spines["right"].set_visible(False)
-    ax_c1.legend(loc="upper left", frameon=False, fontsize=6.8)
+    ax_c1.legend(loc="upper left", frameon=False, fontsize=6.5)
 
-    # Right subpanel: 200-trial slot-permutation Log-Loss penalty (Delta LL when display slots shuffled)
     ax_c2 = fig.add_subplot(sub_c[1])
     deltas = [perm[t]["content_plus_index_permuted"]["delta_ll_when_index_broken"] for t in GPT_TRACE_IDS]
     stds = [perm[t]["content_plus_index_permuted"]["log_loss_std"] for t in GPT_TRACE_IDS]
@@ -448,9 +445,9 @@ def build_fig3_policy_taxonomy_and_display_forensics() -> None:
                    ha="center", va="bottom", fontsize=6.8, fontweight=("bold" if pvals[gi] <= 0.01 else "normal"))
     ax_c2.set_xticks(gx)
     ax_c2.set_xticklabels(list(GPT_TRACE_IDS), fontweight="bold")
-    ax_c2.set_ylabel("Δ Log-Loss When Slots Shuffled")
+    ax_c2.set_ylabel("Δ Log-Loss When Indices Shuffled")
     ax_c2.set_ylim(-0.02, 0.24)
-    ax_c2.set_title("(c2) Slot-Order Bias (200 Perms)", loc="left", fontsize=8.5, pad=6)
+    ax_c2.set_title("(c2) Candidate-Index Bias", loc="left", fontsize=8.5, pad=6)
     ax_c2.spines["top"].set_visible(False)
     ax_c2.spines["right"].set_visible(False)
 
@@ -580,8 +577,8 @@ def build_fig2_identifiability_and_ambiguity() -> None:
         ax_c1.text(vp + 0.01, len(tids) - 1 - i, lbl, va="center", fontsize=6.7,
                    fontweight=("bold" if vp < 1e-6 or i < 3 else "normal"))
     ax_c1.set_xlim(0, 0.56)
-    ax_c1.set_xlabel("Farkas Pairwise Conflict V_pair*")
-    ax_c1.set_title("(c1) Linear Rationalizability", loc="left", fontsize=8.5, pad=5)
+    ax_c1.set_xlabel("Pairwise Linear Slack V_pair* (16D Basis)")
+    ax_c1.set_title("(c1) Linear Feasibility Slack", loc="left", fontsize=8.3, pad=5)
     ax_c1.spines["top"].set_visible(False)
     ax_c1.spines["right"].set_visible(False)
 
@@ -624,15 +621,15 @@ def build_fig4_pfm_physics_and_active_query() -> None:
     fig = plt.figure(figsize=(14.2, 8.6))
     gs = gridspec.GridSpec(2, 2, width_ratios=[1.15, 1.15], height_ratios=[1.05, 1.0], wspace=0.26, hspace=0.34)
 
-    # --- Panel (a): Post-Hoc 6-Channel DART-PFM Ground-Truth Physical Oracle ---
+    # --- Panel (a): Post-Hoc Co-Registered 6-Channel DART-PFM Physical Associations ---
     ax_a = fig.add_subplot(gs[0, 0])
     oracle = dc["post_hoc_multichannel_dart_pfm_oracle"]
     channels_plot = [
-        ("phase2_circular_dispersion", "Phase2 Switching\n(180° domain walls)"),
+        ("phase2_circular_dispersion", "Phase2 Switching\n(phase boundaries)"),
         ("phase2_bipolar_inversion_frac", "Phase2 Bipolar\nInversion Frac."),
         ("amp2_min_floor_pm", "Amplitude2 Min Floor\n(domain interior)"),
         ("amp2_roughness_pm", "Amplitude2 Std\n(piezo contrast)"),
-        ("height_roughness_nm", "Height Roughness\n(topo crosstalk)"),
+        ("height_roughness_nm", "Height Roughness\n(topography)"),
         ("freq_roughness_khz", "Frequency Std\n(contact resonance)"),
     ]
     y_c = np.arange(len(channels_plot))[::-1]
@@ -640,15 +637,14 @@ def build_fig4_pfm_physics_and_active_query() -> None:
     ax_a.axvline(0.0, color="#222222", lw=0.9, ls="--")
 
     for offset, tid, lbl in [
-        (h, "gpt_0", "gpt_0 (180° domain walls)"),
+        (h, "gpt_0", "gpt_0 (phase-wall junctions)"),
         (0.0, "gpt_1", "gpt_1 (smooth plateaus)"),
-        (-h, "gpt_2", "gpt_2 (single-pol. stripes)"),
+        (-h, "gpt_2", "gpt_2 (stripe domains)"),
     ]:
         zs = [oracle[tid]["channel_signatures"][ck]["mean_within_set_z"] for ck, _ in channels_plot]
         ses = [oracle[tid]["channel_signatures"][ck]["se_within_set_z"] for ck, _ in channels_plot]
         ax_a.barh(y_c + offset, zs, xerr=ses, height=h * 0.92, color=PALETTE[tid], alpha=0.90, capsize=2, label=lbl)
 
-    # Overlay sim_3 (domain wall reference) and sim_6 (high-freq interior reference) as crisp markers
     s3_z = [oracle["sim_3"]["channel_signatures"][ck]["mean_within_set_z"] for ck, _ in channels_plot]
     s6_z = [oracle["sim_6"]["channel_signatures"][ck]["mean_within_set_z"] for ck, _ in channels_plot]
     ax_a.scatter(s3_z, y_c + h, marker="D", s=26, facecolors="none", edgecolors="#003B6F", lw=1.3, zorder=5, label="sim_3 analog")
@@ -658,13 +654,13 @@ def build_fig4_pfm_physics_and_active_query() -> None:
     ax_a.set_yticklabels([cl for _, cl in channels_plot], fontsize=7.6)
     ax_a.set_xlim(-1.15, 1.55)
     ax_a.set_ylim(-1.65, 5.55)
-    ax_a.set_xlabel("Post-Hoc Mean Within-Set Z-Score (±SE; Hidden Channels Excluded from Prediction)")
-    ax_a.set_title("(a) Post-Hoc 6-Channel DART-PFM Physical Oracle (Zero Leakage)", loc="left", pad=6)
+    ax_a.set_xlabel("Post-Hoc Mean Within-Set Z-Score (±SE; Hidden Channels Excluded from Models)")
+    ax_a.set_title("(a) Post-Hoc Co-Registered DART-PFM Channel Associations", loc="left", pad=6)
     ax_a.spines["top"].set_visible(False)
     ax_a.spines["right"].set_visible(False)
-    ax_a.legend(loc="lower center", frameon=True, framealpha=0.92, fontsize=6.9, ncol=3)
+    ax_a.legend(loc="lower center", frameon=True, framealpha=0.92, fontsize=6.7, ncol=3)
 
-    # --- Panel (b): Shapley Deviance Partition & Forensic 4x5 Grid Imprint ---
+    # --- Panel (b): Feature-Family Attribution & Candidate-Index Grouping ---
     sub_b = gridspec.GridSpecFromSubplotSpec(2, 1, subplot_spec=gs[0, 1], height_ratios=[1.05, 1.0], hspace=0.55)
 
     ax_b1 = fig.add_subplot(sub_b[0])
@@ -676,16 +672,16 @@ def build_fig4_pfm_physics_and_active_query() -> None:
     w3 = 0.25
     ax_b1.bar(gx - w3, s_morph, width=w3, color="#0072B2", label="AFM Morphology")
     ax_b1.bar(gx, s_sal, width=w3, color="#E69F00", label="Visual Saliency")
-    ax_b1.bar(gx + w3, s_disp, width=w3, color="#CC79A7", label="Display Index")
+    ax_b1.bar(gx + w3, s_disp, width=w3, color="#CC79A7", label="Candidate Index")
     ax_b1.axhline(0.0, color="#222222", lw=0.8)
     for gi in range(3):
         ax_b1.text(gi - w3, s_morph[gi] + 0.03, f"+{s_morph[gi]:.2f}", ha="center", fontsize=6.8, fontweight="bold")
         ax_b1.text(gi, s_sal[gi] + 0.03, f"+{s_sal[gi]:.2f}", ha="center", fontsize=6.8)
     ax_b1.set_xticks(gx)
     ax_b1.set_xticklabels(list(GPT_TRACE_IDS), fontweight="bold")
-    ax_b1.set_ylabel("Shapley ΔLL (nats)")
+    ax_b1.set_ylabel("Log-Loss Gain (nats)")
     ax_b1.set_ylim(-0.14, 1.32)
-    ax_b1.set_title("(b1) 3-Player Shapley Attribution of Held-Out Log-Loss Reduction", loc="left", fontsize=8.6, pad=5)
+    ax_b1.set_title("(b1) Additive Feature-Family Attribution (Held-Out Log-Loss Gain)", loc="left", fontsize=8.5, pad=5)
     ax_b1.spines["top"].set_visible(False)
     ax_b1.spines["right"].set_visible(False)
     ax_b1.legend(loc="upper left", ncol=3, frameon=False, fontsize=7.1)
@@ -704,15 +700,15 @@ def build_fig4_pfm_physics_and_active_query() -> None:
     for ri in range(4):
         ax_b2.text(ri - 0.18, r_gpt[ri] + 0.9, f"{int(grid_gpt['grid_4x5_row_counts_if_4x5'][ri])}", ha="center", fontsize=7.0, fontweight="bold", color="#9C4A1A")
     ax_b2.set_xticks(rx)
-    ax_b2.set_xticklabels(["Row 0 (0–4)", "Row 1 (5–9)", "Row 2 (10–14)", "Row 3 (15–19)"], fontsize=7.5)
+    ax_b2.set_xticklabels(["Indices 0–4", "Indices 5–9", "Indices 10–14", "Indices 15–19"], fontsize=7.5)
     ax_b2.set_ylabel("Selection Share (%)")
     ax_b2.set_ylim(0, 50)
-    ax_b2.set_title("(b2) Forensic 4×5 Grid Row Imprint (Undisclosed Layout; Joint MC p=0.0015)", loc="left", fontsize=8.6, pad=5)
+    ax_b2.set_title("(b2) Candidate-Index Grouping (Undisclosed Layout; p=0.0015)", loc="left", fontsize=8.3, pad=5)
     ax_b2.spines["top"].set_visible(False)
     ax_b2.spines["right"].set_visible(False)
     ax_b2.legend(loc="upper left", ncol=2, frameon=False, fontsize=6.6)
 
-    # --- Panel (c): Prospective Optimal Next-Query 20-Patch Montage on Master Scan ---
+    # --- Panel (c): Prospective Optimal Next-Query 20-Patch Montage (Model-Simulated) ---
     sub_c = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=gs[1, 0], width_ratios=[1.55, 0.72], wspace=0.18)
     ax_c = fig.add_subplot(sub_c[0])
     ax_c.imshow(master, cmap="gray", vmin=0.0, vmax=1.0, origin="upper")
@@ -731,7 +727,7 @@ def build_fig4_pfm_physics_and_active_query() -> None:
 
     for t, dx, dy in [("gpt_0", 22, 10), ("gpt_1", 22, 12), ("gpt_2", 22, 12)]:
         r_w, c_w = winners[t]["predicted_coord_rc"]
-        ax_c.text(c_w + dx, r_w + dy, f"{t} win\n({r_w},{c_w})", color=PALETTE[t], fontsize=7.0, fontweight="bold",
+        ax_c.text(c_w + dx, r_w + dy, f"{t} pred\n({r_w},{c_w})", color=PALETTE[t], fontsize=7.0, fontweight="bold",
                   bbox=dict(facecolor="white", alpha=0.88, edgecolor=PALETTE[t], lw=0.8, pad=1.2), zorder=5)
 
     mi_nats = q3["optimal_query_metrics"]["bald_mutual_information_nats"]
@@ -741,9 +737,8 @@ def build_fig4_pfm_physics_and_active_query() -> None:
     ax_c.set_xticklabels(["0", "2.5", "5.0 µm"])
     ax_c.set_yticks([0, 128, 255])
     ax_c.set_yticklabels(["0", "2.5", "5.0 µm"])
-    ax_c.set_title(f"(c) Optimal Next Query (MI={mi_nats:.2f}, {frac_max:.0f}% max, {mult:.2f}×)", loc="left", fontsize=8.1, pad=6)
+    ax_c.set_title(f"(c) Simulated Next Query (MI={mi_nats:.2f}, {frac_max:.0f}% max)", loc="left", fontsize=8.0, pad=6)
 
-    # Right strip of Panel (c): 3 zoomed predicted winning patches (PPN autoscale)
     sub_th = gridspec.GridSpecFromSubplotSpec(3, 1, subplot_spec=sub_c[1], hspace=0.42)
     for ti, t in enumerate(GPT_TRACE_IDS):
         ax_t = fig.add_subplot(sub_th[ti])
@@ -751,20 +746,20 @@ def build_fig4_pfm_physics_and_active_query() -> None:
         patch_w = master[r_w : r_w + 20, c_w : c_w + 20]
         ax_t.imshow(norm01(patch_w), cmap="gray", vmin=0.0, vmax=1.0)
         wp = winners[t]["win_probability"]
-        ax_t.set_title(f"{t} win ({r_w},{c_w}) P={wp:.2f}", fontsize=6.9, color=PALETTE[t], fontweight="bold", pad=2)
+        ax_t.set_title(f"{t} pred ({r_w},{c_w}) P={wp:.2f}", fontsize=6.8, color=PALETTE[t], fontweight="bold", pad=2)
         ax_t.set_xticks([])
         ax_t.set_yticks([])
         for sp in ax_t.spines.values():
             sp.set_edgecolor(PALETTE[t])
             sp.set_linewidth(1.8)
 
-    # --- Panel (d): Sequential Active BALD vs. Random Entropy Collapse ---
+    # --- Panel (d): Simulated Sequential Active vs. Random Query Efficiency ---
     ax_d = fig.add_subplot(gs[1, 1])
     seq = dd["sequential_active_vs_random_benchmarks"]
     bench_specs = [
-        ("true_oracle_gpt_0_policy", "Oracle: gpt_0 policy", PALETTE["gpt_0"]),
-        ("true_oracle_sim_3_domain_wall_policy", "Oracle: sim_3 (domain wall)", PALETTE["gpt_1"]),
-        ("true_oracle_sim_5_anisotropy_policy", "Oracle: sim_5 (anisotropy)", PALETTE["gpt_2"]),
+        ("true_oracle_gpt_0_policy", "Simulated: gpt_0 model", PALETTE["gpt_0"]),
+        ("true_oracle_sim_3_domain_wall_policy", "Simulated: sim_3 model", PALETTE["gpt_1"]),
+        ("true_oracle_sim_5_anisotropy_policy", "Simulated: sim_5 model", PALETTE["gpt_2"]),
     ]
     max_h0 = 0.0
     thresh_75 = 0.0
@@ -776,18 +771,18 @@ def build_fig4_pfm_physics_and_active_query() -> None:
         qs = np.arange(len(act))
         max_h0 = max(max_h0, float(act[0]), float(rnd[0]))
         thresh_75 = float(bd["target_entropy_25pct_threshold"])
-        ax_d.plot(qs, act, color=col, lw=2.0, marker="o", ms=4.0, label=f"{blbl} — Active BALD")
+        ax_d.plot(qs, act, color=col, lw=2.0, marker="o", ms=4.0, label=f"{blbl} — Active")
         ax_d.fill_between(qs, np.maximum(act - act_se, 0.0), act + act_se, color=col, alpha=0.14)
         ax_d.plot(qs, rnd, color=col, lw=1.3, ls="--", marker="s", ms=3.2, alpha=0.72, label=f"{blbl} — Random")
 
     ax_d.axhline(thresh_75, color="#555555", ls=":", lw=1.0, label=f"75% Entropy Drop ({thresh_75:.2f} nats)")
-    ax_d.text(4.8, max_h0 * 0.28, "By Query 5:\n• 100.0% test oracle agreement\n• 26×–80× lower residual entropy\n• Within-trace MI: 3.3×–4.6× rand",
-              fontsize=7.3, bbox=dict(facecolor="#F4F7FA", edgecolor="#CBD2D9", pad=4.0))
+    ax_d.text(4.3, max_h0 * 0.28, "Simulated benchmark (GPT not re-queried):\n• 100% synthetic-oracle match by Query 5\n• 26×–80× lower residual uncertainty\n• Within-trace MI: 3.3×–4.6× random",
+              fontsize=7.0, bbox=dict(facecolor="#F4F7FA", edgecolor="#CBD2D9", pad=4.0))
     ax_d.set_xlim(0, 10)
     ax_d.set_ylim(-0.05, max_h0 * 1.12)
-    ax_d.set_xlabel("Sequential Prospective Queries Performed (10-Hypothesis Simulation)")
-    ax_d.set_ylabel("Posterior Policy Entropy H(M | D_q) [nats]")
-    ax_d.set_title("(d) Sequential Active BALD vs. Random Policy Identification", loc="left", pad=6)
+    ax_d.set_xlabel("Simulated Sequential Queries (Fitted Models / Synthetic Oracles)")
+    ax_d.set_ylabel("Posterior Policy Uncertainty [nats]")
+    ax_d.set_title("(d) Simulated Active vs. Random Query Efficiency (GPT Not Re-Queried)", loc="left", fontsize=8.3, pad=6)
     ax_d.spines["top"].set_visible(False)
     ax_d.spines["right"].set_visible(False)
     ax_d.legend(loc="upper right", frameon=True, framealpha=0.90, fontsize=6.6)
